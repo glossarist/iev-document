@@ -16,9 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     container: docker://metanorma/mn
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
-      - uses: actions/cache@v2
+      - uses: actions/cache@v6
         with:
           path: /config/fonts
           key: fontist-docker
@@ -35,12 +35,12 @@ jobs:
         with:
           agree-to-terms: true
 
-      - uses: actions/cache@v2
+      - uses: actions/cache@v6
         with:
           path: relaton
           key: relaton-${{ hashFiles('sources/sections/99*') }}
 
-      - uses: actions/upload-artifact@master
+      - uses: actions/upload-artifact@v7
         with:
           name: site
           path: site
@@ -50,11 +50,11 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - uses: actions/download-artifact@v1
+      - uses: actions/download-artifact@v8
         with:
           name: site
 
-      - uses: peaceiris/actions-gh-pages@v3
+      - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ github.token }}
           publish_dir: ./site
