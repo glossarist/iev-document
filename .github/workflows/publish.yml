@@ -28,8 +28,13 @@ jobs:
         with:
           token: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
 
+      # The metanorma/mn container exports BUNDLE_GEMFILE=/setup/Gemfile
+      # (a 2022 snapshot whose lock cannot resolve today's metanorma-cli).
+      # Point the bundle commands at this repo's own Gemfile.
       - run: |
           curl -L --retry 3 https://raw.githubusercontent.com/metanorma/ci/main/gemfile-to-bundle-add.sh | bash
+        env:
+          BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
 
       - uses: actions-mn/site-gen@main
         with:
