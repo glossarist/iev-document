@@ -1,0 +1,125 @@
+<relaton-collection xmlns="https://open.ribose.com/relaton-xml">
+  <title>Electropedia document generation</title>
+  <contributor>
+    <role type="author"/>
+    <organization>
+      <name>IEC</name>
+    </organization>
+  </contributor>
+  <relation type="partOf">
+    <bibdata type="standard" schema-version="v1.5.6">
+      <title language="en" type="main">International Electrotechnical Vocabulary — Dependability</title>
+      <title language="en" type="title-main">International Electrotechnical Vocabulary</title>
+      <title language="en" type="title-part">Dependability</title>
+      <title language="en" type="title-part-prefix">Part 192</title>
+      <title language="fr" type="main">Vocabulaire Électrotechnique International — Sûreté de fonctionnement</title>
+      <title language="fr" type="title-main">Vocabulaire Électrotechnique International</title>
+      <title language="fr" type="title-part">Sûreté de fonctionnement</title>
+      <title language="fr" type="title-part-prefix">Partie 192</title>
+      <uri type="xml">./documents/iec-60050-192.xml</uri>
+      <uri type="pdf">./documents/iec-60050-192.pdf</uri>
+      <uri type="doc">./documents/iec-60050-192.doc</uri>
+      <uri type="html">./documents/iec-60050-192.html</uri>
+      <uri type="rxl">./documents/iec-60050-192.rxl</uri>
+      <docidentifier type="ISO" primary="true">IEC 60050-192:2015</docidentifier>
+      <docidentifier type="iso-reference">IEC 60050-192:2015(en)</docidentifier>
+      <docidentifier type="iso-revdate">IEC 60050-192:2015-02</docidentifier>
+      <docidentifier type="URN">urn:iec:std:iec:60050-192:2015::ed-2:en</docidentifier>
+      <docidentifier type="iso-undated">IEC 60050-192</docidentifier>
+      <docidentifier type="iso-with-lang">IEC 60050-192:2015(en)</docidentifier>
+      <docnumber>60050</docnumber>
+      <date type="updated">
+        <on>2015-02-26</on>
+      </date>
+      <contributor>
+        <role type="author"/>
+        <organization>
+          <name>International Electrotechnical Commission</name>
+          <abbreviation>IEC</abbreviation>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="author">
+          <description>committee</description>
+        </role>
+        <organization>
+          <name>International Electrotechnical Commission</name>
+          <subdivision type="Technical committee" subtype="TC">
+            <name>Terminology</name>
+            <identifier>TC 1</identifier>
+            <identifier type="full">TC 1</identifier>
+          </subdivision>
+          <abbreviation>IEC</abbreviation>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="authorizer">
+          <description>Agency</description>
+        </role>
+        <organization>
+          <name>International Electrotechnical Commission</name>
+          <abbreviation>IEC</abbreviation>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="publisher"/>
+        <organization>
+          <name>International Electrotechnical Commission</name>
+          <abbreviation>IEC</abbreviation>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="authorizer">
+          <description>committee</description>
+        </role>
+        <organization>
+          <name>International Electrotechnical Commission</name>
+          <subdivision type="Technical committee" subtype="TC">
+            <name>Terminology</name>
+            <identifier>TC 1</identifier>
+            <identifier type="full">TC 1</identifier>
+          </subdivision>
+          <abbreviation>IEC</abbreviation>
+        </organization>
+      </contributor>
+      <edition>2</edition>
+      <version>2015-02-26</version>
+      <language>en</language>
+      <script>Latn</script>
+      <status>
+        <stage>60</stage>
+        <substage>60</substage>
+      </status>
+      <copyright>
+        <from>2015</from>
+        <owner>
+          <organization>
+            <name>International Electrotechnical Commission</name>
+            <abbreviation>IEC</abbreviation>
+          </organization>
+        </owner>
+      </copyright>
+      <ext schema-version="v1.1.2">
+        <doctype>international-standard</doctype>
+        <subdoctype>vocabulary</subdoctype>
+        <flavor>iec</flavor>
+        <ics>
+          <code>01.040.11</code>
+          <text>Health care technology (Vocabularies)</text>
+        </ics>
+        <ics>
+          <code>01.040.29</code>
+          <text>Electrical engineering (Vocabularies)</text>
+        </ics>
+        <ics>
+          <code>11.020.10</code>
+          <text>Health care services in general</text>
+        </ics>
+        <structuredidentifier>
+          <project-number part="192">60050</project-number>
+        </structuredidentifier>
+        <stagename abbreviation="IS">International Standard</stagename>
+      </ext>
+    </bibdata>
+  </relation>
+</relaton-collection>

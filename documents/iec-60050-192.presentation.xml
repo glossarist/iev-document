@@ -1,0 +1,1564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="presentation" version="2.9.8" schema-version="v2.3.0" flavor="iec">
+<bibdata type="standard">
+<title language="en" type="main">International Electrotechnical Vocabulary — Dependability</title>
+
+<title language="en" type="title-main">International Electrotechnical Vocabulary</title>
+
+<title language="en" type="title-part">Dependability</title>
+
+<title language="en" type="title-part-prefix">Part 192</title>
+
+<title language="fr" type="main">Vocabulaire Électrotechnique International — Sûreté de fonctionnement</title>
+
+<title language="fr" type="title-main">Vocabulaire Électrotechnique International</title>
+
+<title language="fr" type="title-part">Sûreté de fonctionnement</title>
+
+<title language="fr" type="title-part-prefix">Partie 192</title>
+<docidentifier type="ISO" primary="true">IEC 60050-192:2015 ED2</docidentifier><docidentifier type="iso-reference">IEC 60050-192:2015 ED2(en)</docidentifier><docidentifier type="iso-revdate">IEC 60050-192:2015-02 ED2</docidentifier><docidentifier type="URN">urn:iec:std:iec:60050-192:2015::ed-2:en</docidentifier><docidentifier type="iso-undated">IEC 60050-192 ED2</docidentifier><docidentifier type="iso-with-lang">IEC 60050-192:2015 ED2(en)</docidentifier><docnumber>60050</docnumber><date type="updated"><on>2015-02-26</on></date><contributor><role type="author"/><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="author"><description>committee</description></role><organization>
+<name>International Electrotechnical Commission</name>
+<subdivision type="Technical committee" subtype="TC">
+<name>Terminology</name>
+<identifier id="_18e1c5c7-9a3e-b6fa-df1d-a32e6e900ff2">TC 1</identifier><fmt-identifier><tt><semx element="identifier" source="_18e1c5c7-9a3e-b6fa-df1d-a32e6e900ff2">TC 1</semx></tt></fmt-identifier><identifier type="full" id="_b7c71e49-8288-b086-8d98-b9b5670b2e8e">TC 1</identifier><fmt-identifier><tt><semx element="identifier" source="_b7c71e49-8288-b086-8d98-b9b5670b2e8e">TC 1</semx></tt></fmt-identifier></subdivision><abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="authorizer"><description>Agency</description></role><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="publisher"/><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="authorizer"><description>committee</description></role><organization>
+<name>International Electrotechnical Commission</name>
+<subdivision type="Technical committee" subtype="TC">
+<name>Terminology</name>
+<identifier id="_85a37971-338a-48c6-71db-000434da0727">TC 1</identifier><fmt-identifier><tt><semx element="identifier" source="_85a37971-338a-48c6-71db-000434da0727">TC 1</semx></tt></fmt-identifier><identifier type="full" id="_db6366f5-124f-7a56-e8c2-52a1f350fb22">TC 1</identifier><fmt-identifier><tt><semx element="identifier" source="_db6366f5-124f-7a56-e8c2-52a1f350fb22">TC 1</semx></tt></fmt-identifier></subdivision><abbreviation>IEC</abbreviation></organization></contributor><edition>2</edition><version>2015-02-26</version><language current="true">en</language><script current="true">Latn</script><status><stage language="">60</stage><stage language="fr">Norme internationale</stage><stage language="en">International Standard</stage><substage>60</substage></status><copyright><from>2015</from><owner><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></owner></copyright><ext><doctype language="">international-standard</doctype><doctype language="fr">Norme internationale</doctype><doctype language="en">International Standard</doctype><subdoctype>vocabulary</subdoctype><flavor>iec</flavor><ics><code>01.040.11</code><text>Health care technology (Vocabularies)</text></ics><ics><code>01.040.29</code><text>Electrical engineering (Vocabularies)</text></ics><ics><code>11.020.10</code><text>Health care services in general</text></ics><structuredidentifier><project-number part="192">60050</project-number></structuredidentifier><stagename abbreviation="IS">International Standard</stagename></ext></bibdata><localized-strings><localized-string key="term_def_boilerplate" language="en">ISO and IEC maintain terminological databases for use in standardization at the following addresses:
+
+* IEC Electropedia: available at http://www.electropedia.org[]
+* ISO Online browsing platform: available at http://www.iso.org/obp[]
+</localized-string><localized-string key="scope" language="en">Scope</localized-string><localized-string key="symbolsabbrev" language="en">Symbols and abbreviated terms</localized-string><localized-string key="abbrev" language="en">Abbreviated terms</localized-string><localized-string key="symbols" language="en">Symbols</localized-string><localized-string key="table_of_contents" language="en">Contents</localized-string><localized-string key="introduction" language="en">INTRODUCTION</localized-string><localized-string key="foreword" language="en">FOREWORD</localized-string><localized-string key="abstract" language="en">Abstract</localized-string><localized-string key="acknowledgements" language="en">Acknowledgements</localized-string><localized-string key="executivesummary" language="en">Executive summary</localized-string><localized-string key="termsdef" language="en">Terms and definitions</localized-string><localized-string key="termsdefsymbolsabbrev" language="en">Terms, definitions, symbols and abbreviated terms</localized-string><localized-string key="termsdefsymbols" language="en">Terms, definitions and symbols</localized-string><localized-string key="termsdefabbrev" language="en">Terms, definitions and abbreviated terms</localized-string><localized-string key="normref" language="en">Normative references</localized-string><localized-string key="bibliography" language="en">Bibliography</localized-string><localized-string key="index" language="en">Index</localized-string><localized-string key="see" language="en">see</localized-string><localized-string key="see_also" language="en">see also</localized-string><localized-string key="preface" language="en">Preface</localized-string><localized-string key="section" language="en">Section</localized-string><localized-string key="clause" language="en">Clause</localized-string><localized-string key="annex" language="en">Annex</localized-string><localized-string key="appendix" language="en">Appendix</localized-string><localized-string key="continued" language="en">continued</localized-string><localized-string key="no_terms_boilerplate" language="en">No terms and definitions are listed in this document.
+</localized-string><localized-string key="internal_terms_boilerplate" language="en">For the purposes of this document, the following terms and definitions apply.
+</localized-string><localized-string key="norm_with_refs_pref" language="en">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</localized-string><localized-string key="norm_empty_pref" language="en">There are no normative references in this document.</localized-string><localized-string key="external_terms_boilerplate" language="en">For the purposes of this document, the terms and definitions given in % apply.
+</localized-string><localized-string key="internal_external_terms_boilerplate" language="en">For the purposes of this document, the terms and definitions given in % and the following apply.
+</localized-string><localized-string key="no_information_available" language="en">[NO INFORMATION AVAILABLE]</localized-string><localized-string key="term_defined_in" language="en">(%)</localized-string><localized-string key="binary_and" language="en">%1 <conn>and</conn> %2</localized-string><localized-string key="multiple_and" language="en">%1 <span class="fmt-conn">and</span> %2</localized-string><localized-string key="binary_or" language="en">%1 <conn>or</conn> %2</localized-string><localized-string key="multiple_or" language="en">%1 <span class="fmt-conn">or</span> %2</localized-string><localized-string key="chain_and" language="en">%1 <conn>and</conn> %2</localized-string><localized-string key="chain_or" language="en">%1 <conn>or</conn> %2</localized-string><localized-string key="chain_from" language="en">%1 <conn>from</conn> %2</localized-string><localized-string key="chain_to" language="en">%1 <conn>to</conn> %2</localized-string><localized-string key="nested_xref" language="en">%1<comma>,</comma> %2</localized-string><localized-string key="list_nested_xref" language="en">%1 %2</localized-string><localized-string key="SpelloutRules" language="en">spellout-ordinal</localized-string><localized-string key="OrdinalRules" language="en">digits-ordinal</localized-string><localized-string key="note" language="en">NOTE</localized-string><localized-string key="note_xref" language="en">Note</localized-string><localized-string key="termnote" language="en">Note % to entry</localized-string><localized-string key="para_xref" language="en">Paragraph</localized-string><localized-string key="list" language="en">List</localized-string><localized-string key="deflist" language="en">Definition List</localized-string><localized-string key="figure" language="en">Figure</localized-string><localized-string key="diagram" language="en">Diagram</localized-string><localized-string key="formula" language="en">Equation</localized-string><localized-string key="inequality" language="en">Inequality</localized-string><localized-string key="table" language="en">Table</localized-string><localized-string key="requirement" language="en">Requirement</localized-string><localized-string key="recommendation" language="en">Recommendation</localized-string><localized-string key="permission" language="en">Permission</localized-string><localized-string key="box" language="en">Box</localized-string><localized-string key="no_identifier" language="en">(NO ID)</localized-string><localized-string key="recommendationtest" language="en">Recommendation test</localized-string><localized-string key="requirementtest" language="en">Requirement test</localized-string><localized-string key="permissiontest" language="en">Permission test</localized-string><localized-string key="recommendationclass" language="en">Recommendations class</localized-string><localized-string key="requirementclass" language="en">Requirements class</localized-string><localized-string key="permissionclass" language="en">Permissions class</localized-string><localized-string key="abstracttest" language="en">Abstract test</localized-string><localized-string key="conformanceclass" language="en">Conformance class</localized-string><localized-string key="key" language="en">Key</localized-string><localized-string key="example" language="en">EXAMPLE</localized-string><localized-string key="example_xref" language="en">Example</localized-string><localized-string key="where" language="en">where</localized-string><localized-string key="where_one" language="en">where</localized-string><localized-string key="wholeoftext" language="en">Whole of text</localized-string><localized-string key="draft_label" language="en">draft</localized-string><localized-string key="inform_annex" language="en">informative</localized-string><localized-string key="norm_annex" language="en">normative</localized-string><localized-string key="modified" language="en">modified</localized-string><localized-string key="adapted" language="en">adapted</localized-string><localized-string key="deprecated" language="en">DEPRECATED</localized-string><localized-string key="source" language="en">SOURCE</localized-string><localized-string key="and" language="en">and</localized-string><localized-string key="all_parts" language="en">All Parts</localized-string><localized-string key="edition_ordinal" language="en">{{ var1 | ordinal_word: '', '' }} edition</localized-string><localized-string key="edition_cardinal" language="en">edition {{ var1 }}</localized-string><localized-string key="edition" language="en">edition</localized-string><localized-string key="version" language="en">version</localized-string><localized-string key="toc_figures" language="en">List of figures</localized-string><localized-string key="toc_tables" language="en">List of tables</localized-string><localized-string key="toc_recommendations" language="en">List of recommendations</localized-string><localized-string key="toc_examples" language="en">List of examples</localized-string><localized-string key="month_january" language="en">January</localized-string><localized-string key="month_february" language="en">February</localized-string><localized-string key="month_march" language="en">March</localized-string><localized-string key="month_april" language="en">April</localized-string><localized-string key="month_may" language="en">May</localized-string><localized-string key="month_june" language="en">June</localized-string><localized-string key="month_july" language="en">July</localized-string><localized-string key="month_august" language="en">August</localized-string><localized-string key="month_september" language="en">September</localized-string><localized-string key="month_october" language="en">October</localized-string><localized-string key="month_november" language="en">November</localized-string><localized-string key="month_december" language="en">December</localized-string><localized-string key="obligation" language="en">Obligation</localized-string><localized-string key="admonition.danger" language="en">Danger</localized-string><localized-string key="admonition.warning" language="en">Warning</localized-string><localized-string key="admonition.caution" language="en">Caution</localized-string><localized-string key="admonition.important" language="en">Important</localized-string><localized-string key="admonition.safety_precautions" language="en">Safety Precautions</localized-string><localized-string key="admonition.editorial" language="en">Editorial Note</localized-string><localized-string key="title_prefixes.part" language="en">Part {{ var1 }}</localized-string><localized-string key="title_prefixes.amendment" language="en">AMENDMENT {{ var1 }}</localized-string><localized-string key="title_prefixes.corrigendum" language="en">TECHNICAL CORRIGENDUM {{ var1 }}</localized-string><localized-string key="title_prefixes.addendum" language="en">ADDENDUM {{ var1 }}</localized-string><localized-string key="title_prefixes.supplement" language="en">SUPPLEMENT {{ var1 }}</localized-string><localized-string key="title_prefixes.annex" language="en">Annex {{ var1 }}</localized-string><localized-string key="title_prefixes.appendix" language="en">Appendix {{ var1 }}</localized-string><localized-string key="title_prefixes.extract" language="en">EXTRACT {{ var1 }}</localized-string><localized-string key="locality.section" language="en">Section</localized-string><localized-string key="locality.clause" language="en">Clause</localized-string><localized-string key="locality.definition" language="en">Definition</localized-string><localized-string key="locality.part" language="en">Part</localized-string><localized-string key="locality.paragraph" language="en">Paragraph</localized-string><localized-string key="locality.chapter" language="en">Chapter</localized-string><localized-string key="locality.page" language="en">Page</localized-string><localized-string key="locality.table" language="en">Table</localized-string><localized-string key="locality.annex" language="en">Annex</localized-string><localized-string key="locality.figure" language="en">Figure</localized-string><localized-string key="locality.example" language="en">Example</localized-string><localized-string key="locality.note" language="en">Note</localized-string><localized-string key="locality.formula" language="en">Formula</localized-string><localized-string key="locality.appendix" language="en">Appendix</localized-string><localized-string key="grammar_abbrevs.masculine" language="en">m</localized-string><localized-string key="grammar_abbrevs.feminine" language="en">f</localized-string><localized-string key="grammar_abbrevs.neuter" language="en">n</localized-string><localized-string key="grammar_abbrevs.common" language="en">common</localized-string><localized-string key="grammar_abbrevs.singular" language="en">sg</localized-string><localized-string key="grammar_abbrevs.dual" language="en">dual</localized-string><localized-string key="grammar_abbrevs.pl" language="en">pl</localized-string><localized-string key="grammar_abbrevs.isPreposition" language="en">prep</localized-string><localized-string key="grammar_abbrevs.isParticiple" language="en">part</localized-string><localized-string key="grammar_abbrevs.isAdjective" language="en">adj</localized-string><localized-string key="grammar_abbrevs.isAdverb" language="en">adv</localized-string><localized-string key="grammar_abbrevs.isNoun" language="en">noun</localized-string><localized-string key="grammar_abbrevs.isVerb" language="en">verb</localized-string><localized-string key="relatedterms.deprecates" language="en">deprecates</localized-string><localized-string key="relatedterms.supersedes" language="en">supersedes</localized-string><localized-string key="relatedterms.narrower" language="en">narrower</localized-string><localized-string key="relatedterms.broader" language="en">broader</localized-string><localized-string key="relatedterms.equivalent" language="en">equivalent</localized-string><localized-string key="relatedterms.compare" language="en">compare</localized-string><localized-string key="relatedterms.contrast" language="en">contrast</localized-string><localized-string key="relatedterms.see" language="en">see</localized-string><localized-string key="relatedterms.seealso" language="en">see also</localized-string><localized-string key="Clause.sg" language="en">Clause</localized-string><localized-string key="Clause.pl" language="en">Clauses</localized-string><localized-string key="Definition.sg" language="en">Definition</localized-string><localized-string key="Definition.pl" language="en">Definitions</localized-string><localized-string key="Annex.sg" language="en">Annex</localized-string><localized-string key="Annex.pl" language="en">Annexes</localized-string><localized-string key="Appendix.sg" language="en">Appendix</localized-string><localized-string key="Appendix.pl" language="en">Appendixes</localized-string><localized-string key="Note.sg" language="en">Note</localized-string><localized-string key="Note.pl" language="en">Notes</localized-string><localized-string key="Note_%_to_entry.sg" language="en">Note % to entry</localized-string><localized-string key="Note_%_to_entry.pl" language="en">Notes % to entry</localized-string><localized-string key="List.sg" language="en">List</localized-string><localized-string key="List.pl" language="en">Lists</localized-string><localized-string key="Figure.sg" language="en">Figure</localized-string><localized-string key="Figure.pl" language="en">Figures</localized-string><localized-string key="Formula.sg" language="en">Formula</localized-string><localized-string key="Formula.pl" language="en">Formulas</localized-string><localized-string key="Table.sg" language="en">Table</localized-string><localized-string key="Table.pl" language="en">Tables</localized-string><localized-string key="Requirement.sg" language="en">Requirement</localized-string><localized-string key="Requirement.pl" language="en">Requirements</localized-string><localized-string key="Recommendation.sg" language="en">Recommendation</localized-string><localized-string key="Recommendation.pl" language="en">Recommendations</localized-string><localized-string key="Permission.sg" language="en">Permission</localized-string><localized-string key="Permission.pl" language="en">Permissions</localized-string><localized-string key="Example.sg" language="en">Example</localized-string><localized-string key="Example.pl" language="en">Examples</localized-string><localized-string key="Part.sg" language="en">Part</localized-string><localized-string key="Part.pl" language="en">Parts</localized-string><localized-string key="Section.sg" language="en">Section</localized-string><localized-string key="Section.pl" language="en">Sections</localized-string><localized-string key="Paragraph.sg" language="en">Paragraph</localized-string><localized-string key="Paragraph.pl" language="en">Paragraphs</localized-string><localized-string key="Chapter.sg" language="en">Chapter</localized-string><localized-string key="Chapter.pl" language="en">Chapters</localized-string><localized-string key="Page.sg" language="en">Page</localized-string><localized-string key="Page.pl" language="en">Pages</localized-string><localized-string key="Provision.sg" language="en">Provision</localized-string><localized-string key="Provision.pl" language="en">Provisions</localized-string><localized-string key="Statement.sg" language="en">Statement</localized-string><localized-string key="Statement.pl" language="en">Statements</localized-string><localized-string key="Descriptor.sg" language="en">Descriptor</localized-string><localized-string key="Descriptor.pl" language="en">Descriptors</localized-string><localized-string key="Reference.sg" language="en">Reference</localized-string><localized-string key="Reference.pl" language="en">References</localized-string><localized-string key="punct.colon" language="en">:</localized-string><localized-string key="punct.comma" language="en">,</localized-string><localized-string key="punct.enum-comma" language="en">,</localized-string><localized-string key="punct.semicolon" language="en">;</localized-string><localized-string key="punct.period" language="en">.</localized-string><localized-string key="punct.close-paren" language="en">)</localized-string><localized-string key="punct.open-paren" language="en">(</localized-string><localized-string key="punct.close-bracket" language="en">]</localized-string><localized-string key="punct.open-bracket" language="en">[</localized-string><localized-string key="punct.question-mark" language="en">?</localized-string><localized-string key="punct.exclamation-mark" language="en">!</localized-string><localized-string key="punct.em-dash" language="en">—</localized-string><localized-string key="punct.en-dash" language="en">–</localized-string><localized-string key="punct.number-en-dash" language="en">–</localized-string><localized-string key="punct.open-quote" language="en">“</localized-string><localized-string key="punct.close-quote" language="en">”</localized-string><localized-string key="punct.open-nested-quote" language="en">‘</localized-string><localized-string key="punct.close-nested-quote" language="en">’</localized-string><localized-string key="punct.ellipse" language="en">…</localized-string><localized-string key="all_rights_reserved" language="en">All rights reserved</localized-string><localized-string key="reference_number" language="en">Reference number</localized-string><localized-string key="reference_number_abbrev" language="en">Ref. No.</localized-string><localized-string key="price_based_on" language="en">Price based on % pages</localized-string><localized-string key="price" language="en">Price</localized-string><localized-string key="date_first_printing" language="en">Date of the first printing</localized-string><localized-string key="date_printing" language="en">Date of the {{ var1 | ordinal_word: '', '' }} printing</localized-string><localized-string key="descriptor" language="en">Descriptor</localized-string><localized-string key="reference" language="en">Reference</localized-string><localized-string key="under_preparation" language="en">Under preparation. Stage at the time of publication: %.</localized-string><localized-string key="withdrawn" language="en">Withdrawn.</localized-string><localized-string key="cancelled_and_replaced" language="en">Cancelled and replaced by %.</localized-string><localized-string key="date" language="en">Date</localized-string><localized-string key="secretariat" language="en">Secretariat</localized-string><localized-string key="edition_ordinal_old" language="en">{{ var1 | ordinal_num: 'edition', '' }} EDITION</localized-string><localized-string key="edition_replacement" language="en">This {{ var1 | ordinal_word: 'edition', '' }} edition supersedes the {{ var2 | ordinal_word: 'edition', '' }} edition</localized-string><localized-string key="termsrelated" language="en">Terms related to</localized-string><localized-string key="availablefrom" language="en">Available at</localized-string><localized-string key="voting_begins_on" language="en">Voting begins on</localized-string><localized-string key="voting_terminates_on" language="en">Voting terminates on</localized-string><localized-string key="corrected_version" language="en">Corrected version</localized-string><localized-string key="fast-track-procedure" language="en">Fast track procedure</localized-string><localized-string key="classification-UDC" language="en">UDC</localized-string><localized-string key="website" language="en">website</localized-string><localized-string key="formerly_id" language="en">(formerly %)</localized-string><localized-string key="was_developed_by" language="en">%1 was developed by %2</localized-string><localized-string key="iso-cen-parallel" language="en">ISO/CEN PARALLEL PROCESSING</localized-string><localized-string key="draft_comment_1" language="en">This document is a draft circulated for comments and approval. It is therefore subject to change and may not be referred to as an international standard until published as such.</localized-string><localized-string key="draft_comment_2" language="en">In addition to their evaluation as being acceptable for industrial, technological, commercial and user purposes, draft international standards may on occasion have to be considered in the light of their potential to become standards to which reference may be made in national regulations.</localized-string><localized-string key="draft_comment_3" language="en">Recipients of this draft are invited to submit, with their comments, notification of any relevant patent rights of which they are aware and to provide supporting documentation.</localized-string><localized-string key="doctype_dict.international-standard" language="en">International Standard</localized-string><localized-string key="doctype_dict.technical-specification" language="en">Technical Specification</localized-string><localized-string key="doctype_dict.technical-report" language="en">Technical Report</localized-string><localized-string key="doctype_dict.publicly-available-specification" language="en">Publicly Available Specification</localized-string><localized-string key="doctype_dict.international-workshop-agreement" language="en">International Workshop Agreement</localized-string><localized-string key="doctype_dict.guide" language="en">Guide</localized-string><localized-string key="doctype_dict.amendment" language="en">Amendment</localized-string><localized-string key="doctype_dict.addendum" language="en">Addendum</localized-string><localized-string key="doctype_dict.supplement" language="en">Supplement</localized-string><localized-string key="doctype_dict.extract" language="en">Extract</localized-string><localized-string key="doctype_dict.technical-corrigendum" language="en">Technical Corrigendum</localized-string><localized-string key="doctype_dict.directive" language="en">Directive</localized-string><localized-string key="doctype_dict.committee-document" language="en">Committee Document</localized-string><localized-string key="doctype_dict.recommendation" language="en">ISO Recommendation</localized-string><localized-string key="doctype_dict.interpretation-sheet" language="en">Interpretation Sheet</localized-string><localized-string key="contributor_role_desc_dict.Technical_committee" language="en">Technical committee</localized-string><localized-string key="stage_dict.00" language="en">Preliminary work item</localized-string><localized-string key="stage_dict.10" language="en">New work item proposal</localized-string><localized-string key="stage_dict.20" language="en">Working draft</localized-string><localized-string key="stage_dict.30" language="en">Committee draft</localized-string><localized-string key="40.international-standard" language="en">Draft International Standard</localized-string><localized-string key="40.technical-specification" language="en">Draft Technical Specification</localized-string><localized-string key="40.technical-report" language="en">Draft Technical Report</localized-string><localized-string key="40.publicly-available-specification" language="en">Draft Publicly Available Specification</localized-string><localized-string key="40.international-workshop-agreement" language="en">Draft International Workshop Agreement</localized-string><localized-string key="40.guide" language="en">Draft Guide</localized-string><localized-string key="40.amendment" language="en">Draft Amendment</localized-string><localized-string key="40.technical-corrigendum" language="en">Draft Technical Corrigendum</localized-string><localized-string key="40.directive" language="en">Draft Directive</localized-string><localized-string key="50.international-standard" language="en">Final Draft International Standard</localized-string><localized-string key="50.technical-specification" language="en">Final Draft Technical Specification</localized-string><localized-string key="50.technical-report" language="en">Final Draft Technical Report</localized-string><localized-string key="50.publicly-available-specification" language="en">Final Draft Publicly Available Specification</localized-string><localized-string key="50.international-workshop-agreement" language="en">Final Draft International Workshop Agreement</localized-string><localized-string key="50.guide" language="en">Final Draft Guide</localized-string><localized-string key="50.amendment" language="en">Final Draft Amendment</localized-string><localized-string key="50.technical-corrigendum" language="en">Final Draft Technical Corrigendum</localized-string><localized-string key="50.directive" language="en">Final Draft Directive</localized-string><localized-string key="60.international-standard" language="en">International Standard</localized-string><localized-string key="60.technical-specification" language="en">Technical Specification</localized-string><localized-string key="60.technical-report" language="en">Technical Report</localized-string><localized-string key="60.publicly-available-specification" language="en">Publicly Available Specification</localized-string><localized-string key="60.international-workshop-agreement" language="en">International Workshop Agreement</localized-string><localized-string key="60.guide" language="en">Guide</localized-string><localized-string key="60.amendment" language="en">Amendment</localized-string><localized-string key="60.technical-corrigendum" language="en">Technical Corrigendum</localized-string><localized-string key="60.directive" language="en">Directive</localized-string><localized-string key="stage_dict.90" language="en">Review</localized-string><localized-string key="stage_dict.95" language="en">Withdrawal</localized-string><localized-string key="Draft_International_Standard.coverpage" language="en">DRAFT<br/>International Standard</localized-string><localized-string key="Draft_International_Standard.firstpage" language="en">DRAFT International Standard</localized-string><localized-string key="Draft_Technical_Specification.coverpage" language="en">DRAFT<br/>Technical Specification</localized-string><localized-string key="Draft_Technical_Specification.firstpage" language="en">DRAFT Technical Specification</localized-string><localized-string key="Draft_Technical_Report.coverpage" language="en">DRAFT<br/>Technical Report</localized-string><localized-string key="Draft_Technical_Report.firstpage" language="en">DRAFT Technical Report</localized-string><localized-string key="Draft_Publicly_Available_Specification.coverpage" language="en">DRAFT<br/>Publicly Available Specification</localized-string><localized-string key="Draft_Publicly_Available_Specification.firstpage" language="en">DRAFT Publicly Available Specification</localized-string><localized-string key="Draft_International_Workshop_Agreement.coverpage" language="en">DRAFT<br/>International Workshop Agreement</localized-string><localized-string key="Draft_International_Workshop_Agreement.firstpage" language="en">DRAFT International Workshop Agreement</localized-string><localized-string key="Draft_Guide.coverpage" language="en">DRAFT<br/>Guide</localized-string><localized-string key="Draft_Guide.firstpage" language="en">DRAFT Guide</localized-string><localized-string key="Draft_Amendment.coverpage" language="en">DRAFT<br/>Amendment</localized-string><localized-string key="Draft_Amendment.firstpage" language="en">DRAFT Amendment</localized-string><localized-string key="Draft_Technical_Corrigendum.coverpage" language="en">DRAFT<br/>Technical Corrigendum</localized-string><localized-string key="Draft_Technical_Corrigendum.firstpage" language="en">DRAFT Technical Corrigendum</localized-string><localized-string key="Draft_Directive.coverpage" language="en">DRAFT<br/>Directive</localized-string><localized-string key="Draft_Directive.firstpage" language="en">DRAFT Directive</localized-string><localized-string key="Final_Draft_International_Standard.coverpage" language="en">FINAL DRAFT<br/>International Standard</localized-string><localized-string key="Final_Draft_International_Standard.firstpage" language="en">FINAL DRAFT International Standard</localized-string><localized-string key="Final_Draft_Technical_Specification.coverpage" language="en">FINAL DRAFT<br/>Technical Specification</localized-string><localized-string key="Final_Draft_Technical_Specification.firstpage" language="en">FINAL DRAFT Technical Specification</localized-string><localized-string key="Final_Draft_Technical_Report.coverpage" language="en">FINAL DRAFT<br/>Technical Report</localized-string><localized-string key="Final_Draft_Technical_Report.firstpage" language="en">FINAL DRAFT Technical Report</localized-string><localized-string key="Final_Draft_Publicly_Available_Specification.coverpage" language="en">FINAL DRAFT<br/>Publicly Available Specification</localized-string><localized-string key="Final_Draft_Publicly_Available_Specification.firstpage" language="en">FINAL DRAFT Publicly Available Specification</localized-string><localized-string key="Final_Draft_International_Workshop_Agreement.coverpage" language="en">FINAL DRAFT<br/>International Workshop Agreement</localized-string><localized-string key="Final_Draft_International_Workshop_Agreement.firstpage" language="en">FINAL DRAFT International Workshop Agreement</localized-string><localized-string key="Final_Draft_Guide.coverpage" language="en">FINAL DRAFT<br/>Guide</localized-string><localized-string key="Final_Draft_Guide.firstpage" language="en">FINAL DRAFT Guide</localized-string><localized-string key="Final_Draft_Amendment.coverpage" language="en">FINAL DRAFT<br/>Amendment</localized-string><localized-string key="Final_Draft_Amendment.firstpage" language="en">FINAL DRAFT Amendment</localized-string><localized-string key="Final_Draft_Technical_Corrigendum.coverpage" language="en">FINAL DRAFT<br/>Technical Corrigendum</localized-string><localized-string key="Final_Draft_Technical_Corrigendum.firstpage" language="en">FINAL DRAFT Technical Corrigendum</localized-string><localized-string key="Final_Draft_Directive.coverpage" language="en">FINAL DRAFT<br/>Directive</localized-string><localized-string key="Final_Draft_Directive.firstpage" language="en">FINAL DRAFT Directive</localized-string><localized-string key="modspec.provision" language="en">Provision</localized-string><localized-string key="modspec.conformancetest" language="en">Conformance test</localized-string><localized-string key="introduction_iev" language="en">INTRODUCTION<br/>Principles and rules followed</localized-string><localized-string key="IEC" language="en">INTERNATIONAL ELECTROTECHNICAL COMMISSION</localized-string><localized-string key="section_iev" language="en">Section</localized-string><localized-string key="price-code" language="en">Price Code</localized-string><localized-string key="title" language="en">Title</localized-string><localized-string key="proposed_stability_date" language="en">PROPOSED STABILITY DATE</localized-string><localized-string key="tc_sc_note" language="en">Note from TC/SC officers</localized-string><localized-string key="function_dict.emc" language="en">Basic EMC Publication</localized-string><localized-string key="function_dict.safety" language="en">Basic Safety Publication</localized-string><localized-string key="function_dict.environment" language="en">Basic Environment Publication</localized-string><localized-string key="function_dict.quality-assurance" language="en">Basic Quality Assurance Publication</localized-string><localized-string key="horizontal_dict.true" language="en">Horizontal Standard</localized-string><localized-string key="language" language="en">en</localized-string><localized-string key="script" language="en">Latn</localized-string><localized-string key="term_def_boilerplate" language="fr">L'ISO et l'IEC tiennent à jour des bases de données terminologiques
+destinées à être utilisées en normalisation, consultables aux adresses
+suivantes:
+    
+* IEC Electropedia: disponible à l'adresse http://www.electropedia.org[]
+* ISO Online browsing platform: disponible à l'adresse http://www.iso.org/obp[]
+</localized-string><localized-string key="scope" language="fr">Domaine d’application</localized-string><localized-string key="symbolsabbrev" language="fr">Symboles et termes abrégés</localized-string><localized-string key="abbrev" language="fr">Termes abrégés</localized-string><localized-string key="symbols" language="fr">Symboles</localized-string><localized-string key="table_of_contents" language="fr">Sommaire</localized-string><localized-string key="introduction" language="fr">INTRODUCTION</localized-string><localized-string key="foreword" language="fr">AVANT-PROPOS</localized-string><localized-string key="abstract" language="fr">Résumé</localized-string><localized-string key="acknowledgements" language="fr">Remerciements</localized-string><localized-string key="executivesummary" language="fr">Résumé exécutif</localized-string><localized-string key="termsdef" language="fr">Termes et définitions</localized-string><localized-string key="termsdefsymbolsabbrev" language="fr">Termes, définitions, symboles et termes abrégés</localized-string><localized-string key="termsdefsymbols" language="fr">Termes, définitions et symboles</localized-string><localized-string key="termsdefabbrev" language="fr">Termes, définitions et termes abrégés</localized-string><localized-string key="normref" language="fr">Références normatives</localized-string><localized-string key="bibliography" language="fr">Bibliographie</localized-string><localized-string key="index" language="fr">Index</localized-string><localized-string key="see" language="fr">voir</localized-string><localized-string key="see_also" language="fr">voir aussi</localized-string><localized-string key="preface" language="fr">Préface</localized-string><localized-string key="section" language="fr">Section</localized-string><localized-string key="clause" language="fr">Article</localized-string><localized-string key="annex" language="fr">Annexe</localized-string><localized-string key="appendix" language="fr">Appendice</localized-string><localized-string key="continued" language="fr">continué</localized-string><localized-string key="no_terms_boilerplate" language="fr">Aucun terme n’est défini dans le présent document.
+</localized-string><localized-string key="internal_terms_boilerplate" language="fr">Pour les besoins du présent document, les termes et définitions suivants s’appliquent.
+</localized-string><localized-string key="norm_with_refs_pref" language="fr">Les documents suivants cités dans le texte constituent, pour tout ou partie de leur contenu, des exigences du présent document. Pour les références datées, seule l’édition citée s’applique. Pour les références non datées, la dernière édition du document de référence s’applique (y compris les éventuels amendements).</localized-string><localized-string key="norm_empty_pref" language="fr">Le présent document ne contient aucune référence normative.</localized-string><localized-string key="external_terms_boilerplate" language="fr">Pour les besoins du présent document, les termes et définitions de % s’appliquent.
+</localized-string><localized-string key="internal_external_terms_boilerplate" language="fr">Pour les besoins du présent document, les termes et définitions de % ainsi que les suivants, s’appliquent.
+</localized-string><localized-string key="no_information_available" language="fr">[PAS D’INFORMATION DISPONIBLE]</localized-string><localized-string key="term_defined_in" language="fr">(%)</localized-string><localized-string key="binary_and" language="fr">%1 <conn>et</conn> %2</localized-string><localized-string key="multiple_and" language="fr">%1<enum-comma>,</enum-comma> <conn>et</conn> %2</localized-string><localized-string key="binary_or" language="fr">%1 <conn>ou</conn> %2</localized-string><localized-string key="multiple_or" language="fr">%1<enum-comma>,</enum-comma> <conn>ou</conn> %2</localized-string><localized-string key="chain_and" language="fr">%1 <conn>et</conn> %2</localized-string><localized-string key="chain_or" language="fr">%1 <conn>ou</conn> %2</localized-string><localized-string key="chain_from" language="fr">%1 <conn>de</conn> %2</localized-string><localized-string key="chain_to" language="fr">%1 <conn>à</conn> %2</localized-string><localized-string key="nested_xref" language="fr">%1<comma>,</comma> %2</localized-string><localized-string key="list_nested_xref" language="fr">%1 %2</localized-string><localized-string key="ordinal_keys.0" language="fr">gender</localized-string><localized-string key="ordinal_keys.1" language="fr">number</localized-string><localized-string key="SpelloutRules.m_sg" language="fr">spellout-ordinal-masculine</localized-string><localized-string key="SpelloutRules.f_sg" language="fr">spellout-ordinal-feminine</localized-string><localized-string key="SpelloutRules.m_pl" language="fr">spellout-ordinal-masculine-plural</localized-string><localized-string key="SpelloutRules.f_pl" language="fr">spellout-ordinal-feminine-plural</localized-string><localized-string key="OrdinalRules.m_sg" language="fr">digits-ordinal-masculine</localized-string><localized-string key="OrdinalRules.f_sg" language="fr">digits-ordinal-feminine</localized-string><localized-string key="OrdinalRules.m_pl" language="fr">digits-ordinal-masculine-plural</localized-string><localized-string key="OrdinalRules.f_pl" language="fr">digits-ordinal-feminine-plural</localized-string><localized-string key="note" language="fr">NOTE</localized-string><localized-string key="note_xref" language="fr">Note</localized-string><localized-string key="termnote" language="fr">Note % à l’article</localized-string><localized-string key="para_xref" language="fr">Alinéa</localized-string><localized-string key="figure" language="fr">Figure</localized-string><localized-string key="diagram" language="fr">Diagramme</localized-string><localized-string key="formula" language="fr">Equation</localized-string><localized-string key="inequality" language="fr">Inégalité</localized-string><localized-string key="list" language="fr">Liste</localized-string><localized-string key="deflist" language="fr">Liste de définitions</localized-string><localized-string key="table" language="fr">Tableau</localized-string><localized-string key="requirement" language="fr">Exigence</localized-string><localized-string key="recommendation" language="fr">Recommandation</localized-string><localized-string key="permission" language="fr">Autorisation</localized-string><localized-string key="box" language="fr">Encadré</localized-string><localized-string key="key" language="fr">Légende</localized-string><localized-string key="example" language="fr">EXEMPLE</localized-string><localized-string key="example_xref" language="fr">Exemple</localized-string><localized-string key="where" language="fr">où</localized-string><localized-string key="where_one" language="fr">où</localized-string><localized-string key="wholeoftext" language="fr">Ensemble du texte</localized-string><localized-string key="draft_label" language="fr">brouillon</localized-string><localized-string key="inform_annex" language="fr">informative</localized-string><localized-string key="norm_annex" language="fr">normative</localized-string><localized-string key="modified" language="fr">modifié</localized-string><localized-string key="adapted" language="fr">adapté</localized-string><localized-string key="deprecated" language="fr">DÉCONSEILLÉ</localized-string><localized-string key="source" language="fr">SOURCE</localized-string><localized-string key="edition" language="fr">édition</localized-string><localized-string key="version" language="fr">version</localized-string><localized-string key="and" language="fr">et</localized-string><localized-string key="no_identifier" language="fr">(PAS D'IDENTIFIANT)</localized-string><localized-string key="all_parts" language="fr">toutes les parties</localized-string><localized-string key="edition_ordinal" language="fr">{{ var1 | ordinal_word: 'edition', '' }} édition</localized-string><localized-string key="edition_cardinal" language="fr">édition {{ var1 }}</localized-string><localized-string key="toc_figures" language="fr">Table des figures</localized-string><localized-string key="toc_tables" language="fr">Table des tableaux</localized-string><localized-string key="toc_recommendations" language="fr">Table de recommandations</localized-string><localized-string key="toc_examples" language="fr">Table des exemples</localized-string><localized-string key="month_january" language="fr">Janvier</localized-string><localized-string key="month_february" language="fr">Février</localized-string><localized-string key="month_march" language="fr">Mars</localized-string><localized-string key="month_april" language="fr">Avril</localized-string><localized-string key="month_may" language="fr">Mai</localized-string><localized-string key="month_june" language="fr">Juin</localized-string><localized-string key="month_july" language="fr">Juillet</localized-string><localized-string key="month_august" language="fr">Août</localized-string><localized-string key="month_september" language="fr">Septembre</localized-string><localized-string key="month_october" language="fr">Octobre</localized-string><localized-string key="month_november" language="fr">Novembre</localized-string><localized-string key="month_december" language="fr">Décembre</localized-string><localized-string key="obligation" language="fr">Obligation</localized-string><localized-string key="admonition.danger" language="fr">Danger</localized-string><localized-string key="admonition.warning" language="fr">Avertissement</localized-string><localized-string key="admonition.caution" language="fr">Attention</localized-string><localized-string key="admonition.important" language="fr">Important</localized-string><localized-string key="admonition.safety_precautions" language="fr">Précautions de Sécurité</localized-string><localized-string key="admonition.editorial" language="fr">Note éditoriale</localized-string><localized-string key="title_prefixes.part" language="fr">Partie {{ var1 }}</localized-string><localized-string key="title_prefixes.amendment" language="fr">AMENDEMENT {{ var1 }}</localized-string><localized-string key="title_prefixes.corrigendum" language="fr">RECTIFICATIF TECHNIQUE {{ var1 }}</localized-string><localized-string key="title_prefixes.addendum" language="fr">ADDITIF {{ var1 }}</localized-string><localized-string key="title_prefixes.supplement" language="fr">SUPPLÉMENT {{ var1 }}</localized-string><localized-string key="title_prefixes.annex" language="fr">Annexe {{ var1 }}</localized-string><localized-string key="title_prefixes.appendix" language="fr">Appendice {{ var1 }}</localized-string><localized-string key="title_prefixes.extract" language="fr">EXTRAIT {{ var1 }}</localized-string><localized-string key="locality.section" language="fr">Section</localized-string><localized-string key="locality.clause" language="fr">Article</localized-string><localized-string key="locality.definition" language="fr">Définition</localized-string><localized-string key="locality.part" language="fr">Partie</localized-string><localized-string key="locality.paragraph" language="fr">Alinéa</localized-string><localized-string key="locality.chapter" language="fr">Chapitre</localized-string><localized-string key="locality.page" language="fr">Page</localized-string><localized-string key="locality.table" language="fr">Tableau</localized-string><localized-string key="locality.annex" language="fr">Annexe</localized-string><localized-string key="locality.figure" language="fr">Figure</localized-string><localized-string key="locality.example" language="fr">Exemple</localized-string><localized-string key="locality.note" language="fr">Note</localized-string><localized-string key="locality.formula" language="fr">Formule</localized-string><localized-string key="locality.appendix" language="fr">Appendice</localized-string><localized-string key="grammar_abbrevs.masculine" language="fr">masc</localized-string><localized-string key="grammar_abbrevs.feminine" language="fr">fem</localized-string><localized-string key="grammar_abbrevs.neuter" language="fr">neut</localized-string><localized-string key="grammar_abbrevs.common" language="fr">épicène</localized-string><localized-string key="grammar_abbrevs.singular" language="fr">sg</localized-string><localized-string key="grammar_abbrevs.dual" language="fr">duel</localized-string><localized-string key="grammar_abbrevs.plural" language="fr">pl</localized-string><localized-string key="grammar_abbrevs.isPreposition" language="fr">prép</localized-string><localized-string key="grammar_abbrevs.isParticiple" language="fr">part</localized-string><localized-string key="grammar_abbrevs.isAdjective" language="fr">adj</localized-string><localized-string key="grammar_abbrevs.isAdverb" language="fr">adv</localized-string><localized-string key="grammar_abbrevs.isNoun" language="fr">subst</localized-string><localized-string key="grammar_abbrevs.isVerb" language="fr">vb</localized-string><localized-string key="relatedterms.deprecates" language="fr">déprécie</localized-string><localized-string key="relatedterms.supersedes" language="fr">remplace</localized-string><localized-string key="relatedterms.narrower" language="fr">plus étroit</localized-string><localized-string key="relatedterms.broader" language="fr">plus large</localized-string><localized-string key="relatedterms.equivalent" language="fr">équivalent</localized-string><localized-string key="relatedterms.compare" language="fr">comparez</localized-string><localized-string key="relatedterms.contrast" language="fr">contrastez</localized-string><localized-string key="relatedterms.see" language="fr">voir</localized-string><localized-string key="relatedterms.seealso" language="fr">voir aussi</localized-string><localized-string key="Clause.sg" language="fr">Article</localized-string><localized-string key="Clause.pl" language="fr">Articles</localized-string><localized-string key="Definition.sg" language="fr">Définition</localized-string><localized-string key="Definition.pl" language="fr">Définitions</localized-string><localized-string key="Annex.sg" language="fr">Annexe</localized-string><localized-string key="Annex.pl" language="fr">Annexes</localized-string><localized-string key="Appendix.sg" language="fr">Appendice</localized-string><localized-string key="Appendix.pl" language="fr">Appendices</localized-string><localized-string key="Note.sg" language="fr">Note</localized-string><localized-string key="Note.pl" language="fr">Notes</localized-string><localized-string key="Note_%_à_l’article.sg" language="fr">Note % à l’article</localized-string><localized-string key="Note_%_à_l’article.pl" language="fr">Notes % à l’article</localized-string><localized-string key="List.sg" language="fr">Liste</localized-string><localized-string key="List.pl" language="fr">Listes</localized-string><localized-string key="Figure.sg" language="fr">Figure</localized-string><localized-string key="Figure.pl" language="fr">Figures</localized-string><localized-string key="Formula.sg" language="fr">Formule</localized-string><localized-string key="Formula.pl" language="fr">Formules</localized-string><localized-string key="Table.sg" language="fr">Tableau</localized-string><localized-string key="Table.pl" language="fr">Tableaux</localized-string><localized-string key="Requirement.sg" language="fr">Exigence</localized-string><localized-string key="Requirement.pl" language="fr">Exigences</localized-string><localized-string key="Recommendation.sg" language="fr">Recommandation</localized-string><localized-string key="Recommendation.pl" language="fr">Recommandations</localized-string><localized-string key="Permission.sg" language="fr">Autorisation</localized-string><localized-string key="Permission.pl" language="fr">Autorisations</localized-string><localized-string key="Example.sg" language="fr">Exemple</localized-string><localized-string key="Example.pl" language="fr">Exemples</localized-string><localized-string key="Part.sg" language="fr">Partie</localized-string><localized-string key="Part.pl" language="fr">Parties</localized-string><localized-string key="Section.sg" language="fr">Section</localized-string><localized-string key="Section.pl" language="fr">Sections</localized-string><localized-string key="Paragraph.sg" language="fr">Alinéa</localized-string><localized-string key="Paragraph.pl" language="fr">Alinéas</localized-string><localized-string key="Chapter.sg" language="fr">Chapitre</localized-string><localized-string key="Chapter.pl" language="fr">Chapitres</localized-string><localized-string key="Page.sg" language="fr">Page</localized-string><localized-string key="Page.pl" language="fr">Pages</localized-string><localized-string key="grammar.gender" language="fr">f</localized-string><localized-string key="Disposition.sg" language="fr">Disposition</localized-string><localized-string key="Disposition.pl" language="fr">Dispositions</localized-string><localized-string key="Déclaration.sg" language="fr">Déclaration</localized-string><localized-string key="Déclaration.pl" language="fr">Déclarations</localized-string><localized-string key="Descripteur.sg" language="fr">Descripteur</localized-string><localized-string key="Descripteur.pl" language="fr">Descripteurs</localized-string><localized-string key="Référence.sg" language="fr">Référence</localized-string><localized-string key="Référence.pl" language="fr">Références</localized-string><localized-string key="punct.colon" language="fr">:</localized-string><localized-string key="punct.comma" language="fr">,</localized-string><localized-string key="punct.enum-comma" language="fr">,</localized-string><localized-string key="punct.semicolon" language="fr">;</localized-string><localized-string key="punct.period" language="fr">.</localized-string><localized-string key="punct.close-paren" language="fr">)</localized-string><localized-string key="punct.open-paren" language="fr">(</localized-string><localized-string key="punct.close-bracket" language="fr">]</localized-string><localized-string key="punct.open-bracket" language="fr">[</localized-string><localized-string key="punct.question-mark" language="fr">?</localized-string><localized-string key="punct.exclamation-mark" language="fr">!</localized-string><localized-string key="punct.em-dash" language="fr">—</localized-string><localized-string key="punct.en-dash" language="fr">–</localized-string><localized-string key="punct.number-en-dash" language="fr">–</localized-string><localized-string key="punct.open-quote" language="fr">«</localized-string><localized-string key="punct.close-quote" language="fr">»</localized-string><localized-string key="punct.open-nested-quote" language="fr">“</localized-string><localized-string key="punct.close-nested-quote" language="fr">”</localized-string><localized-string key="punct.ellipse" language="fr">…</localized-string><localized-string key="all_rights_reserved" language="fr">Tous droits réservés</localized-string><localized-string key="reference_number" language="fr">Numéro de référence</localized-string><localized-string key="reference_number_abbrev" language="fr">Réf. №</localized-string><localized-string key="price_based_on" language="fr">Prix basé sur % pages</localized-string><localized-string key="price" language="fr">Prix</localized-string><localized-string key="date_first_printing" language="fr">Date de la première impression</localized-string><localized-string key="date_printing" language="fr">Date de la {{ var1 | ordinal_word: '', 'f' }} impression</localized-string><localized-string key="descriptor" language="fr">Descripteur</localized-string><localized-string key="reference" language="fr">Référence</localized-string><localized-string key="under_preparation" language="fr">En cours d'élaboration. Stade au moment de la publication: %.</localized-string><localized-string key="withdrawn" language="fr">Retiré.</localized-string><localized-string key="cancelled_and_replaced" language="fr">Annulé et remplacé par %.</localized-string><localized-string key="date" language="fr">Date</localized-string><localized-string key="secretariat" language="fr">Secrétariat</localized-string><localized-string key="edition_ordinal_old" language="fr">{{ var1 | ordinal_num: 'edition', '' }} ÉDITION</localized-string><localized-string key="edition_replacement" language="fr">Cette {{ var1 | ordinal_word: 'edition', '' }} édition annule et remplace la {{ var2 | ordinal_word: 'edition', '' }} édition</localized-string><localized-string key="termsrelated" language="fr">Termes liés</localized-string><localized-string key="availablefrom" language="fr">Disponible sur</localized-string><localized-string key="voting_begins_on" language="fr">Début de vote</localized-string><localized-string key="voting_terminates_on" language="fr">Vote clos le</localized-string><localized-string key="corrected_version" language="fr">Version corrigée</localized-string><localized-string key="fast-track-procedure" language="fr">Procédure accélérée</localized-string><localized-string key="classification-UDC" language="fr">CDU</localized-string><localized-string key="formerly_id" language="fr">(précédemment %)</localized-string><localized-string key="was_developed_by" language="fr">%1 a été élaboré par %2</localized-string><localized-string key="iso-cen-parallel" language="fr">TRAITEMENT PARALLÈLE ISO/CEN</localized-string><localized-string key="draft_comment_1" language="fr">Ce document est un projet diffusé pour observations et approbation. Il est donc susceptible de modification et ne peut être cité comme norme internationale avant sa publication en tant que telle.</localized-string><localized-string key="draft_comment_2" language="fr">Outre le fait d’être examinés pour établir s’ils sont acceptables à des fins industrielles, technologiques et commerciales, ainsi que du point de vue des utilisateurs, les projets de normes internationales doivent parfois être considérés du point de vue de leur possibilité de devenir des normes pouvant servir de référence dans la réglementation nationale.</localized-string><localized-string key="draft_comment_3" language="fr">Les destinataires du présent projet sont invités à présenter, avec leurs observations, notification des droits de propriété dont ils auraient éventuellement connaissance et à fournir une documentation explicative.</localized-string><localized-string key="website" language="fr">site web</localized-string><localized-string key="doctype_dict.international-standard" language="fr">Norme internationale</localized-string><localized-string key="doctype_dict.technical-specification" language="fr">Spécification technique</localized-string><localized-string key="doctype_dict.technical-report" language="fr">Rapport technique</localized-string><localized-string key="doctype_dict.publicly-available-specification" language="fr">Spécification disponible publiquement</localized-string><localized-string key="doctype_dict.international-workshop-agreement" language="fr">Accord internationale d’atelier</localized-string><localized-string key="doctype_dict.guide" language="fr">Guide</localized-string><localized-string key="doctype_dict.amendment" language="fr">Amendement</localized-string><localized-string key="doctype_dict.addendum" language="fr">Additif</localized-string><localized-string key="doctype_dict.supplement" language="fr">Supplément</localized-string><localized-string key="doctype_dict.extract" language="fr">Extrait</localized-string><localized-string key="doctype_dict.technical-corrigendum" language="fr">Rectificatif technique</localized-string><localized-string key="doctype_dict.directive" language="fr">Directive</localized-string><localized-string key="doctype_dict.committee-document" language="fr">Document du comité</localized-string><localized-string key="doctype_dict.recommendation" language="fr">Recommandation ISO</localized-string><localized-string key="doctype_dict.interpretation-sheet" language="fr">Feuille d’interprétation</localized-string><localized-string key="contributor_role_desc_dict.Technical_committee" language="fr">Comité technique</localized-string><localized-string key="stage_dict.00" language="fr">Élément de travail préliminaire</localized-string><localized-string key="stage_dict.10" language="fr">Nouvelle proposition d'élément de travail</localized-string><localized-string key="stage_dict.20" language="fr">Brouillon de travail</localized-string><localized-string key="stage_dict.30" language="fr">Projet de comité</localized-string><localized-string key="40.international-standard" language="fr">Projet Norme internationale</localized-string><localized-string key="40.technical-specification" language="fr">Projet Spécification technique</localized-string><localized-string key="40.technical-report" language="fr">Projet Rapport technique</localized-string><localized-string key="40.publicly-available-specification" language="fr">Projet Spécification disponible publiquement</localized-string><localized-string key="40.international-workshop-agreement" language="fr">Projet Accord internationale d’atelier</localized-string><localized-string key="40.guide" language="fr">Projet Guide</localized-string><localized-string key="40.amendment" language="fr">Projet Amendement</localized-string><localized-string key="40.technical-corrigendum" language="fr">Projet Rectificatif technique</localized-string><localized-string key="40.directive" language="fr">Projet Directive</localized-string><localized-string key="50.international-standard" language="fr">Projet final Norme internationale</localized-string><localized-string key="50.technical-specification" language="fr">Projet final spécification technique</localized-string><localized-string key="50.technical-report" language="fr">Projet final rapport technique</localized-string><localized-string key="50.publicly-available-specification" language="fr">Projet final spécification disponible publiquement</localized-string><localized-string key="50.international-workshop-agreement" language="fr">Projet final l’accord internationale d’atelier</localized-string><localized-string key="50.guide" language="fr">Projet final guide</localized-string><localized-string key="50.amendment" language="fr">Projet final l’amendement</localized-string><localized-string key="50.technical-corrigendum" language="fr">Projet final rectificatif technique</localized-string><localized-string key="50.directive" language="fr">Projet final directive</localized-string><localized-string key="60.international-standard" language="fr">Norme internationale</localized-string><localized-string key="60.technical-specification" language="fr">Spécification technique</localized-string><localized-string key="60.technical-report" language="fr">Rapport technique</localized-string><localized-string key="60.publicly-available-specification" language="fr">Spécification disponible publiquement</localized-string><localized-string key="60.international-workshop-agreement" language="fr">Accord internationale d’atelier</localized-string><localized-string key="60.guide" language="fr">Guide</localized-string><localized-string key="60.amendment" language="fr">Amendement</localized-string><localized-string key="60.technical-corrigendum" language="fr">Rectificatif technique</localized-string><localized-string key="60.directive" language="fr">Directive</localized-string><localized-string key="stage_dict.90" language="fr">Révision</localized-string><localized-string key="stage_dict.95" language="fr">Retrait</localized-string><localized-string key="Projet_Norme_internationale.coverpage" language="fr">PROJET<br/>Norme internationale</localized-string><localized-string key="Projet_Norme_internationale.firstpage" language="fr">PROJET de Norme internationale</localized-string><localized-string key="Projet_Spécification_technique.coverpage" language="fr">PROJET<br/>Spécification technique</localized-string><localized-string key="Projet_Spécification_technique.firstpage" language="fr">PROJET de Spécification technique</localized-string><localized-string key="Projet_Rapport_technique.coverpage" language="fr">PROJET<br/>Rapport technique</localized-string><localized-string key="Projet_Rapport_technique.firstpage" language="fr">PROJET de Rapport technique</localized-string><localized-string key="Projet_Spécification_disponible_publiquement.coverpage" language="fr">PROJET<br/>Spécification disponible publiquement</localized-string><localized-string key="Projet_Spécification_disponible_publiquement.firstpage" language="fr">PROJET de Spécification disponible publiquement</localized-string><localized-string key="Projet_Accord_internationale_d’atelier.coverpage" language="fr">PROJET<br/>Accord internationale d’atelier</localized-string><localized-string key="Projet_Accord_internationale_d’atelier.firstpage" language="fr">PROJET de Accord internationale d’atelier</localized-string><localized-string key="Projet_Guide.coverpage" language="fr">PROJET<br/>Guide</localized-string><localized-string key="Projet_Guide.firstpage" language="fr">PROJET de Guide</localized-string><localized-string key="Projet_Amendement.coverpage" language="fr">PROJET<br/>Amendement</localized-string><localized-string key="Projet_Amendement.firstpage" language="fr">PROJET de Amendement</localized-string><localized-string key="Projet_Rectificatif_technique.coverpage" language="fr">PROJET<br/>Rectificatif technique</localized-string><localized-string key="Projet_Rectificatif_technique.firstpage" language="fr">PROJET de Rectificatif technique</localized-string><localized-string key="Projet_Directive.coverpage" language="fr">PROJET<br/>Directive</localized-string><localized-string key="Projet_Directive.firstpage" language="fr">PROJET de Directive</localized-string><localized-string key="Projet_final_Norme_internationale.coverpage" language="fr">PROJET FINAL<br/>Norme internationale</localized-string><localized-string key="Projet_final_Norme_internationale.firstpage" language="fr">PROJET FINAL de Norme internationale</localized-string><localized-string key="Projet_final_spécification_technique.coverpage" language="fr">PROJET FINAL<br/>Spécification technique</localized-string><localized-string key="Projet_final_spécification_technique.firstpage" language="fr">PROJET FINAL de Spécification technique</localized-string><localized-string key="Projet_final_rapport_technique.coverpage" language="fr">PROJET FINAL<br/>Rapport technique</localized-string><localized-string key="Projet_final_rapport_technique.firstpage" language="fr">PROJET FINAL de Rapport technique</localized-string><localized-string key="Projet_final_spécification_disponible_publiquement.coverpage" language="fr">PROJET FINAL<br/>Spécification disponible publiquement</localized-string><localized-string key="Projet_final_spécification_disponible_publiquement.firstpage" language="fr">PROJET FINAL de Spécification disponible publiquement</localized-string><localized-string key="Projet_final_l’accord_internationale_d’atelier.coverpage" language="fr">PROJET FINAL<br/>Spécification disponible publiquement</localized-string><localized-string key="Projet_final_l’accord_internationale_d’atelier.firstpage" language="fr">PROJET FINAL de Spécification disponible publiquement</localized-string><localized-string key="Projet_final_guide.coverpage" language="fr">PROJET<br/>Guide</localized-string><localized-string key="Projet_final_guide.firstpage" language="fr">PROJET FINAL de Guide</localized-string><localized-string key="Projet_final_l’amendement.coverpage" language="fr">PROJET FINAL<br/>Amendement</localized-string><localized-string key="Projet_final_l’amendement.firstpage" language="fr">PROJET FINAL de Amendement</localized-string><localized-string key="Projet_final_rectificatif_technique.coverpage" language="fr">PROJET FINAL<br/>Rectificatif technique</localized-string><localized-string key="Projet_final_rectificatif_technique.firstpage" language="fr">PROJET FINAL de Rectificatif technique</localized-string><localized-string key="Projet_final_directive.coverpage" language="fr">PROJET FINAL<br/>Directive</localized-string><localized-string key="Projet_final_directive.firstpage" language="fr">PROJET FINAL de Directive</localized-string><localized-string key="modspec.provision" language="fr">Disposition</localized-string><localized-string key="modspec.conformancetest" language="fr">Test de conformité</localized-string><localized-string key="introduction_iev" language="fr">INTRODUCTION<br/>Principes d’établissement et règles suivies</localized-string><localized-string key="IEC" language="fr">COMMISSION ELECTROTECHNIQUE INTERNATIONALE</localized-string><localized-string key="section_iev" language="fr">Section</localized-string><localized-string key="price-code" language="fr">Code prix</localized-string><localized-string key="title" language="fr">Titre</localized-string><localized-string key="proposed_stability_date" language="fr">DATE DE STABILITÉ PROPOSÉE</localized-string><localized-string key="tc_sc_note" language="fr">Note des officiers TC/SC</localized-string><localized-string key="function_dict.emc" language="fr">Publication fondamentale en CEM</localized-string><localized-string key="function_dict.safety" language="fr">Publication fondamentale de sécurité</localized-string><localized-string key="function_dict.environment" language="fr">Publication fondamentale sur l’environnement</localized-string><localized-string key="function_dict.quality-assurance" language="fr">Publication fondamentale sur l’assurance de la qualité</localized-string><localized-string key="horizontal_dict.true" language="fr">Norme horizontale</localized-string><localized-string key="language" language="fr">fr</localized-string><localized-string key="script" language="fr">Latn</localized-string></localized-strings><metanorma-extension><semantic-metadata><stage-published>true</stage-published></semantic-metadata>
+<presentation-metadata><output-extensions>xml,doc,html,pdf,sts,rxl</output-extensions><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>3</doc-toc-heading-levels><pdf-toc-heading-levels>3</pdf-toc-heading-levels></presentation-metadata><source-highlighter-css>sourcecode table td { padding: 5px; }
+sourcecode table pre { margin: 0; }
+sourcecode, sourcecode .w {
+  color: #444444;
+}
+sourcecode .cp {
+  color: #CC00A3;
+}
+sourcecode .cs {
+  color: #CC00A3;
+}
+sourcecode .c, sourcecode .ch, sourcecode .cd, sourcecode .cm, sourcecode .cpf, sourcecode .c1 {
+  color: #FF0000;
+}
+sourcecode .kc {
+  color: #C34E00;
+}
+sourcecode .kd {
+  color: #0000FF;
+}
+sourcecode .kr {
+  color: #007575;
+}
+sourcecode .k, sourcecode .kn, sourcecode .kp, sourcecode .kt, sourcecode .kv {
+  color: #0000FF;
+}
+sourcecode .s, sourcecode .sb, sourcecode .sc, sourcecode .ld, sourcecode .sd, sourcecode .s2, sourcecode .se, sourcecode .sh, sourcecode .si, sourcecode .sx, sourcecode .sr, sourcecode .s1, sourcecode .ss {
+  color: #009C00;
+}
+sourcecode .sa {
+  color: #0000FF;
+}
+sourcecode .nb, sourcecode .bp {
+  color: #C34E00;
+}
+sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+sourcecode .esc {
+  color: #009C00;
+}
+sourcecode .m, sourcecode .mb, sourcecode .mf, sourcecode .mh, sourcecode .mi, sourcecode .il, sourcecode .mo, sourcecode .mx, sourcecode .l {
+  color: #C34E00;
+}
+sourcecode .dl {
+  color: #009C00;
+}
+sourcecode .n, sourcecode .na, sourcecode .nc, sourcecode .nd, sourcecode .ne, sourcecode .nf, sourcecode .fm, sourcecode .ni, sourcecode .nl, sourcecode .nn, sourcecode .no, sourcecode .nx, sourcecode .py, sourcecode .nv, sourcecode .vc, sourcecode .vg, sourcecode .vi, sourcecode .vm {
+  color: #007575;
+}
+sourcecode .o, sourcecode .ow {
+  font-weight: bold;
+}
+sourcecode .p, sourcecode .pi, sourcecode .g, sourcecode .x {
+  color: #444444;
+}
+sourcecode .ge {
+  font-style: italic;
+}
+sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+sourcecode .gs {
+  font-weight: bold;
+}
+sourcecode .gh, sourcecode .gu, sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+sourcecode .gd {
+  color: #FF0000;
+}
+sourcecode .gi {
+  color: #009C00;
+}
+sourcecode .gl, sourcecode .go, sourcecode .gt {
+  color: #808080;
+}
+sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</source-highlighter-css></metanorma-extension>
+<boilerplate><copyright-statement>
+
+<clause id="_551f16f2-9e45-abac-eef6-47b53c49c43b" inline-header="false" obligation="normative" semx-id="_551f16f2-9e45-abac-eef6-47b53c49c43b"><p id="boilerplate-year" anchor="boilerplate-year" semx-id="_8b14893c-2d78-89ec-2f8a-2fa452f9cd6f">Copyright © 2015 IEC, Geneva, Switzerland</p>
+
+<p id="boilerplate-message" anchor="boilerplate-message" semx-id="_2b279bc5-b0ba-4451-755c-6b00d81f1132">All rights reserved. Unless otherwise specified, no part of this publication may be reproduced or utilized in any form or by any means, electronic or mechanical, including photocopying and microfilm, without permission in writing from either IEC or IEC’s member National Committee in the country of the requester. If you have any questions about IEC copyright or have an enquiry about obtaining additional rights to this publication, please contact the address below or your local IEC member National Committee for further information.</p>
+
+<p id="boilerplate-name" anchor="boilerplate-name" semx-id="_86fac537-a996-3f9b-2d46-667d9f9bfa6f">IEC Central Office</p>
+
+<p id="boilerplate-address" anchor="boilerplate-address" align="left" semx-id="_ee83f0bf-382b-6fef-cf26-ce8c3bf25b89">3, rue de Varembé<br/> CH-1211 Geneva 20<br/> Switzerland<br/> Tel.: +41 22 919 02 11<br/> <link target="mailto:info@iec.ch" id="_ecf67adc-77b5-cdfd-0eb0-0e9f79f5adbb">info@iec.ch</link><semx element="link" source="_ecf67adc-77b5-cdfd-0eb0-0e9f79f5adbb"><fmt-link target="mailto:info@iec.ch">info@iec.ch</fmt-link></semx><br/> <link target="https://www.iec.ch" id="_34b42615-23e6-55d0-35aa-d7588681c27b">www.iec.ch</link><semx element="link" source="_34b42615-23e6-55d0-35aa-d7588681c27b"><fmt-link target="https://www.iec.ch">www.iec.ch</fmt-link></semx></p>
+</clause>
+</copyright-statement>
+
+<legal-statement>
+
+<clause id="_6d9bb5bd-f619-6c25-b031-9e04b321633b" inline-header="false" obligation="normative" semx-id="_6d9bb5bd-f619-6c25-b031-9e04b321633b"><ol id="_1c26943c-54cb-fb47-84f6-f6c8d9d6fb3d" type="arabic" semx-id="_1c26943c-54cb-fb47-84f6-f6c8d9d6fb3d"><li id="_4ada6b21-2e7e-c174-8370-ef984f19e039"><fmt-name id="_33e56048-eb15-4cd5-5424-ad4fa8371b7b"><semx element="autonum" source="_485145fb-90aa-45df-1d53-aca7c8d741db">1</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_790fdfde-bdc9-8d71-f20c-edbd7f459bf9" semx-id="_790fdfde-bdc9-8d71-f20c-edbd7f459bf9">The International Electrotechnical Commission (IEC) is a worldwide organization for standardization comprising all national electrotechnical committees (IEC National Committees). The object of IEC is to promote international co-operation on all questions concerning standardization in the electrical and electronic fields. To this end and in addition to other activities, IEC publishes International Standards, Technical Specifications, Technical Reports, Publicly Available Specifications (PAS) and Guides (hereafter referred to as “IEC Publication(s)”). Their preparation is entrusted to technical committees; any IEC National Committee interested in the subject dealt with may participate in this preparatory work. International, governmental and non-governmental organizations liaising with the IEC also participate in this preparation. IEC collaborates closely with the International Organization for Standardization (ISO) in accordance with conditions determined by agreement between the two organizations.</p>
+</li>
+<li id="_d6b36739-b641-d4ad-9bed-3b7e7e2078d8"><fmt-name id="_0b798e72-68ad-cfe7-6dc7-c0ddcbe543fb"><semx element="autonum" source="_4907339f-91dd-ada1-1a89-82a557b79b8d">2</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_7ae6906d-2775-f9a3-9f17-563223c6eab2" semx-id="_7ae6906d-2775-f9a3-9f17-563223c6eab2">The formal decisions or agreements of IEC on technical matters express, as nearly as possible, an international consensus of opinion on the relevant subjects since each technical committee has representation from all interested IEC National Committees.</p>
+</li>
+<li id="_cfb8ff2d-f870-de4d-75a6-a59b718ffa3f"><fmt-name id="_370f6f94-0081-002f-fc44-6bc981ad916a"><semx element="autonum" source="_8d07663d-2e96-813b-dca1-3b6c89ebc858">3</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_fe4cf1b5-46dd-16ea-97ac-783227276906" semx-id="_fe4cf1b5-46dd-16ea-97ac-783227276906">IEC Publications have the form of recommendations for international use and are accepted by IEC National Committees in that sense. While all reasonable efforts are made to ensure that the technical content of IEC Publications is accurate, IEC cannot be held responsible for the way in which they are used or for any misinterpretation by any end user.</p>
+</li>
+<li id="_31329d24-bc6b-6179-d8fd-919bfc53421b"><fmt-name id="_c7c84cb6-cf36-c7be-7888-a494ba74d6c8"><semx element="autonum" source="_e8f54799-9551-f879-7680-03b64b69d1c5">4</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_5b465e3c-da6f-8594-d044-2bc2e766ea08" semx-id="_5b465e3c-da6f-8594-d044-2bc2e766ea08">In order to promote international uniformity, IEC National Committees undertake to apply IEC Publications transparently to the maximum extent possible in their national and regional publications. Any divergence between any IEC Publication and the corresponding national or regional publication shall be clearly indicated in the latter.</p>
+</li>
+<li id="_776938cb-5043-bb76-7dcc-8f4ebc745c92"><fmt-name id="_9789db55-64aa-9bf5-7f5c-0673624d5e5a"><semx element="autonum" source="_d4b934f4-ef27-9353-c08d-5f980bbbbf84">5</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_0e41cffc-7a70-9aa1-3587-1168b98df516" semx-id="_0e41cffc-7a70-9aa1-3587-1168b98df516">IEC itself does not provide any attestation of conformity. Independent certification bodies provide conformity assessment services and, in some areas, access to IEC marks of conformity. IEC is not responsible for any services carried out by independent certification bodies.</p>
+</li>
+<li id="_233f38a0-ad25-6282-c358-9ce340d680a7"><fmt-name id="_d0604a6c-e73b-d360-0494-15adbeb7d7d5"><semx element="autonum" source="_bf47d1c5-5d53-a4a7-5898-91cada397978">6</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_24987bb7-f72c-f978-4202-69b50bdeb390" semx-id="_24987bb7-f72c-f978-4202-69b50bdeb390">All users should ensure that they have the latest edition of this publication.</p>
+</li>
+<li id="_dd5fc6cc-4457-0aa7-87d5-aa7264ed2d84"><fmt-name id="_d33d82d6-2dc8-f5f2-da2c-04d9afdf040c"><semx element="autonum" source="_99f5e2ff-b22c-9194-bd3e-821c5ea10b74">7</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_42228d4d-9ec2-01ed-2efe-78e94300f96f" semx-id="_42228d4d-9ec2-01ed-2efe-78e94300f96f">No liability shall attach to IEC or its directors, employees, servants or agents including individual experts and members of its technical committees and IEC National Committees for any personal injury, property damage or other damage of any nature whatsoever, whether direct or indirect, or for costs (including legal fees) and expenses arising out of the publication, use of, or reliance upon, this IEC Publication or any other IEC Publications.</p>
+</li>
+<li id="_4299cdaa-af94-b912-8d7c-aa40114ef050"><fmt-name id="_e06ff0c7-2326-ada3-a68c-eb37b27f46c1"><semx element="autonum" source="_177d6653-d292-8b09-1e59-f4339fcea578">8</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_5229e4ae-c0c0-b243-2add-8a112c3678cd" semx-id="_5229e4ae-c0c0-b243-2add-8a112c3678cd">Attention is drawn to the Normative references cited in this publication. Use of the referenced publications is indispensable for the correct application of this publication.</p>
+</li>
+<li id="_e75c1612-bc87-34e9-e2d3-fd52c5ed7a26"><fmt-name id="_fc0037c0-c12c-82a3-a43c-e7fed441edda"><semx element="autonum" source="_96c65757-dcf5-7a84-024a-65e5c99778e9">9</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_241f38c0-8e78-612a-032b-79ebfba30d20" semx-id="_241f38c0-8e78-612a-032b-79ebfba30d20">Attention is drawn to the possibility that some of the elements of this IEC Publication may be the subject of patent rights. IEC shall not be held responsible for identifying any or all such patent rights.</p>
+</li>
+</ol>
+</clause>
+</legal-statement>
+
+<feedback-statement>
+
+<clause id="_25b6f24e-1584-3501-b7ff-e21b7d6ccc40" inline-header="false" obligation="normative" semx-id="_25b6f24e-1584-3501-b7ff-e21b7d6ccc40">
+<title id="_fb29c0d4-fd96-207f-7e40-6d2f6bb85a39" semx-id="_8036b36a-73f4-6ed5-b829-71f54a1c8f04">About the IEC</title><fmt-title depth="1" id="_b4acf328-e166-a6ce-bef1-eed4b1e3621e"><semx element="title" source="_fb29c0d4-fd96-207f-7e40-6d2f6bb85a39">About the IEC</semx></fmt-title>
+<p id="_fd31f4c9-d68c-b23b-88c9-d0978e7804df" semx-id="_fd31f4c9-d68c-b23b-88c9-d0978e7804df">The International Electrotechnical Commission (IEC) is the leading global organization that prepares and publishes International Standards for all electrical, electronic and related technologies.</p>
+</clause>
+
+<clause id="_3e759cc3-e6c8-530f-c8fd-f08179a0511b" inline-header="false" obligation="normative" semx-id="_3e759cc3-e6c8-530f-c8fd-f08179a0511b">
+<title id="_8112eb6c-4008-5ed4-2ae8-5320cf2ee0f5" semx-id="_58e88b5e-badb-aa87-2c7b-e4a5155b128a">About IEC publications</title><fmt-title depth="1" id="_9a12e267-6695-dc80-19b5-126dd3a3bf8e"><semx element="title" source="_8112eb6c-4008-5ed4-2ae8-5320cf2ee0f5">About IEC publications</semx></fmt-title>
+<p id="_6ef439f0-f2d1-8916-adca-c35bd137233d" semx-id="_6ef439f0-f2d1-8916-adca-c35bd137233d">The technical content of IEC publications is kept under constant review by the IEC. Please make sure that you have the latest edition, a corrigenda or an amendment might have been published.</p>
+</clause>
+
+<clause id="_2fdcc4cb-fcc4-c770-e780-63131b8673a1" inline-header="false" obligation="normative" semx-id="_2fdcc4cb-fcc4-c770-e780-63131b8673a1"><clause id="_f39a5668-0034-d16d-32d5-4743bb834fd0" inline-header="false" obligation="normative" semx-id="_f39a5668-0034-d16d-32d5-4743bb834fd0">
+<title id="_0eed91d0-ae7f-f0f3-f3e6-97594fd0aa1b" semx-id="_0e9ad2e8-b4f9-f7de-05fa-90c0d5ae3064">IEC Catalogue — <link target="https://webstore.iec.ch/catalogue:">webstore.iec.ch/catalogue</link></title><fmt-title depth="2" id="_211e967b-14c8-5dfd-4386-f1dbb8deb4f8"><semx element="title" source="_0eed91d0-ae7f-f0f3-f3e6-97594fd0aa1b">IEC Catalogue — <link target="https://webstore.iec.ch/catalogue:" id="_cdad1f04-afd4-96c8-cec6-4409a14550a5">webstore.iec.ch/catalogue</link><semx element="link" source="_cdad1f04-afd4-96c8-cec6-4409a14550a5"><fmt-link target="https://webstore.iec.ch/catalogue:">webstore.iec.ch/catalogue</fmt-link></semx></semx></fmt-title>
+<p id="_b7d2155c-b28a-a283-d06f-735d3c789f50" semx-id="_b7d2155c-b28a-a283-d06f-735d3c789f50">The stand-alone application for consulting the entire bibliographical information on IEC International Standards, Technical Specifications, Technical Reports and other documents. Available for PC, Mac OS, Android Tablets and iPad.</p>
+</clause>
+
+<clause id="_18219b56-d39f-f38a-4040-75ab97c45bed" inline-header="false" obligation="normative" semx-id="_18219b56-d39f-f38a-4040-75ab97c45bed">
+<title id="_006e584e-a837-af08-f174-7dec30425929" semx-id="_55110c6d-e529-9d24-ecbc-7d977ca0f6df">IEC publications search — <link target="https://www.iec.ch/searchpub:">www.iec.ch/searchpub</link></title><fmt-title depth="2" id="_617ac02b-510d-f7d5-2711-5a57556afd48"><semx element="title" source="_006e584e-a837-af08-f174-7dec30425929">IEC publications search — <link target="https://www.iec.ch/searchpub:" id="_4cc19b72-9fd8-7226-e739-d330be19c1be">www.iec.ch/searchpub</link><semx element="link" source="_4cc19b72-9fd8-7226-e739-d330be19c1be"><fmt-link target="https://www.iec.ch/searchpub:">www.iec.ch/searchpub</fmt-link></semx></semx></fmt-title>
+<p id="_fd434813-3395-dec6-528c-3adf6a59b5e4" semx-id="_fd434813-3395-dec6-528c-3adf6a59b5e4">The advanced search enables to find IEC publications by a variety of criteria (reference number, text, technical committee,…​). It also gives information on projects, replaced and withdrawn publications.</p>
+</clause>
+
+<clause id="_25734d7a-b1d1-8da6-f5da-8c9698abfd9b" inline-header="false" obligation="normative" semx-id="_25734d7a-b1d1-8da6-f5da-8c9698abfd9b">
+<title id="_6c01ce22-4dd3-9aff-360c-388f98ba0082" semx-id="_37de3322-56c7-76f2-0526-74009a9a5e93">IEC Just Published — <link target="https://webstore.iec.ch/justpublished:">webstore.iec.ch/justpublished</link></title><fmt-title depth="2" id="_6db0c56d-6fed-6b5c-3924-ff6e694bd276"><semx element="title" source="_6c01ce22-4dd3-9aff-360c-388f98ba0082">IEC Just Published — <link target="https://webstore.iec.ch/justpublished:" id="_ed5af020-b2c2-cf00-8a41-3710bf5833b9">webstore.iec.ch/justpublished</link><semx element="link" source="_ed5af020-b2c2-cf00-8a41-3710bf5833b9"><fmt-link target="https://webstore.iec.ch/justpublished:">webstore.iec.ch/justpublished</fmt-link></semx></semx></fmt-title>
+<p id="_699dcb39-c384-3b6c-301e-5473188652bd" semx-id="_699dcb39-c384-3b6c-301e-5473188652bd">Stay up to date on all new IEC publications. Just Published details all new publications released. Available online and also once a month by email.</p>
+</clause>
+
+<clause id="_4fd18675-a7c1-ee59-8bb0-220564fab1f1" inline-header="false" obligation="normative" semx-id="_4fd18675-a7c1-ee59-8bb0-220564fab1f1">
+<title id="_5ac4bb89-6acd-bb7d-a356-756c83772318" semx-id="_f6ee0492-0155-7d12-5efe-2d75927f5fdd">Electropedia — <link target="http://www.electropedia.org">www.electropedia.org</link></title><fmt-title depth="2" id="_2e42c02d-446d-ba9f-e5c6-8e293f3ad680"><semx element="title" source="_5ac4bb89-6acd-bb7d-a356-756c83772318">Electropedia — <link target="http://www.electropedia.org" id="_9235f586-6d55-c4db-0f76-5512210cc3ab">www.electropedia.org</link><semx element="link" source="_9235f586-6d55-c4db-0f76-5512210cc3ab"><fmt-link target="http://www.electropedia.org">www.electropedia.org</fmt-link></semx></semx></fmt-title>
+<p id="_66c4eeb6-afca-d7f8-a5de-fb1c3c6c078d" semx-id="_66c4eeb6-afca-d7f8-a5de-fb1c3c6c078d">The world’s leading online dictionary of electronic and electrical terms containing more than 30 000 terms and definitions in English and French, with equivalent terms in 14 additional languages. Also known as the International Electrotechnical Vocabulary (IEV) online.</p>
+</clause>
+
+<clause id="_01f6a03c-6374-2388-9485-9b4699b06c5b" inline-header="false" obligation="normative" semx-id="_01f6a03c-6374-2388-9485-9b4699b06c5b">
+<title id="_8a315222-edaa-2982-6903-3561cdf582ba" semx-id="_1343edf5-ff35-221c-2fa1-2294b56d10ef">IEC Glossary — <link target="http://std.iec.ch/glossary:">std.iec.ch/glossary</link></title><fmt-title depth="2" id="_90afcb7e-c03b-b94f-c76e-ee89961f3fcd"><semx element="title" source="_8a315222-edaa-2982-6903-3561cdf582ba">IEC Glossary — <link target="http://std.iec.ch/glossary:" id="_30ecc217-7bb1-9022-8525-61e511aed13e">std.iec.ch/glossary</link><semx element="link" source="_30ecc217-7bb1-9022-8525-61e511aed13e"><fmt-link target="http://std.iec.ch/glossary:">std.iec.ch/glossary</fmt-link></semx></semx></fmt-title>
+<p id="_e701236d-57c5-8e61-6184-c99424256b72" semx-id="_e701236d-57c5-8e61-6184-c99424256b72">More than 55 000 electrotechnical terminology entries in English and French extracted from the Terms and Definitions clause of IEC publications issued since 2002. Some entries have been collected from earlier publications of IEC TC 37, 77, 86 and CISPR.</p>
+</clause>
+
+<clause id="_893b7ae5-f547-f556-8cb6-1f9ff6d4bdbf" inline-header="false" obligation="normative" semx-id="_893b7ae5-f547-f556-8cb6-1f9ff6d4bdbf">
+<title id="_57e22513-d7a1-5642-bb6c-de97a2026286" semx-id="_dd666940-b55d-eecb-2b35-5a01bdd92718">IEC Customer Service Centre — <link target="https://webstore.iec.ch/csc:">webstore.iec.ch/csc</link></title><fmt-title depth="2" id="_bab4c034-be10-f0ac-a9e0-278fb2412d02"><semx element="title" source="_57e22513-d7a1-5642-bb6c-de97a2026286">IEC Customer Service Centre — <link target="https://webstore.iec.ch/csc:" id="_4c87bc70-889e-9a67-2776-6ba2ba7527e0">webstore.iec.ch/csc</link><semx element="link" source="_4c87bc70-889e-9a67-2776-6ba2ba7527e0"><fmt-link target="https://webstore.iec.ch/csc:">webstore.iec.ch/csc</fmt-link></semx></semx></fmt-title>
+<p id="_c9749af4-e2ef-50eb-6a11-320e83f024b5" semx-id="_c9749af4-e2ef-50eb-6a11-320e83f024b5">If you wish to give us your feedback on this publication or need further assistance, please contact the Customer Service Centre: <link target="mailto:csc@iec.ch" id="_17fd2c00-399b-aaf2-3469-73280b8684c7">csc@iec.ch</link><semx element="link" source="_17fd2c00-399b-aaf2-3469-73280b8684c7"><fmt-link target="mailto:csc@iec.ch">csc@iec.ch</fmt-link></semx>.</p>
+</clause>
+</clause>
+</feedback-statement>
+</boilerplate><preface><clause type="toc" id="_13d7055e-30fc-845a-c60e-8972faf092d9" displayorder="1"><fmt-title depth="1" id="_b7371af6-75a1-52fa-2891-5c5f9a06aa7c">Contents</fmt-title></clause><pagebreak displayorder="2"/><p class="zzSTDTitle1" displayorder="3">INTERNATIONAL ELECTROTECHNICAL COMMISSION</p>
+<p class="zzSTDTitle1" displayorder="4">____________</p><p class="zzSTDTitle1" displayorder="5"> </p>
+<p class="zzSTDTitle1" displayorder="6"><strong>INTERNATIONAL ELECTROTECHNICAL VOCABULARY —</strong></p>
+<p class="zzSTDTitle1" displayorder="7"> </p>
+<p class="zzSTDTitle2" displayorder="8"><strong>Part 192: Dependability</strong><p>
+
+<p class="zzSTDTitle1"> </p>
+</p></p>
+<foreword id="_bc510ed0-a3fb-4903-0aeb-1d14d5693e66" obligation="informative" semx-id="_bc510ed0-a3fb-4903-0aeb-1d14d5693e66" displayorder="9">
+<title id="_c5081f26-ddc3-f2fd-fe29-64dcfae64da3" semx-id="_6f6d5a4d-5467-7267-6bec-793a9226f694">FOREWORD</title><fmt-title depth="1" id="_9dfae3ac-61be-70d5-fa02-433970216f3c"><semx element="title" source="_c5081f26-ddc3-f2fd-fe29-64dcfae64da3">FOREWORD</semx></fmt-title><clause type="boilerplate_legal" id="_638f3958-cd6e-c3fc-346c-f35a0045e3ac">
+
+<clause id="_6d9bb5bd-f619-6c25-b031-9e04b321633b" inline-header="false" obligation="normative" semx-id="_6d9bb5bd-f619-6c25-b031-9e04b321633b"><ol id="_1c26943c-54cb-fb47-84f6-f6c8d9d6fb3d" type="arabic" semx-id="_1c26943c-54cb-fb47-84f6-f6c8d9d6fb3d"><li id="_485145fb-90aa-45df-1d53-aca7c8d741db"><fmt-name id="_23177fc8-dbbd-a9ba-0c2d-1842c3cab132"><semx element="autonum" source="_485145fb-90aa-45df-1d53-aca7c8d741db">1</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_790fdfde-bdc9-8d71-f20c-edbd7f459bf9" semx-id="_790fdfde-bdc9-8d71-f20c-edbd7f459bf9">The International Electrotechnical Commission (IEC) is a worldwide organization for standardization comprising all national electrotechnical committees (IEC National Committees). The object of IEC is to promote international co-operation on all questions concerning standardization in the electrical and electronic fields. To this end and in addition to other activities, IEC publishes International Standards, Technical Specifications, Technical Reports, Publicly Available Specifications (PAS) and Guides (hereafter referred to as “IEC Publication(s)”). Their preparation is entrusted to technical committees; any IEC National Committee interested in the subject dealt with may participate in this preparatory work. International, governmental and non-governmental organizations liaising with the IEC also participate in this preparation. IEC collaborates closely with the International Organization for Standardization (ISO) in accordance with conditions determined by agreement between the two organizations.</p>
+</li>
+<li id="_4907339f-91dd-ada1-1a89-82a557b79b8d"><fmt-name id="_e02c0ab6-7eb1-e4ff-b55f-6b9ce83e7313"><semx element="autonum" source="_4907339f-91dd-ada1-1a89-82a557b79b8d">2</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_7ae6906d-2775-f9a3-9f17-563223c6eab2" semx-id="_7ae6906d-2775-f9a3-9f17-563223c6eab2">The formal decisions or agreements of IEC on technical matters express, as nearly as possible, an international consensus of opinion on the relevant subjects since each technical committee has representation from all interested IEC National Committees.</p>
+</li>
+<li id="_8d07663d-2e96-813b-dca1-3b6c89ebc858"><fmt-name id="_2de8a911-dbe4-e04a-4615-d0dc1918e3d4"><semx element="autonum" source="_8d07663d-2e96-813b-dca1-3b6c89ebc858">3</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_fe4cf1b5-46dd-16ea-97ac-783227276906" semx-id="_fe4cf1b5-46dd-16ea-97ac-783227276906">IEC Publications have the form of recommendations for international use and are accepted by IEC National Committees in that sense. While all reasonable efforts are made to ensure that the technical content of IEC Publications is accurate, IEC cannot be held responsible for the way in which they are used or for any misinterpretation by any end user.</p>
+</li>
+<li id="_e8f54799-9551-f879-7680-03b64b69d1c5"><fmt-name id="_54e86a1e-d47c-d972-9ebc-a34aeccbb87b"><semx element="autonum" source="_e8f54799-9551-f879-7680-03b64b69d1c5">4</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_5b465e3c-da6f-8594-d044-2bc2e766ea08" semx-id="_5b465e3c-da6f-8594-d044-2bc2e766ea08">In order to promote international uniformity, IEC National Committees undertake to apply IEC Publications transparently to the maximum extent possible in their national and regional publications. Any divergence between any IEC Publication and the corresponding national or regional publication shall be clearly indicated in the latter.</p>
+</li>
+<li id="_d4b934f4-ef27-9353-c08d-5f980bbbbf84"><fmt-name id="_0ab1ac09-f876-13ce-6b65-fc01aaa90819"><semx element="autonum" source="_d4b934f4-ef27-9353-c08d-5f980bbbbf84">5</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_0e41cffc-7a70-9aa1-3587-1168b98df516" semx-id="_0e41cffc-7a70-9aa1-3587-1168b98df516">IEC itself does not provide any attestation of conformity. Independent certification bodies provide conformity assessment services and, in some areas, access to IEC marks of conformity. IEC is not responsible for any services carried out by independent certification bodies.</p>
+</li>
+<li id="_bf47d1c5-5d53-a4a7-5898-91cada397978"><fmt-name id="_d3af1392-c4df-30fa-4bf9-d7ac437a096e"><semx element="autonum" source="_bf47d1c5-5d53-a4a7-5898-91cada397978">6</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_24987bb7-f72c-f978-4202-69b50bdeb390" semx-id="_24987bb7-f72c-f978-4202-69b50bdeb390">All users should ensure that they have the latest edition of this publication.</p>
+</li>
+<li id="_99f5e2ff-b22c-9194-bd3e-821c5ea10b74"><fmt-name id="_7209c4f1-1c5a-b8dd-de50-531a704e5bc6"><semx element="autonum" source="_99f5e2ff-b22c-9194-bd3e-821c5ea10b74">7</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_42228d4d-9ec2-01ed-2efe-78e94300f96f" semx-id="_42228d4d-9ec2-01ed-2efe-78e94300f96f">No liability shall attach to IEC or its directors, employees, servants or agents including individual experts and members of its technical committees and IEC National Committees for any personal injury, property damage or other damage of any nature whatsoever, whether direct or indirect, or for costs (including legal fees) and expenses arising out of the publication, use of, or reliance upon, this IEC Publication or any other IEC Publications.</p>
+</li>
+<li id="_177d6653-d292-8b09-1e59-f4339fcea578"><fmt-name id="_5e25c8be-782e-8a0c-7bd3-1429ef243819"><semx element="autonum" source="_177d6653-d292-8b09-1e59-f4339fcea578">8</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_5229e4ae-c0c0-b243-2add-8a112c3678cd" semx-id="_5229e4ae-c0c0-b243-2add-8a112c3678cd">Attention is drawn to the Normative references cited in this publication. Use of the referenced publications is indispensable for the correct application of this publication.</p>
+</li>
+<li id="_96c65757-dcf5-7a84-024a-65e5c99778e9"><fmt-name id="_9109c5e3-6c08-198d-2d0a-253a6108085e"><semx element="autonum" source="_96c65757-dcf5-7a84-024a-65e5c99778e9">9</semx><span class="fmt-label-delim">)</span></fmt-name><p id="_241f38c0-8e78-612a-032b-79ebfba30d20" semx-id="_241f38c0-8e78-612a-032b-79ebfba30d20">Attention is drawn to the possibility that some of the elements of this IEC Publication may be the subject of patent rights. IEC shall not be held responsible for identifying any or all such patent rights.</p>
+</li>
+</ol>
+</clause>
+</clause>
+
+<p id="_0c67cc4d-fab1-0731-c534-5c350aed4155" semx-id="_0c67cc4d-fab1-0731-c534-5c350aed4155">International Standard IEC 60050-192 has been prepared by IEC technical committee 56: Dependability, of IEC technical committee 1: Terminology.</p>
+
+<p id="_073638e7-d2b1-60a6-64a6-c8fcada6b2b9" semx-id="_073638e7-d2b1-60a6-64a6-c8fcada6b2b9">This first edition cancels and replaces the first edition of IEC 60050-191:1990, sections 191-01 to 191-20, IEC 60050-191:1990/AMD1:1999, entries in sections 191-01 to 191-20 and IEC 60050-191:1990/AMD2:2002. It constitutes a technical revision. It has the status of a horizontal standard in accordance with IEC Guide 108.</p>
+
+<p id="_b2893d6c-ac39-98e5-d80d-c0a9eb33247f" semx-id="_b2893d6c-ac39-98e5-d80d-c0a9eb33247f">This part of IEC 60050 includes the following significant technical changes with respect to the IEC 60050-191:</p>
+
+<ul id="_558259a0-383d-89dd-1f44-b80de5c66ca9" semx-id="_558259a0-383d-89dd-1f44-b80de5c66ca9"><li id="_a00ce49c-9c97-7e80-1d0c-7229f5d4e4fb"><fmt-name id="_4bf1a2ad-72a3-7c8d-cffb-960252f1518b"><semx element="autonum" source="_a00ce49c-9c97-7e80-1d0c-7229f5d4e4fb">•</semx></fmt-name><p id="_7486fdf0-ece2-a965-7180-c6b67e4fde91" semx-id="_7486fdf0-ece2-a965-7180-c6b67e4fde91">inclusion of terms more commonly used by practitioners;</p>
+</li>
+<li id="_2724c2e2-08dd-6f88-3d5e-ef9b6d5d7395"><fmt-name id="_8e159e6a-1523-4ab8-8d0c-ff480649762a"><semx element="autonum" source="_2724c2e2-08dd-6f88-3d5e-ef9b6d5d7395">•</semx></fmt-name><p id="_50c6ce31-7aaf-1d55-d619-50855f0033db" semx-id="_50c6ce31-7aaf-1d55-d619-50855f0033db">provision of figures to help explain definitions of time-related concepts.</p>
+</li>
+</ul>
+
+<p id="_934b5077-c121-4b12-ff28-6ef8223289b7" semx-id="_934b5077-c121-4b12-ff28-6ef8223289b7">The text of this standard is based on the following documents:</p>
+
+<table id="_1331c0bc-37cf-2186-2b2e-86bad5d30373" unnumbered="true" semx-id="_1331c0bc-37cf-2186-2b2e-86bad5d30373"><thead><tr id="_a3452434-46c4-999e-20bc-dd7949209226" semx-id="_a3452434-46c4-999e-20bc-dd7949209226"><th id="_7177333a-7ae7-5171-e50a-2cb719e144ce" valign="top" align="left" semx-id="_7177333a-7ae7-5171-e50a-2cb719e144ce">FDIS</th>
+<th id="_3dbb1f88-2be8-97d1-17b0-e4eedebb4e55" valign="top" align="left" semx-id="_3dbb1f88-2be8-97d1-17b0-e4eedebb4e55">Report on voting</th>
+</tr></thead>
+<tbody><tr id="_af48d56c-ee2f-f758-3c67-28f6ccef2515" semx-id="_af48d56c-ee2f-f758-3c67-28f6ccef2515"><td id="_7a454182-a9dc-fcfa-b1c0-6dabb21bb974" valign="top" align="left" semx-id="_7a454182-a9dc-fcfa-b1c0-6dabb21bb974">1/2254/FDIS</td>
+<td id="_0dcc152a-69c2-a6f1-2c40-aa00895d9a62" valign="top" align="left" semx-id="_0dcc152a-69c2-a6f1-2c40-aa00895d9a62">1/2256/RVD</td>
+</tr></tbody>
+</table>
+
+<p id="_bc4c7136-2151-3243-2b7d-0b6ce014dacf" semx-id="_bc4c7136-2151-3243-2b7d-0b6ce014dacf">Full information on the voting for the approval of this standard can be found in the report on voting indicated in the above table.</p>
+
+<p id="_1ecc9a0d-56b2-cfc7-5519-fba77fa87a4f" semx-id="_1ecc9a0d-56b2-cfc7-5519-fba77fa87a4f">This document has been drafted in accordance with the ISO/IEC Directives, Part 2.</p>
+
+<p id="_86513353-27c3-90a1-00e9-fd4e846490bc" semx-id="_86513353-27c3-90a1-00e9-fd4e846490bc">In this part of the IEV, the terms and definitions are provided in French and English; in addition the terms are given in Arabic (ar), Czech (cs), German (de), Spanish (es), Finnish (fi), Italian (it), Japanese (ja), Norwegian [Bokmål (nb) and Nynorsk (nn)], Polish (pl), Portuguese (pt), Slovenian (sl), Serbian (sr), Swedish (sv) and Chinese (zh).</p>
+
+<p id="_d9afa6e1-bb32-e59c-06db-f7c7719bf7dd" semx-id="_d9afa6e1-bb32-e59c-06db-f7c7719bf7dd">A list of all parts of the IEC 60050 series, published under the general title International Electrotechnical Vocabulary, can be found on the IEC website and is available at  <link target="http://www.electropedia.org" id="_66cba206-3676-e232-1753-453a9a8d8ee2">www.electropedia.org</link><semx element="link" source="_66cba206-3676-e232-1753-453a9a8d8ee2"><fmt-link target="http://www.electropedia.org">www.electropedia.org</fmt-link></semx>.</p>
+</foreword><introduction id="_8e096da6-7498-b55c-8646-adf7e76861e0" obligation="informative" semx-id="_8e096da6-7498-b55c-8646-adf7e76861e0" displayorder="10">
+<title id="_7cde738d-72d7-78da-0eb4-3bb0d3ae25b6" semx-id="_071bfe1c-325e-51ca-ff65-f5fb76643ec0">INTRODUCTION<br/>Principles and rules followed</title><fmt-title depth="1" id="_5052df1d-734a-1741-306b-a3c8d96f33af"><semx element="title" source="_7cde738d-72d7-78da-0eb4-3bb0d3ae25b6">INTRODUCTION<br/>Principles and rules followed</semx></fmt-title>
+<clause id="_6283b512-59f2-73fb-92af-4f4146ff290d" inline-header="false" obligation="informative" semx-id="_6283b512-59f2-73fb-92af-4f4146ff290d">
+<title id="_a0e540e5-18bf-b46d-fbc7-18fb376b0d79" semx-id="_b82725b2-8829-fc90-ba08-738fff20cdac">General</title><fmt-title depth="2" id="_c0adf806-26fb-ee0f-89d7-13a5cd790d66"><semx element="title" source="_a0e540e5-18bf-b46d-fbc7-18fb376b0d79">General</semx></fmt-title>
+<p id="_1a341ec5-3ff6-685f-04d6-9eaeecd8d1b0" semx-id="_1a341ec5-3ff6-685f-04d6-9eaeecd8d1b0">The IEV (IEC 60050 series) is a general purpose multilingual vocabulary covering the field of electrotechnology, electronics and telecommunication (available at <link target="http://www.electropedia.org" id="_9c0bea18-86ab-3cf5-95f0-8fdd2b30d145">www.electropedia.org</link><semx element="link" source="_9c0bea18-86ab-3cf5-95f0-8fdd2b30d145"><fmt-link target="http://www.electropedia.org">www.electropedia.org</fmt-link></semx>). It comprises about 20 000  <em>terminological entries</em>, each corresponding to a concept. These entries are distributed among about 80 parts, each part corresponding to a given field.</p>
+
+<example id="_293fb763-f39b-e775-499d-c7f98e8b1adf" semx-id="_293fb763-f39b-e775-499d-c7f98e8b1adf" autonum=""><fmt-name id="_2a46d454-6ecf-050b-f110-7b96ef6bea65"><span class="fmt-caption-label"><span class="fmt-element-name">EXAMPLE</span></span></fmt-name><fmt-xref-label><span class="fmt-element-name">Example</span></fmt-xref-label><fmt-xref-label container="_6283b512-59f2-73fb-92af-4f4146ff290d"><span class="fmt-xref-container"><semx element="clause" source="_6283b512-59f2-73fb-92af-4f4146ff290d">General</semx></span><span class="fmt-comma">,</span> <span class="fmt-element-name">Example</span></fmt-xref-label><p id="_4ee835d2-7ad0-70b7-a388-699e44dae8eb" semx-id="_4ee835d2-7ad0-70b7-a388-699e44dae8eb"><strong>Part 161</strong> (IEC 60050-161): Electromagnetic compatibility</p>
+
+<p id="_83b81d8d-6de5-63d1-c867-825de27af025" semx-id="_83b81d8d-6de5-63d1-c867-825de27af025"><strong>Part 411</strong> (IEC 60050-411): Rotating machines</p>
+</example>
+
+<p id="_af392e26-2d7f-d274-05ad-7200eb201d6d" semx-id="_af392e26-2d7f-d274-05ad-7200eb201d6d">The entries follow a hierarchical classification scheme Part/Section/Concept; within the sections, the concepts are organized in a systematic order.</p>
+
+<p id="_417b0bfb-bc05-b509-dd04-19a3a77ae62e" semx-id="_417b0bfb-bc05-b509-dd04-19a3a77ae62e">The terms and definitions (and possibly non-verbal representations, examples, notes and sources) in the entries are given in two or more of the three IEC languages, that is French, English and Russian (<em>principal IEV languages</em>).</p>
+
+<p id="_5fe9f695-8523-0a28-35f2-0888b15f6f19" semx-id="_5fe9f695-8523-0a28-35f2-0888b15f6f19">In each entry, the terms alone are also given in several of the <em>additional IEV languages</em> [Arabic (ar), Czech (cs), German (de), Spanish (es), Finnish (fi), Italian (it), Japanese (ja), Norwegian [Bokmål (nb) and Nynorsk (nn)], Polish (pl), Portuguese (pt), Slovenian (sl), Serbian (sr), Swedish (sv) and Chinese (zh)].</p>
+</clause>
+
+<clause id="_69b52123-e1bf-4593-8b64-9e66711ca683" inline-header="false" obligation="informative" semx-id="_69b52123-e1bf-4593-8b64-9e66711ca683">
+<title id="_0318fd2d-e72f-7075-7458-c19bf4c1ff08" semx-id="_7ac25d07-1c8b-383b-e142-ba880f121bb4">Organization of a terminological entry</title><fmt-title depth="2" id="_896303ea-4601-1aa3-2439-ccf31ab26ceb"><semx element="title" source="_0318fd2d-e72f-7075-7458-c19bf4c1ff08">Organization of a terminological entry</semx></fmt-title>
+<p id="_911a7b3f-3b8a-2881-c05d-1919d0ae6a24" semx-id="_911a7b3f-3b8a-2881-c05d-1919d0ae6a24">Each of the entries corresponds to a concept, and comprises:</p>
+
+<ul id="_d2410f83-6d52-efde-aff3-5da6217d7821" semx-id="_d2410f83-6d52-efde-aff3-5da6217d7821"><li id="_de2d45f1-17fe-0573-cb32-d6dd62a9be0a"><fmt-name id="_c93ba111-74a6-d920-10fa-7b7568ce28df"><semx element="autonum" source="_de2d45f1-17fe-0573-cb32-d6dd62a9be0a">•</semx></fmt-name><p id="_21942c37-2742-e134-13d9-b099ca3623e4" semx-id="_21942c37-2742-e134-13d9-b099ca3623e4">an <em>entry number</em>,</p>
+</li>
+<li id="_c810703d-914c-24a2-680d-0f8ddf17c30d"><fmt-name id="_9b8ecaf2-6ea8-7748-ad21-6cbfb07fa0d2"><semx element="autonum" source="_c810703d-914c-24a2-680d-0f8ddf17c30d">•</semx></fmt-name><p id="_9551c6c0-99be-2a4a-9879-36986649676b" semx-id="_9551c6c0-99be-2a4a-9879-36986649676b">possibly a <em>letter symbol for the quantity or unit</em>,</p>
+</li>
+</ul>
+
+<p id="_0024a50f-3447-5649-e062-6159f16943dc" semx-id="_0024a50f-3447-5649-e062-6159f16943dc">then, for the principal IEV languages present in the part:</p>
+
+<ul id="_01467c39-1194-6fdc-6f23-92f224fd94ae" semx-id="_01467c39-1194-6fdc-6f23-92f224fd94ae"><li id="_567decf2-4ada-096e-ba1f-bebcdc6c7831"><fmt-name id="_0f6450f2-ecf2-8eb8-7b74-f7e4a6f37e04"><semx element="autonum" source="_567decf2-4ada-096e-ba1f-bebcdc6c7831">•</semx></fmt-name><p id="_8dd47738-38eb-ada9-1a37-695925d18aa3" semx-id="_8dd47738-38eb-ada9-1a37-695925d18aa3">the term designating the concept, called <em>“preferred term”</em>, possibly accompanied by  <em>synonyms</em> and <em>abbreviations</em>,</p>
+</li>
+<li id="_523d4d60-fd3a-1e5d-5f3f-1ed100f5cbc0"><fmt-name id="_02163bb3-7f10-8372-00ef-7346c0bf6492"><semx element="autonum" source="_523d4d60-fd3a-1e5d-5f3f-1ed100f5cbc0">•</semx></fmt-name><p id="_725e47c4-9161-6cf6-a5cb-83b755f0624d" semx-id="_725e47c4-9161-6cf6-a5cb-83b755f0624d">the <em>definition</em> of the concept,</p>
+</li>
+<li id="_d82651a6-23ec-7a61-7546-98e42506e2d7"><fmt-name id="_3e09ce7e-09ea-f152-3e82-db31b46f90b3"><semx element="autonum" source="_d82651a6-23ec-7a61-7546-98e42506e2d7">•</semx></fmt-name><p id="_dfc0ca6c-922e-1fa4-ff12-1c92cd67e391" semx-id="_dfc0ca6c-922e-1fa4-ff12-1c92cd67e391">possibly <em>non-verbal representations</em>, <em>examples</em> and <em>notes to entry</em>,</p>
+</li>
+<li id="_4a7a4cb0-7b65-c73d-159e-2e206a2ccccc"><fmt-name id="_ff31e6a4-a32f-658e-2c46-cb10295b0b49"><semx element="autonum" source="_4a7a4cb0-7b65-c73d-159e-2e206a2ccccc">•</semx></fmt-name><p id="_103791ea-07e3-e9bb-dd1c-8c7d0ee5fc84" semx-id="_103791ea-07e3-e9bb-dd1c-8c7d0ee5fc84">possibly the <em>source</em>,</p>
+</li>
+</ul>
+
+<p id="_c9953f4b-e20f-6ff6-3a72-f8c93a290dd4" semx-id="_c9953f4b-e20f-6ff6-3a72-f8c93a290dd4">and finally, for the additional IEV languages, the terms alone.</p>
+</clause>
+
+<clause id="_65cbd38a-bfad-093c-9a30-fff5d6dd609f" inline-header="false" obligation="informative" semx-id="_65cbd38a-bfad-093c-9a30-fff5d6dd609f">
+<title id="_67fcd1f2-2327-e4ae-a6c8-c4aafc1c2512" semx-id="_2d5977d7-48a0-8c77-2eb0-d46dc04f100b">Entry number</title><fmt-title depth="2" id="_3701514e-da8a-418d-81f9-a5ccffa32a17"><semx element="title" source="_67fcd1f2-2327-e4ae-a6c8-c4aafc1c2512">Entry number</semx></fmt-title>
+<p id="_57e0d4c3-f826-c99f-412f-a0fa8efe2c0b" semx-id="_57e0d4c3-f826-c99f-412f-a0fa8efe2c0b">The entry number is comprised of three elements, separated by hyphens:</p>
+
+<dl id="_1e334baf-a513-fabc-085f-8a60a5267db4" semx-id="_1e334baf-a513-fabc-085f-8a60a5267db4"><dt>Part number</dt>
+<dd id="_67b68998-8b01-48be-e5ba-1a9be95f7028" semx-id="_67b68998-8b01-48be-e5ba-1a9be95f7028"><p id="_af72b239-d8dc-c5a5-3d1d-3705bc49b870" semx-id="_af72b239-d8dc-c5a5-3d1d-3705bc49b870">3 digits,</p>
+</dd>
+<dt>Section number</dt>
+<dd id="_4fc66c52-3688-f222-c9ae-c6b308a06877" semx-id="_4fc66c52-3688-f222-c9ae-c6b308a06877"><p id="_6dfe93e9-20e3-3af1-1c58-d47343498adc" semx-id="_6dfe93e9-20e3-3af1-1c58-d47343498adc">2 digits,</p>
+</dd>
+<dt>Concept number</dt>
+<dd id="_3c459502-2a01-93a9-9095-0821a6bb6714" semx-id="_3c459502-2a01-93a9-9095-0821a6bb6714"><p id="_758d2a27-0213-8838-3da3-228615b1e699" semx-id="_758d2a27-0213-8838-3da3-228615b1e699">2 digits (01 to 99).</p>
+</dd>
+</dl>
+
+<example id="_aee507d2-b949-8e40-3b02-1b2e8a8b2f61" semx-id="_aee507d2-b949-8e40-3b02-1b2e8a8b2f61" autonum=""><fmt-name id="_0200b164-df87-1ed4-7a26-ae1a6b6089eb"><span class="fmt-caption-label"><span class="fmt-element-name">EXAMPLE</span></span></fmt-name><fmt-xref-label><span class="fmt-element-name">Example</span></fmt-xref-label><fmt-xref-label container="_65cbd38a-bfad-093c-9a30-fff5d6dd609f"><span class="fmt-xref-container"><semx element="clause" source="_65cbd38a-bfad-093c-9a30-fff5d6dd609f">Entry number</semx></span><span class="fmt-comma">,</span> <span class="fmt-element-name">Example</span></fmt-xref-label><p id="_2ac8b7c5-24f2-e82c-1463-cee04d3973d6" semx-id="_2ac8b7c5-24f2-e82c-1463-cee04d3973d6"><strong>131-13-22</strong></p>
+</example>
+</clause>
+
+<clause id="_245328e4-3aa3-8fa0-3309-84f1022abe5f" inline-header="false" obligation="informative" semx-id="_245328e4-3aa3-8fa0-3309-84f1022abe5f">
+<title id="_c562b125-a785-b606-8000-6521b76decde" semx-id="_57f7f88a-5d95-e98a-b944-d3bcf89d61e5">Letter symbols for quantities and units</title><fmt-title depth="2" id="_cf0dccc2-c107-fd71-287f-cb47d8651b06"><semx element="title" source="_c562b125-a785-b606-8000-6521b76decde">Letter symbols for quantities and units</semx></fmt-title>
+<p id="_efdf0226-75f7-bf35-a700-dae9462cdc66" semx-id="_efdf0226-75f7-bf35-a700-dae9462cdc66">These symbols, which are language independent, are given on a separate line following the entry number.</p>
+
+<example id="_b47436ef-3b57-31d9-d89c-e248a7a1ab5e" semx-id="_b47436ef-3b57-31d9-d89c-e248a7a1ab5e" autonum=""><fmt-name id="_9175181d-118c-5e35-7473-965da12b63b7"><span class="fmt-caption-label"><span class="fmt-element-name">EXAMPLE</span></span></fmt-name><fmt-xref-label><span class="fmt-element-name">Example</span></fmt-xref-label><fmt-xref-label container="_245328e4-3aa3-8fa0-3309-84f1022abe5f"><span class="fmt-xref-container"><semx element="clause" source="_245328e4-3aa3-8fa0-3309-84f1022abe5f">Letter symbols for quantities and units</semx></span><span class="fmt-comma">,</span> <span class="fmt-element-name">Example</span></fmt-xref-label><p id="_50a7e1b7-4ede-2931-0b56-174c945d69fb" semx-id="_50a7e1b7-4ede-2931-0b56-174c945d69fb"><strong>131-12-04</strong></p>
+
+<p id="_d24370d3-6590-3159-3841-fe3b8c049667" semx-id="_d24370d3-6590-3159-3841-fe3b8c049667"><em>R</em></p>
+
+<p id="_f930eac2-f130-80aa-93d2-0d6d91dfd610" semx-id="_f930eac2-f130-80aa-93d2-0d6d91dfd610"><strong>resistance</strong></p>
+</example>
+</clause>
+
+<clause id="_0b78aaca-5967-e6cb-75b7-c0554f3df823" inline-header="false" obligation="informative" semx-id="_0b78aaca-5967-e6cb-75b7-c0554f3df823">
+<title id="_d8d9aa81-a4c1-c627-c466-4e7311c01508" semx-id="_d6949a52-3ac3-aa69-0286-6921902f73a4">Preferred term and synonyms</title><fmt-title depth="2" id="_90580fa1-49f8-ed87-f8dc-88672015da90"><semx element="title" source="_d8d9aa81-a4c1-c627-c466-4e7311c01508">Preferred term and synonyms</semx></fmt-title>
+<p id="_c1f1d7c8-7007-2106-47ba-9e7409f857b4" semx-id="_c1f1d7c8-7007-2106-47ba-9e7409f857b4">The preferred term is the term that heads a terminological entry in a given language; it may be followed by synonyms. It is printed in boldface.</p>
+
+<p id="_6932df06-f2f6-d2af-7a3d-ea78ca04be74" semx-id="_6932df06-f2f6-d2af-7a3d-ea78ca04be74"><em>Synonyms:</em></p>
+
+<p id="_a8144962-6668-68f6-66fb-3d62e0e5d3b5" semx-id="_a8144962-6668-68f6-66fb-3d62e0e5d3b5">The synonyms are printed on separate lines under the preferred term: preferred synonyms are printed in boldface, and deprecated synonyms are printed in lightface. Deprecated synonyms are prefixed by the text “DEPRECATED:”.</p>
+
+<p id="_f7153eba-6947-a289-16a4-f6d5447176c1" semx-id="_f7153eba-6947-a289-16a4-f6d5447176c1"><em>Absence of an appropriate term:</em></p>
+
+<p id="_0a6db455-47d8-f60a-caed-c562b0d449be" semx-id="_0a6db455-47d8-f60a-caed-c562b0d449be">When no appropriate term exists in a given language, the preferred term is replaced by five dots, as follows:</p>
+
+<quote id="_191904ba-36fd-5fc0-c0ba-4520ab367ad6" semx-id="_191904ba-36fd-5fc0-c0ba-4520ab367ad6"><p id="_4e76b939-cc75-70c6-c688-22e9a397f0f5" semx-id="_4e76b939-cc75-70c6-c688-22e9a397f0f5">“ …​.. ” (and there are of course no synonyms).</p>
+</quote>
+</clause>
+
+<clause id="_586bf9d4-50d2-a95a-bc6f-c899bab2ace1" inline-header="false" obligation="informative" semx-id="_586bf9d4-50d2-a95a-bc6f-c899bab2ace1">
+<title id="_a306569f-8bfa-0a1a-f271-20e96d1dec78" semx-id="_0a7272ea-b081-b86b-441a-187e85d9d19c">Attributes</title><fmt-title depth="2" id="_95a41277-2ba7-5c04-2972-49648e467e5d"><semx element="title" source="_a306569f-8bfa-0a1a-f271-20e96d1dec78">Attributes</semx></fmt-title>
+<p id="_2642f45e-4214-fbde-d87a-bafaf6ac7005" semx-id="_2642f45e-4214-fbde-d87a-bafaf6ac7005">Each term (or synonym) may be followed by attributes giving additional information, and printed in lightface on the same line as the corresponding term, following this term.</p>
+
+<example id="_11e4c3cf-9f47-ea6c-e775-be8bb192e0fa" semx-id="_11e4c3cf-9f47-ea6c-e775-be8bb192e0fa" autonum=""><fmt-name id="_308f1057-1fe4-abd1-5040-eca6b08d058f"><span class="fmt-caption-label"><span class="fmt-element-name">EXAMPLE</span></span></fmt-name><fmt-xref-label><span class="fmt-element-name">Example</span></fmt-xref-label><fmt-xref-label container="_586bf9d4-50d2-a95a-bc6f-c899bab2ace1"><span class="fmt-xref-container"><semx element="clause" source="_586bf9d4-50d2-a95a-bc6f-c899bab2ace1">Attributes</semx></span><span class="fmt-comma">,</span> <span class="fmt-element-name">Example</span></fmt-xref-label><dl id="_d42c28e1-f84c-6880-d89c-fd2c94b96bb2" semx-id="_d42c28e1-f84c-6880-d89c-fd2c94b96bb2"><dt><em>specific use of the term</em></dt>
+<dd id="_ed45ffd0-1ae9-3d46-1d4a-903a280aac88" semx-id="_ed45ffd0-1ae9-3d46-1d4a-903a280aac88"><p id="_7372ad34-a09c-1650-4778-70f9e61b90c4" semx-id="_7372ad34-a09c-1650-4778-70f9e61b90c4"><strong>transmission line</strong>, &#x3c;in electric power systems&#x3e;</p>
+</dd>
+<dt><em>national variant</em></dt>
+<dd id="_8ec005b4-d96a-3726-9ba2-25b2282adb09" semx-id="_8ec005b4-d96a-3726-9ba2-25b2282adb09"><p id="_e0d3a5cd-d1a4-5548-b634-9955e3db67c3" semx-id="_e0d3a5cd-d1a4-5548-b634-9955e3db67c3">lift, GB</p>
+</dd>
+<dt><em>grammatical information</em></dt>
+<dd id="_5b9801cd-4bbd-99a5-c4d2-4f7ee8a4f261" semx-id="_5b9801cd-4bbd-99a5-c4d2-4f7ee8a4f261"><p id="_7f587ff9-7033-753d-aabe-f9d595cdf8e9" semx-id="_7f587ff9-7033-753d-aabe-f9d595cdf8e9"><strong>quantize</strong>, verb</p>
+
+<p id="_f3cf3f93-67c7-e6fd-e7ff-1e44d413f274" semx-id="_f3cf3f93-67c7-e6fd-e7ff-1e44d413f274"><strong>transient</strong>, noun</p>
+
+<p id="_81eb557f-a840-ba90-b453-864c581eb4ff" semx-id="_81eb557f-a840-ba90-b453-864c581eb4ff"><strong>AC</strong>, adj</p>
+</dd>
+</dl>
+</example>
+</clause>
+
+<clause id="_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed" inline-header="false" obligation="informative" semx-id="_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed">
+<title id="_07a6f408-0b25-5427-f822-1a6199b05e30" semx-id="_63786e28-b72c-78b3-7bc5-a0a66d5df30e">Source</title><fmt-title depth="2" id="_41c9818f-7917-52e3-9045-d0d06a52d48c"><semx element="title" source="_07a6f408-0b25-5427-f822-1a6199b05e30">Source</semx></fmt-title>
+<p id="_8a49427e-235e-7606-bed8-786af62343f7" semx-id="_8a49427e-235e-7606-bed8-786af62343f7">In some cases, it has been necessary to include in an IEV part a concept taken from another IEV part, or from another authoritative terminology document (ISO/IEC Guide 99, ISO/IEC 2382, etc.), either with or without modification to the definition (and possibly to the term).</p>
+
+<p id="_4ab5e752-e839-36d4-ceed-179dc4138b27" semx-id="_4ab5e752-e839-36d4-ceed-179dc4138b27">This is indicated by the mention of this source, printed in lightface, and placed at the end of the entry in each of the principal IEV languages present.</p>
+
+<example id="_5409c431-4ca9-51cd-bff1-9bb152ccb06f" semx-id="_5409c431-4ca9-51cd-bff1-9bb152ccb06f" autonum=""><fmt-name id="_a87d4392-b9f8-4d19-573b-57c190b22303"><span class="fmt-caption-label"><span class="fmt-element-name">EXAMPLE</span></span></fmt-name><fmt-xref-label><span class="fmt-element-name">Example</span></fmt-xref-label><fmt-xref-label container="_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed"><span class="fmt-xref-container"><semx element="clause" source="_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed">Source</semx></span><span class="fmt-comma">,</span> <span class="fmt-element-name">Example</span></fmt-xref-label><p id="_43358186-941e-69c8-1f0a-e879b4a63e4a" semx-id="_43358186-941e-69c8-1f0a-e879b4a63e4a">SOURCE: IEC 60050-131:2002, 131-03-13, modified</p>
+</example>
+</clause>
+
+<clause id="_4873adca-d189-3dc8-a7bc-6512047b622a" inline-header="false" obligation="informative" semx-id="_4873adca-d189-3dc8-a7bc-6512047b622a">
+<title id="_ab090841-a4eb-c264-b4e1-0548e2f457a8" semx-id="_5311168e-aac9-031c-8309-833a20342a36">Terms in additional IEV languages</title><fmt-title depth="2" id="_f403587d-38d1-d4a8-94cd-627b829fa59c"><semx element="title" source="_ab090841-a4eb-c264-b4e1-0548e2f457a8">Terms in additional IEV languages</semx></fmt-title>
+<p id="_f0c5803e-2b52-e50d-b643-91ec89ec3f98" semx-id="_f0c5803e-2b52-e50d-b643-91ec89ec3f98">These terms are placed following the entries in the principal IEV languages, on separate lines (a single line for each language), preceded by the alpha-2 code for the language defined in ISO 639-1, and in the alphabetic order of this code.</p>
+</clause>
+</introduction></preface><sections><p class="zzSTDTitle1" displayorder="11"><strong>International Electrotechnical Vocabulary —</strong></p>
+<p class="zzSTDTitle1" displayorder="12"> </p>
+<p class="zzSTDTitle2" displayorder="13"><strong>Part 192: Dependability</strong><p>
+
+<p class="zzSTDTitle1"> </p>
+</p></p>
+
+<clause id="_7725efdc-d5a0-5577-f1bc-8a5b8b623f02" type="scope" inline-header="false" obligation="normative" semx-id="_7725efdc-d5a0-5577-f1bc-8a5b8b623f02" displayorder="14">
+<title id="_d354142d-a8c4-deef-c93c-6bc48527a813" semx-id="_6770b367-e1d0-8e49-8515-6b9fe405d4ad">Scope</title><fmt-title depth="1" id="_986ce1d8-8418-7dd0-ad88-f4af4c83537c"><span class="fmt-caption-label"><semx element="autonum" source="_7725efdc-d5a0-5577-f1bc-8a5b8b623f02">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_d354142d-a8c4-deef-c93c-6bc48527a813">Scope</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="_7725efdc-d5a0-5577-f1bc-8a5b8b623f02">1</semx></fmt-xref-label>
+<p id="_32cbda60-0cf9-2510-d73b-92131ef6f27d" semx-id="_32cbda60-0cf9-2510-d73b-92131ef6f27d">This part of IEC 60050 gives the general terminology used in the field of dependability.</p>
+
+<p id="_d44bc511-635a-1766-f87c-e1e113a7acfe" semx-id="_d44bc511-635a-1766-f87c-e1e113a7acfe">The terms are generic and are applicable to all fields of dependability methodology, including electrotechnical applications.</p>
+
+<p id="_64745a9f-daff-4dea-5fec-807e143689ba" semx-id="_64745a9f-daff-4dea-5fec-807e143689ba">The document is not an exhaustive vocabulary for all IEC standards in the dependability field: definitions for some specialized terms may only be found in the relevant standards.</p>
+
+<p id="_6ed8aa95-30e6-792f-df57-b38a027401de" semx-id="_6ed8aa95-30e6-792f-df57-b38a027401de">This document is based on IEC 60050-191:1990, which has been subjected to a systematic, in-depth review and revision, in order to:</p>
+
+<ul id="_0b9e71ee-dc48-a954-c9b9-24e0ea87fffd" semx-id="_0b9e71ee-dc48-a954-c9b9-24e0ea87fffd"><li id="_d437a080-9f24-7fe1-359e-cd247a3aacb9"><fmt-name id="_6a5b7f01-9074-0878-a1f5-87c00b2f7b24"><semx element="autonum" source="_d437a080-9f24-7fe1-359e-cd247a3aacb9">•</semx></fmt-name><p id="_aedd2fbd-5d6d-aefa-6377-0792a104ef6f" semx-id="_aedd2fbd-5d6d-aefa-6377-0792a104ef6f">reflect the current usage of the terms in the dependability field;</p>
+</li>
+<li id="_c6de6d6a-ee41-8660-678e-6a8fb3b80675"><fmt-name id="_4d3ae04f-0560-918e-5666-b26e4c6deb1d"><semx element="autonum" source="_c6de6d6a-ee41-8660-678e-6a8fb3b80675">•</semx></fmt-name><p id="_95dfc115-fb97-4aeb-02ac-eb741b19469e" semx-id="_95dfc115-fb97-4aeb-02ac-eb741b19469e">introduce new terms from new or revised standards, and other informed sources; and</p>
+</li>
+<li id="_23c46226-a26b-0203-b4f3-58d1fb7dcff7"><fmt-name id="_63b15cbb-58ef-c76e-d67f-1e37f05dd06a"><semx element="autonum" source="_23c46226-a26b-0203-b4f3-58d1fb7dcff7">•</semx></fmt-name><p id="_9ff8d661-784b-094e-9f36-1142c03ae7c4" semx-id="_9ff8d661-784b-094e-9f36-1142c03ae7c4">provide a grammatical form, and presentation to comply with the IEC directives.</p>
+</li>
+</ul>
+
+<p id="_839b919a-61f7-0034-63e8-46030d31a927" semx-id="_839b919a-61f7-0034-63e8-46030d31a927">In producing this document, several sections of IEC 60050-191:1990 (formerly Chapter 191) concerning quality of service, have been omitted:</p>
+
+<ul id="_8d967569-e28b-0760-e29b-54ab511e2769" semx-id="_8d967569-e28b-0760-e29b-54ab511e2769"><li id="_2a6e2997-ed2e-8701-02a6-dab9846b2ca1"><fmt-name id="_9d7c9a8b-9352-7f41-37a2-ebf468828bb0"><semx element="autonum" source="_2a6e2997-ed2e-8701-02a6-dab9846b2ca1">•</semx></fmt-name><p id="_3b77596b-0aa3-0c3b-ac5b-838946aca37c" semx-id="_3b77596b-0aa3-0c3b-ac5b-838946aca37c">sections 19 and 20: Quality of service in telecommunications, has been adopted and developed by the International Telecommunication Union, as publication ITU-T E.800, Definitions of terms related to quality of service; and</p>
+</li>
+<li id="_23cb2bbc-339a-45fb-27f6-934e9e073f88"><fmt-name id="_89ea6aad-a014-4e29-7d34-b92aff5b3880"><semx element="autonum" source="_23cb2bbc-339a-45fb-27f6-934e9e073f88">•</semx></fmt-name><p id="_f0aeb1d6-51e5-7cf8-9b08-d9a409d20a3e" semx-id="_f0aeb1d6-51e5-7cf8-9b08-d9a409d20a3e">sections 21 to 30, inclusive: Quality of service in electric power systems is to be developed as a new document, IEC 60050-6921.</p>
+</li>
+</ul>
+
+<p id="_a5bdf698-5749-a0b2-f871-4589c18c063c" semx-id="_a5bdf698-5749-a0b2-f871-4589c18c063c">It has the status of a horizontal standard in accordance with IEC Guide 108, Guidelines for ensuring the coherency of IEC publications * Application of horizontal standards.</p>
+
+<p id="_c7159653-8810-230f-1b99-4e8f163205c1" semx-id="_c7159653-8810-230f-1b99-4e8f163205c1">This terminology is consistent with the terminology developed in the other specialized parts of the IEV.</p>
+
+<p id="_6e629904-c9c5-f997-aa36-5892b624b9a2" semx-id="_6e629904-c9c5-f997-aa36-5892b624b9a2">This horizontal standard is primarily intended for use by technical committees in the preparation of standards in accordance with the principles laid down in IEC Guide 108.</p>
+
+<p id="_7ffc5a32-8db9-782d-c5a9-6a1c5fbaaae4" semx-id="_7ffc5a32-8db9-782d-c5a9-6a1c5fbaaae4">One of the responsibilities of a technical committee is, wherever applicable, to make use of horizontal standards in the preparation of its publications. The content of this horizontal standard will not apply unless specifically referred to or included in the relevant publications.</p>
+</clause>
+
+
+
+<terms id="_54c62629-02a7-94fb-cd73-b1220e4702f2" obligation="normative" semx-id="_54c62629-02a7-94fb-cd73-b1220e4702f2" displayorder="16">
+<title id="_fddf213f-89db-2ef0-f182-ae2c3be4f82b" semx-id="_dfb2eab2-f980-6365-3c47-81d0eb272962">Terms and definitions</title><fmt-title id="_7da7237a-c051-c5a3-ee4a-72375eb91127"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx></span><span class="fmt-caption-delim"> </span><semx element="title" source="_fddf213f-89db-2ef0-f182-ae2c3be4f82b">Terms and definitions</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx></fmt-xref-label>
+<term id="term-General" anchor="term-General" semx-id="_e7d2e2cc-d978-ff4c-81c0-492aa8a145fc"><fmt-name id="_ffda4650-333a-6568-be84-f5716b098764"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-General">1</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-General">1</semx></fmt-xref-label><preferred id="_98231beb-2248-345f-cbb3-a5e07976bb6e"><expression>
+<name id="_e2664efb-426a-d3e7-c588-46b4f1fd69b4">General</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_98231beb-2248-345f-cbb3-a5e07976bb6e"><strong><semx element="expression/name" source="_e2664efb-426a-d3e7-c588-46b4f1fd69b4">General</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-States-and-times" anchor="term-States-and-times" semx-id="_887a853e-0cbc-2c42-506b-c4a15a376f34"><fmt-name id="_c7f76e5c-e63a-0665-4720-54d44178bdd7"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-States-and-times">2</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-States-and-times">2</semx></fmt-xref-label><preferred id="_35f5e50b-e468-7d31-69b9-dff5e56083ef"><expression>
+<name id="_8879a96a-6579-01a4-0ca2-d0be54e5883c">States and times</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_35f5e50b-e468-7d31-69b9-dff5e56083ef"><strong><semx element="expression/name" source="_8879a96a-6579-01a4-0ca2-d0be54e5883c">States and times</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Reliability-related-concepts_-failures" anchor="term-Reliability-related-concepts_-failures" semx-id="_68ab04fa-e9fb-7e55-1f6c-c41aa1202d5b"><fmt-name id="_db1f7899-f09d-39ab-0b4f-d38f01df23e7"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Reliability-related-concepts_-failures">3</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Reliability-related-concepts_-failures">3</semx></fmt-xref-label><preferred id="_fda20f0e-b98a-f278-39a3-119f5a440396"><expression>
+<name id="_89c7ba05-6840-77e8-1e46-b6ea648aa7dc">Reliability related concepts: failures</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_fda20f0e-b98a-f278-39a3-119f5a440396"><strong><semx element="expression/name" source="_89c7ba05-6840-77e8-1e46-b6ea648aa7dc">Reliability related concepts: failures</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Reliability-related-concepts_-faults" anchor="term-Reliability-related-concepts_-faults" semx-id="_84bd3410-a7af-5376-c4c5-e33d8a9a8c25"><fmt-name id="_1ef2a8ba-be5a-a65c-d729-927f09ed0233"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Reliability-related-concepts_-faults">4</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Reliability-related-concepts_-faults">4</semx></fmt-xref-label><preferred id="_0ce307f9-54d3-71eb-f7e4-2e799476f857"><expression>
+<name id="_fbb15858-3c1f-a7a7-cec5-aa42183890c8">Reliability related concepts: faults</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_0ce307f9-54d3-71eb-f7e4-2e799476f857"><strong><semx element="expression/name" source="_fbb15858-3c1f-a7a7-cec5-aa42183890c8">Reliability related concepts: faults</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Reliability-related-concepts_-measures" anchor="term-Reliability-related-concepts_-measures" semx-id="_2a31362e-753a-86f2-b0d3-38c62db6c661"><fmt-name id="_399d16d1-e7d8-cba2-78ef-27ae6f0b1d86"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Reliability-related-concepts_-measures">5</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Reliability-related-concepts_-measures">5</semx></fmt-xref-label><preferred id="_59dbee7f-7181-af82-bb53-d74485dc3250"><expression>
+<name id="_9c33e954-1b57-9782-f8cc-4ed7246ad34e">Reliability related concepts: measures</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_59dbee7f-7181-af82-bb53-d74485dc3250"><strong><semx element="expression/name" source="_9c33e954-1b57-9782-f8cc-4ed7246ad34e">Reliability related concepts: measures</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Maintenance-and-maintenance-support-related-concepts" anchor="term-Maintenance-and-maintenance-support-related-concepts" semx-id="_2338c432-2b3b-a691-613a-09f09c0860a2"><fmt-name id="_574a14a6-3236-0757-2fab-0909c40ae515"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Maintenance-and-maintenance-support-related-concepts">6</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Maintenance-and-maintenance-support-related-concepts">6</semx></fmt-xref-label><preferred id="_a21c3449-ab11-1dc6-9871-e506b7a12bdf"><expression>
+<name id="_edacbb61-ed91-6916-af25-54d4747708f5">Maintenance and maintenance support related concepts</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_a21c3449-ab11-1dc6-9871-e506b7a12bdf"><strong><semx element="expression/name" source="_edacbb61-ed91-6916-af25-54d4747708f5">Maintenance and maintenance support related concepts</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Maintainability-and-maintenance-support_-measures" anchor="term-Maintainability-and-maintenance-support_-measures" semx-id="_dc024320-ffc4-2a73-f72a-c92f9f51a308"><fmt-name id="_8030a3d0-0d12-846e-53da-8e7983bf7b69"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Maintainability-and-maintenance-support_-measures">7</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Maintainability-and-maintenance-support_-measures">7</semx></fmt-xref-label><preferred id="_b2aa91b1-3874-3cc1-caee-487c66c86579"><expression>
+<name id="_67eee083-d7ca-af54-843b-5d36cc2ba6ff">Maintainability and maintenance support: measures</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_b2aa91b1-3874-3cc1-caee-487c66c86579"><strong><semx element="expression/name" source="_67eee083-d7ca-af54-843b-5d36cc2ba6ff">Maintainability and maintenance support: measures</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Availability-related-measures" anchor="term-Availability-related-measures" semx-id="_f6f671cb-f673-8bdf-036e-7a3e34bc434c"><fmt-name id="_8e4460b9-73cd-66a1-0afb-bffce6855dfc"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Availability-related-measures">8</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Availability-related-measures">8</semx></fmt-xref-label><preferred id="_ce3600b8-7aaf-3698-6a85-e410a1cc8e9b"><expression>
+<name id="_1eb909f4-2f9b-dbaf-e73c-43f610b3aa3b">Availability related measures</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_ce3600b8-7aaf-3698-6a85-e410a1cc8e9b"><strong><semx element="expression/name" source="_1eb909f4-2f9b-dbaf-e73c-43f610b3aa3b">Availability related measures</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Concepts-related-to-test_-demonstration-and-improvement" anchor="term-Concepts-related-to-test_-demonstration-and-improvement" semx-id="_0b2ebaf7-c732-bfa8-534e-ba90503ed26d"><fmt-name id="_bfde0805-76db-9a4d-91e5-59d908398fb6"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Concepts-related-to-test_-demonstration-and-improvement">9</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Concepts-related-to-test_-demonstration-and-improvement">9</semx></fmt-xref-label><preferred id="_6155a551-dd29-7663-5fb9-18d20161b4fb"><expression>
+<name id="_75187aa9-de31-e62a-995b-c466a60d15ea">Concepts related to test, demonstration and improvement</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_6155a551-dd29-7663-5fb9-18d20161b4fb"><strong><semx element="expression/name" source="_75187aa9-de31-e62a-995b-c466a60d15ea">Concepts related to test, demonstration and improvement</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Design-related-dependability-concepts" anchor="term-Design-related-dependability-concepts" semx-id="_d7c20332-04cc-a2e0-968d-97ad88ba3cba"><fmt-name id="_1c9b2815-b60a-89f3-91ca-edb97043d93a"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Design-related-dependability-concepts">10</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Design-related-dependability-concepts">10</semx></fmt-xref-label><preferred id="_241fa08a-bdcf-da03-8441-a8986d89d087"><expression>
+<name id="_8665f445-8f42-cb2f-94bf-384412c2e7f5">Design-related dependability concepts</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_241fa08a-bdcf-da03-8441-a8986d89d087"><strong><semx element="expression/name" source="_8665f445-8f42-cb2f-94bf-384412c2e7f5">Design-related dependability concepts</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Analysis-concepts" anchor="term-Analysis-concepts" semx-id="_00b74f9a-7792-3a09-4cf0-e8d2a4fa4285"><fmt-name id="_eb788adb-f622-b2c8-6a3b-e6517424499e"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Analysis-concepts">11</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Analysis-concepts">11</semx></fmt-xref-label><preferred id="_744a8ebf-1695-3cdb-6a35-1c6b00989b35"><expression>
+<name id="_3c7308fc-c077-35c8-608d-c2b1b6beb654">Analysis concepts</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_744a8ebf-1695-3cdb-6a35-1c6b00989b35"><strong><semx element="expression/name" source="_3c7308fc-c077-35c8-608d-c2b1b6beb654">Analysis concepts</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Dependability-improvement-related-concepts" anchor="term-Dependability-improvement-related-concepts" semx-id="_23d4208c-f54f-171c-36ff-b6e94f763a27"><fmt-name id="_f9f3c4d8-3f63-8c10-0b54-89e15f007b11"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Dependability-improvement-related-concepts">12</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Dependability-improvement-related-concepts">12</semx></fmt-xref-label><preferred id="_3e7ce2a9-b25e-92a5-4159-5b1e3da204e5"><expression>
+<name id="_baefe84e-f679-016a-db66-36a8fb2d578f">Dependability improvement related concepts</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_3e7ce2a9-b25e-92a5-4159-5b1e3da204e5"><strong><semx element="expression/name" source="_baefe84e-f679-016a-db66-36a8fb2d578f">Dependability improvement related concepts</semx></strong></semx></p></fmt-preferred>
+ </term>
+
+<term id="term-Measurement-concepts-and-modifiers" anchor="term-Measurement-concepts-and-modifiers" semx-id="_8c37e320-61a9-914a-d222-b452d1221fae"><fmt-name id="_e97caca3-56f2-acd4-d28e-893d41545498"><span class="fmt-caption-label"><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Measurement-concepts-and-modifiers">13</semx></span></fmt-name><fmt-xref-label><semx element="autonum" source="_54c62629-02a7-94fb-cd73-b1220e4702f2">3</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="term-Measurement-concepts-and-modifiers">13</semx></fmt-xref-label><preferred id="_273d6734-eb6b-0394-1e5d-56b834d81225"><expression>
+<name id="_dc8e2af8-d230-9838-e2b9-3c7d33b4d5ce">Measurement concepts and modifiers</name>
+</expression>
+</preferred><fmt-preferred><p><semx element="preferred" source="_273d6734-eb6b-0394-1e5d-56b834d81225"><strong><semx element="expression/name" source="_dc8e2af8-d230-9838-e2b9-3c7d33b4d5ce">Measurement concepts and modifiers</semx></strong></semx></p></fmt-preferred>
+ </term>
+</terms>
+
+
+<references id="_4ddf8b21-81c3-2f97-87d7-451d864855ef" normative="true" obligation="informative" semx-id="_4ddf8b21-81c3-2f97-87d7-451d864855ef" displayorder="15">
+<title id="_8e3fc175-180f-3974-af67-97c2074ff58b" semx-id="_270c5ee6-077e-f285-ff95-287984a30140">Normative references</title><fmt-title depth="1" id="_d00a66a9-109e-9a37-c41b-3c0232a03183"><span class="fmt-caption-label"><semx element="autonum" source="_4ddf8b21-81c3-2f97-87d7-451d864855ef">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_8e3fc175-180f-3974-af67-97c2074ff58b">Normative references</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="_4ddf8b21-81c3-2f97-87d7-451d864855ef">2</semx></fmt-xref-label><p id="_49996d2b-65c1-916b-9bbf-42b933aa0025" semx-id="_49996d2b-65c1-916b-9bbf-42b933aa0025">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
+<bibitem id="ISO5127" type="standard" schema-version="v1.5.6" anchor="ISO5127" semx-id="_18a261b5-d63d-5228-b0df-cb4eed9deaff"><biblio-tag>ISO 5127<fn id="_6fe00c21-0e4f-7cfb-e820-8b89f36baa30" reference="1" original-reference="_bae5ff3f-1a04-f488-fc04-28b5817b45c4" target="_9546dc35-8be5-b702-93df-2776e1f1d228"><p>Withdrawn.</p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_6fe00c21-0e4f-7cfb-e820-8b89f36baa30">1</semx><span class="fmt-label-delim">)</span></sup></span></fmt-fn-label></fn>, </biblio-tag><formattedref><smallcap>International Organization for Standardization (ISO)</smallcap>. <em>ISO 5127 Information and documentation — Vocabulary</em>.</formattedref>
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Information and documentation</title>
+
+  
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+  
+<title language="en" script="Latn" type="main">Information and documentation — Vocabulary</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Information et documentation</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="main">Information et documentation — Vocabulaire</title>
+
+  <uri type="src">https://www.iso.org/standard/33636.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:33636:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/03/36/33636.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO 5127</docidentifier>
+  <docidentifier type="iso-reference">iso-reference ISO 5127(E)</docidentifier>
+  <docidentifier type="URN">URN urn:iso:std:iso:5127:stage-95.99</docidentifier><docidentifier scope="biblio-tag">ISO 5127</docidentifier>
+  <docnumber>5127</docnumber>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Information and documentation</name>
+
+        <identifier id="_e2912d5d-7004-4127-bff5-375f716815b6">ISO/TC 46</identifier><fmt-identifier><tt><semx element="identifier" source="_e2912d5d-7004-4127-bff5-375f716815b6">ISO/TC 46</semx></tt></fmt-identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <note type="Unpublished-Status"><p id="_f4c63905-4df1-ddd6-2b0e-957352bb4462" semx-id="_f4c63905-4df1-ddd6-2b0e-957352bb4462">Withdrawn.</p></note><language>en</language>
+  <script>Latn</script>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>2001</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-10</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-10</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-1:1983</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-1:1983</docidentifier>
+      <date type="published">
+        <on>1983-12-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-1</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-1</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-2:1983</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-2:1983</docidentifier>
+      <date type="published">
+        <on>1983-12-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-5</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-5</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-3:1988</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-3:1988</docidentifier>
+      <date type="published">
+        <on>1988-11-03</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-11:1987</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-11:1987</docidentifier>
+      <date type="published">
+        <on>1987-07-09</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-4</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-4</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-3A:1981</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-3A:1981</docidentifier>
+      <date type="published">
+        <on>1981-12-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-9</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-9</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-6:1983</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-6:1983</docidentifier>
+      <date type="published">
+        <on>1983-04-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-12</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-12</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-7.2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-7.2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-14</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-14</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/WD 5127</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/WD 5127</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="instanceOf">
+    <bibitem type="standard">
+      
+<title language="en" script="Latn" type="title-intro">Information and documentation</title>
+
+      
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+      
+<title language="en" script="Latn" type="main">Information and documentation — Vocabulary</title>
+
+      
+<title language="fr" script="Latn" type="title-intro">Information et documentation</title>
+
+      
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+      
+<title language="fr" script="Latn" type="main">Information et documentation — Vocabulaire</title>
+
+      <uri type="src">https://www.iso.org/standard/33636.html</uri>
+      <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:33636:en</uri>
+      <uri type="rss">https://www.iso.org/contents/data/standard/03/36/33636.detail.rss</uri>
+      <docidentifier type="ISO" primary="true">ISO 5127:2001</docidentifier>
+      <docidentifier type="iso-undated">ISO 5127</docidentifier>
+      <docidentifier type="iso-reference">ISO 5127:2001(E)</docidentifier>
+      <docidentifier type="URN">urn:iso:std:iso:5127:stage-95.99</docidentifier>
+      <docnumber>5127</docnumber>
+      <date type="published">
+        <on>2001-10-25</on>
+      </date>
+      <contributor>
+        <role type="publisher"/>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <abbreviation>ISO</abbreviation>
+          <uri>www.iso.org</uri>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="author">
+          <description>committee</description>
+        </role>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <subdivision type="technical-committee" subtype="TC">
+            
+<name>Information and documentation</name>
+
+            <identifier id="_6515b113-d13a-ba4a-8de0-0ba492dbaa32">ISO/TC 46</identifier><fmt-identifier><tt><semx element="identifier" source="_6515b113-d13a-ba4a-8de0-0ba492dbaa32">ISO/TC 46</semx></tt></fmt-identifier>
+          </subdivision>
+          <abbreviation>ISO</abbreviation>
+        </organization>
+      </contributor>
+      <edition>1</edition>
+      <note type="Unpublished-Status"><p id="_a6fbe668-31b5-9cba-fdfc-3a2d963cc935" semx-id="_a6fbe668-31b5-9cba-fdfc-3a2d963cc935">Withdrawn.</p></note><language>en</language>
+      <script>Latn</script>
+      <status>
+        <stage>95</stage>
+        <substage>99</substage>
+      </status>
+      <copyright>
+        <from>2001</from>
+        <owner>
+          <organization>
+            
+<name>ISO</name>
+
+          </organization>
+        </owner>
+      </copyright>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-10</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-10</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-1:1983</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-1:1983</docidentifier>
+          <date type="published">
+            <on>1983-12-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-1</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-1</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-2</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-2</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-2:1983</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-2:1983</docidentifier>
+          <date type="published">
+            <on>1983-12-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-5</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-5</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-3:1988</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-3:1988</docidentifier>
+          <date type="published">
+            <on>1988-11-03</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-11:1987</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-11:1987</docidentifier>
+          <date type="published">
+            <on>1987-07-09</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-4</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-4</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-3A:1981</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-3A:1981</docidentifier>
+          <date type="published">
+            <on>1981-12-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-9</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-9</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-6:1983</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-6:1983</docidentifier>
+          <date type="published">
+            <on>1983-04-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-12</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-12</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-7.2</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-7.2</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-14</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-14</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletedBy">
+        <bibitem>
+          <formattedref>ISO/WD 5127</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/WD 5127</docidentifier>
+        </bibitem>
+
+      </relation>
+      <place>
+        <city>Geneva</city>
+      </place>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="ISO9000" type="standard" schema-version="v1.5.6" anchor="ISO9000" semx-id="_ee06a5ef-6129-9c1e-bca4-ea9e8d6e86cb"><biblio-tag>ISO 9000:2005<fn id="_e32cf0bc-2a54-4d55-fb1e-3c3adffc26ac" reference="2" original-reference="_bde322fb-0c2c-3056-03e3-a3ec11cbe842" target="_8f072c00-9315-0eab-e6a7-2aad4944d511"><p>Withdrawn.</p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_e32cf0bc-2a54-4d55-fb1e-3c3adffc26ac">2</semx><span class="fmt-label-delim">)</span></sup></span></fmt-fn-label></fn>, </biblio-tag><formattedref>INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO). _ISO 9000:2005 Quality management systems — Fundamentals and vocabulary_. Third edition. Geneva: International Organization for Standardization, 2005. © 2005 ISO. Available from: https://www.iso.org/standard/42180.html. Obsoletes: ISO 9000:2000/DAM 1. Obsoletes: 2000. ISO 9000:2000. Obsoleted by: 2015. ISO 9000:2015.</formattedref>
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Quality management systems</title>
+
+  
+<title language="en" script="Latn" type="title-main">Fundamentals and vocabulary</title>
+
+  
+<title language="en" script="Latn" type="main">Quality management systems — Fundamentals and vocabulary</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Systèmes de management de la qualité</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Principes essentiels et vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="main">Systèmes de management de la qualité — Principes essentiels et vocabulaire</title>
+
+  <uri type="src">https://www.iso.org/standard/42180.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:42180:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/04/21/42180.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO 9000:2005</docidentifier>
+  <docidentifier type="iso-undated">iso-undated ISO 9000</docidentifier>
+  <docidentifier type="iso-reference">iso-reference ISO 9000:2005(E)</docidentifier>
+  <docidentifier type="URN">URN urn:iso:std:iso:9000:stage-95.99</docidentifier><docidentifier scope="biblio-tag">ISO 9000:2005</docidentifier>
+  <docnumber>9000</docnumber>
+  <date type="published">
+    <on>2005-09-20</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Concepts and terminology</name>
+
+        <identifier id="_ee60e427-261c-9a1d-fc29-336dd7bb88b7">ISO/TC 176/SC 1</identifier><fmt-identifier><tt><semx element="identifier" source="_ee60e427-261c-9a1d-fc29-336dd7bb88b7">ISO/TC 176/SC 1</semx></tt></fmt-identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>3</edition>
+  <note type="Unpublished-Status"><p id="_906e3a24-cc17-0fd2-999d-34c65e10e0fa" semx-id="_906e3a24-cc17-0fd2-999d-34c65e10e0fa">Withdrawn.</p></note><language>ar</language>
+  <language>en</language>
+  <language>es</language>
+  <language>fr</language>
+  <language>ru</language>
+  <script>Latn</script>
+  <script>Cyrl</script>
+  <abstract language="en" script="Latn">ISO 9000:2005 describes fundamentals of quality management systems, which form the subject of the ISO 9000 family, and defines related terms. It is applicable to the following: a) organizations seeking advantage through the implementation of a quality management system; b) organizations seeking confidence from their suppliers that their product requirements will be satisfied; c) users of the products; d) those concerned with a mutual understanding of the terminology used in quality management (e.g. suppliers, customers, regulators); e) those internal or external to the organization who assess the quality management system or audit it for conformity with the requirements of ISO 9001 (e.g. auditors, regulators, certification/registration bodies); f) those internal or external to the organization who give advice or training on the quality management system appropriate to that organization; g) developers of related standards.</abstract>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>2005</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 9000:2000/DAmd 1</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 9000:2000/DAM 1</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 9000:2000</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 9000:2000</docidentifier>
+      <date type="published">
+        <on>2000-12-08</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO 9000:2015</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 9000:2015</docidentifier>
+      <date type="published">
+        <on>2015-09-22</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="ISOIEC2382-1" type="standard" schema-version="v1.5.6" anchor="ISOIEC2382-1" semx-id="_e08aff45-4f45-5486-294a-e20ca3916f4f"><biblio-tag>ISO/IEC 2382-1:1993<fn id="_ddce2026-29d8-41f4-26f3-c16b2b365b79" reference="3" original-reference="_a20c3c4d-cc69-954e-b025-aca3ac03667f" target="_072f25b1-b633-4218-cdfb-e995e4142cc4"><p>Withdrawn.</p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_ddce2026-29d8-41f4-26f3-c16b2b365b79">3</semx><span class="fmt-label-delim">)</span></sup></span></fmt-fn-label></fn>, </biblio-tag><formattedref><smallcap>International Organization for Standardization (ISO)</smallcap>. <em>ISO/IEC 2382-1:1993 Information technology — Vocabulary — Part 1: Fundamental terms</em>. 1993.</formattedref>
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Information technology</title>
+
+  
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+  
+<title language="en" script="Latn" type="title-part">Part 1: Fundamental terms</title>
+
+  
+<title language="en" script="Latn" type="main">Information technology — Vocabulary — Part 1: Fundamental terms</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Technologies de l’information</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="title-part">Partie 1: Termes fondamentaux</title>
+
+  
+<title language="fr" script="Latn" type="main">Technologies de l’information — Vocabulaire — Partie 1: Termes fondamentaux</title>
+
+  <uri type="src">https://www.iso.org/standard/7229.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:7229:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/00/72/7229.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO/IEC 2382-1:1993</docidentifier>
+  <docidentifier type="iso-undated">iso-undated ISO/IEC 2382-1</docidentifier>
+  <docidentifier type="iso-reference">iso-reference ISO/IEC 2382-1:1993(E)</docidentifier>
+  <docidentifier type="URN">URN urn:iso:std:iso-iec:2382:-1:stage-95.99</docidentifier><docidentifier scope="biblio-tag">ISO/IEC 2382-1:1993</docidentifier>
+  <docnumber>2382</docnumber>
+  <date type="published">
+    <on>1993-11-18</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Electrotechnical Commission</name>
+
+      <abbreviation>IEC</abbreviation>
+      <uri>www.iec.ch</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="IEC">
+        
+<name>Information technology</name>
+
+        <identifier id="_6655d070-0390-4ffd-c12e-91ab16032095">ISO/IEC JTC 1</identifier><fmt-identifier><tt><semx element="identifier" source="_6655d070-0390-4ffd-c12e-91ab16032095">ISO/IEC JTC 1</semx></tt></fmt-identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>3</edition>
+  <note type="Unpublished-Status"><p id="_30a7785c-1bcf-a472-26ab-02fc8bd65460" semx-id="_30a7785c-1bcf-a472-26ab-02fc8bd65460">Withdrawn.</p></note><language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">Presents, in English and French, 144 terms in the following fields: general terms, information representation, hardware, software, programming, applications and end user, computer security, data management. In order to facilitate their translation into other languages, the definitions are drafted so as to avoid, as far as possible, any peculiarity attached to the language.</abstract>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>1993</from>
+    <owner>
+      <organization>
+        
+<name>ISO/IEC</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 2382-1:1984</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 2382-1:1984</docidentifier>
+      <date type="published">
+        <on>1984-09-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/IEC AWI 2382-1.2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/IEC AWI 2382-1.2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/IEC 2382:2015</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/IEC 2382:2015</docidentifier>
+      <date type="published">
+        <on>2015-04-29</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="ISO24765" type="standard" schema-version="v1.5.6" anchor="ISO24765" semx-id="_23dc254f-1f6f-d421-6a4d-a4218cd98db7"><biblio-tag>ISO/IEC/IEEE 24765:2010, </biblio-tag><formattedref><smallcap>International Organization for Standardization (ISO)</smallcap>. <em>ISO/IEC/IEEE 24765:2010 Systems and software engineering — Vocabulary</em>. 2010.</formattedref>
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Systems and software engineering</title>
+
+  
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+  
+<title language="en" script="Latn" type="main">Systems and software engineering — Vocabulary</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Ingénierie des systèmes et du logiciel</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="main">Ingénierie des systèmes et du logiciel — Vocabulaire</title>
+
+  <uri type="src">https://www.iso.org/standard/50518.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:50518:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/05/05/50518.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO/IEC/IEEE 24765:2010</docidentifier>
+  <docidentifier type="iso-undated">iso-undated ISO/IEC/IEEE 24765</docidentifier>
+  <docidentifier type="iso-reference">iso-reference ISO/IEC/IEEE 24765:2010(E)</docidentifier>
+  <docidentifier type="URN">URN urn:iso:std:iso-iec-ieee:24765:stage-95.99</docidentifier><docidentifier scope="biblio-tag">ISO/IEC/IEEE 24765:2010</docidentifier>
+  <docnumber>24765</docnumber>
+  <date type="published">
+    <on>2010-12-15</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Electrotechnical Commission</name>
+
+      <abbreviation>IEC</abbreviation>
+      <uri>www.iec.ch</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>Institute of Electrical and Electronics Engineers</name>
+
+      <abbreviation>IEEE</abbreviation>
+      <uri>www.ieee.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="IEC">
+        
+<name>Software and systems engineering</name>
+
+        <identifier id="_0acdd5bb-522d-10ae-cd79-85dbcec42211">ISO/IEC JTC 1/SC 7</identifier><fmt-identifier><tt><semx element="identifier" source="_0acdd5bb-522d-10ae-cd79-85dbcec42211">ISO/IEC JTC 1/SC 7</semx></tt></fmt-identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <language>en</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">ISO/IEC/IEEE 24765:2010 provides a common vocabulary applicable to all systems and software engineering work. It was prepared to collect and standardize terminology. ISO/IEC/IEEE 24765:2010 is intended to serve as a useful reference for those in the information technology field, and to encourage the use of systems and software engineering standards prepared by ISO and liaison organizations IEEE Computer Society and Project Management Institute. ISO/IEC/IEEE 24765:2010 includes references to the active source standards for each definition so that the use of the term can be further explored.</abstract>
+  <status>
+    <stage>60</stage>
+    <substage>60</substage>
+  </status>
+  <copyright>
+    <from>2010</from>
+    <owner>
+      <organization>
+        
+<name>ISO/IEC/IEEE</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="IEV191_1990" type="standard" schema-version="v1.5.6" anchor="IEV191_1990" semx-id="_1b72712f-b2f8-a979-d66f-83c79669916f"><biblio-tag>IEC 60050-191:1990<fn id="_59b01199-bf06-6651-dacd-7aa1ff4fd4d7" reference="4" original-reference="_4f422e41-9db6-94c1-ed74-08b064dec112" target="_2a31183b-cfe3-3c98-720f-acde6276df94"><p>Withdrawn.</p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_59b01199-bf06-6651-dacd-7aa1ff4fd4d7">4</semx><span class="fmt-label-delim">)</span></sup></span></fmt-fn-label></fn>, </biblio-tag><formattedref><smallcap>International Electrotechnical Commission (IEC)</smallcap>. <em>IEC 60050-191:1990 International Electrotechnical Vocabulary (IEV) — Part 191: Dependability and quality of service</em>. 1990.</formattedref>
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-main">International Electrotechnical Vocabulary (IEV)</title>
+
+  
+<title language="en" script="Latn" type="title-part">Part 191: Dependability and quality of service</title>
+
+  
+<title language="en" script="Latn" type="main">International Electrotechnical Vocabulary (IEV) — Part 191: Dependability and quality of service</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire Electrotechnique International (IEV)</title>
+
+  
+<title language="fr" script="Latn" type="title-part">Partie 191: Sûreté de fonctionnement et qualité de service</title>
+
+  
+<title language="fr" script="Latn" type="main">Vocabulaire Electrotechnique International (IEV) — Partie 191: Sûreté de fonctionnement et qualité de service</title>
+
+  <uri type="src">https://webstore.iec.ch/publication/184</uri>
+  <uri type="obp">https://webstore.iec.ch/preview/info_iec60050-191{ed1.0}t.img.pdf</uri>
+  <docidentifier type="IEC" primary="true">IEC 60050-191:1990</docidentifier>
+  <docidentifier type="URN">URN urn:iec:std:iec:60050-191:1990:::</docidentifier><docidentifier scope="biblio-tag">IEC 60050-191:1990</docidentifier>
+  <date type="published">
+    <on>1990-12-31</on>
+  </date>
+  <date type="stable-until">
+    <on>2015-02-26</on>
+  </date>
+  <date type="obsoleted">
+    <on>2015-02-26</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name language="en" script="Latn">International Electrotechnical Commission</name>
+
+      <abbreviation language="en" script="Latn">IEC</abbreviation>
+      <uri type="org">www.iec.ch</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name language="en" script="Latn">International Electrotechnical Commission</name>
+
+      <subdivision type="technical-committee">
+        
+<name language="en" script="Latn">TC 1</name>
+
+        <identifier id="_8adc4097-9cb5-7cb7-766b-899f8954ff48">1</identifier><fmt-identifier><tt><semx element="identifier" source="_8adc4097-9cb5-7cb7-766b-899f8954ff48">1</semx></tt></fmt-identifier>
+      </subdivision>
+      <abbreviation language="en" script="Latn">IEC</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <note type="Unpublished-Status"><p id="_11d91064-502c-f3c0-425a-926d5fd1a636" semx-id="_11d91064-502c-f3c0-425a-926d5fd1a636">Withdrawn.</p></note><language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">Replaces 271 (A-C). It has the status of a horizontal standard in accordance with IEC Guide 108.</abstract>
+  <abstract language="fr" script="Latn">Remplace 271 (A-C). Elle a le statut de norme horizontale conformément au Guide IEC 108.</abstract>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>1990</from>
+    <owner>
+      <organization>
+        
+<name language="en" script="Latn">International Electrotechnical Commission</name>
+
+        <abbreviation language="en" script="Latn">IEC</abbreviation>
+        <uri type="org">www.iec.ch</uri>
+      </organization>
+    </owner>
+  </copyright>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+</references></sections><bibliography><references id="_0bd45c2b-e6ec-71d9-be32-67134212cf47" normative="false" obligation="informative" semx-id="_0bd45c2b-e6ec-71d9-be32-67134212cf47" displayorder="17">
+<title id="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44" semx-id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><fmt-title depth="1" id="_2da55403-b11b-078e-f7e8-f49a7def2e71"><semx element="title" source="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44">Bibliography</semx></fmt-title><bibitem id="ISO639-1" type="standard" schema-version="v1.5.6" anchor="ISO639-1" semx-id="_4fb60083-5c7e-bdbc-0593-a52c988c6ab4"><biblio-tag>[1]<tab/>ISO 639-1, </biblio-tag><formattedref><smallcap>International Organization for Standardization (ISO)</smallcap>. <em>ISO 639-1 Codes for the representation of names of languages — Part 1: Alpha-2 code</em>.</formattedref>
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
+
+  
+<title language="en" script="Latn" type="title-part">Part 1: Alpha-2 code</title>
+
+  
+<title language="en" script="Latn" type="main">Codes for the representation of names of languages — Part 1: Alpha-2 code</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Codes pour la représentation des noms de langue</title>
+
+  
+<title language="fr" script="Latn" type="title-part">Partie 1: Code alpha-2</title>
+
+  
+<title language="fr" script="Latn" type="main">Codes pour la représentation des noms de langue — Partie 1: Code alpha-2</title>
+
+  <uri type="src">https://www.iso.org/standard/22109.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:22109:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/02/21/22109.detail.rss</uri><docidentifier type="metanorma-ordinal">[1]</docidentifier>
+  <docidentifier type="ISO" primary="true">ISO 639-1</docidentifier>
+  <docidentifier type="iso-reference">iso-reference ISO 639-1(E)</docidentifier>
+  <docidentifier type="URN">URN urn:iso:std:iso:639:-1:stage-95.99</docidentifier><docidentifier scope="biblio-tag">ISO 639-1</docidentifier>
+  <docnumber>639</docnumber>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Terminology workflow and language coding</name>
+
+        <identifier id="_1ff17660-b6d7-8609-5e39-97d24a78f030">ISO/TC 37/SC 2</identifier><fmt-identifier><tt><semx element="identifier" source="_1ff17660-b6d7-8609-5e39-97d24a78f030">ISO/TC 37/SC 2</semx></tt></fmt-identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <status>
+    <stage>60</stage>
+    <substage>60</substage>
+  </status>
+  <copyright>
+    <from>2002</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 639:1988</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 639:1988</docidentifier>
+      <date type="published">
+        <on>1988-03-31</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="instanceOf">
+    <bibitem type="standard">
+      
+<title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
+
+      
+<title language="en" script="Latn" type="title-part">Part 1: Alpha-2 code</title>
+
+      
+<title language="en" script="Latn" type="main">Codes for the representation of names of languages — Part 1: Alpha-2 code</title>
+
+      
+<title language="fr" script="Latn" type="title-main">Codes pour la représentation des noms de langue</title>
+
+      
+<title language="fr" script="Latn" type="title-part">Partie 1: Code alpha-2</title>
+
+      
+<title language="fr" script="Latn" type="main">Codes pour la représentation des noms de langue — Partie 1: Code alpha-2</title>
+
+      <uri type="src">https://www.iso.org/standard/22109.html</uri>
+      <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:22109:en</uri>
+      <uri type="rss">https://www.iso.org/contents/data/standard/02/21/22109.detail.rss</uri>
+      <docidentifier type="ISO" primary="true">ISO 639-1:2002</docidentifier>
+      <docidentifier type="iso-undated">ISO 639-1</docidentifier>
+      <docidentifier type="iso-reference">ISO 639-1:2002(E)</docidentifier>
+      <docidentifier type="URN">urn:iso:std:iso:639:-1:stage-95.99</docidentifier>
+      <docnumber>639</docnumber>
+      <date type="published">
+        <on>2002-07-18</on>
+      </date>
+      <contributor>
+        <role type="publisher"/>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <abbreviation>ISO</abbreviation>
+          <uri>www.iso.org</uri>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="author">
+          <description>committee</description>
+        </role>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <subdivision type="technical-committee" subtype="TC">
+            
+<name>Terminology workflow and language coding</name>
+
+            <identifier id="_7e2236f2-db5a-f1e0-234f-28872a4b38e3">ISO/TC 37/SC 2</identifier><fmt-identifier><tt><semx element="identifier" source="_7e2236f2-db5a-f1e0-234f-28872a4b38e3">ISO/TC 37/SC 2</semx></tt></fmt-identifier>
+          </subdivision>
+          <abbreviation>ISO</abbreviation>
+        </organization>
+      </contributor>
+      <edition>1</edition>
+      <language>en</language>
+      <language>fr</language>
+      <script>Latn</script>
+      <abstract language="en" script="Latn">This part of ISO 639 provides a code consisting of language code elements comprising two-letter language identifiers for the representation of names of languages. The language identifiers according to this part of ISO 639 were devised originally for use in terminology, lexicography and linguistics, but may be adopted for any application requiring the expression of language in two-letter coded form, especially in computerized systems. The alpha-2 code was devised for practical use for most of the major languages of the world that are not only most frequently represented in the total body of the world’s literature, but which also comprise a considerable volume of specialized languages and terminologies. Additional language identifiers are created when it becomes apparent that a significant body of documentation written in specialized languages and terminologies exists. Languages designed exclusively for machine use, such as computer-programming languages, are not included in this code.</abstract>
+      <status>
+        <stage>60</stage>
+        <substage>60</substage>
+      </status>
+      <copyright>
+        <from>2002</from>
+        <owner>
+          <organization>
+            
+<name>ISO</name>
+
+          </organization>
+        </owner>
+      </copyright>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 639:1988</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 639:1988</docidentifier>
+          <date type="published">
+            <on>1988-03-31</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <place>
+        <city>Geneva</city>
+      </place>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+
+
+</references></bibliography>
+<fmt-footnote-container><fmt-fn-body id="_9546dc35-8be5-b702-93df-2776e1f1d228" target="_6fe00c21-0e4f-7cfb-e820-8b89f36baa30" reference="1"><semx element="fn" source="_6fe00c21-0e4f-7cfb-e820-8b89f36baa30"><p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_6fe00c21-0e4f-7cfb-e820-8b89f36baa30">1</semx></sup></span><span class="fmt-caption-delim"><tab/></span></fmt-fn-label>Withdrawn.</p></semx></fmt-fn-body><fmt-fn-body id="_8f072c00-9315-0eab-e6a7-2aad4944d511" target="_e32cf0bc-2a54-4d55-fb1e-3c3adffc26ac" reference="2"><semx element="fn" source="_e32cf0bc-2a54-4d55-fb1e-3c3adffc26ac"><p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_e32cf0bc-2a54-4d55-fb1e-3c3adffc26ac">2</semx></sup></span><span class="fmt-caption-delim"><tab/></span></fmt-fn-label>Withdrawn.</p></semx></fmt-fn-body><fmt-fn-body id="_072f25b1-b633-4218-cdfb-e995e4142cc4" target="_ddce2026-29d8-41f4-26f3-c16b2b365b79" reference="3"><semx element="fn" source="_ddce2026-29d8-41f4-26f3-c16b2b365b79"><p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_ddce2026-29d8-41f4-26f3-c16b2b365b79">3</semx></sup></span><span class="fmt-caption-delim"><tab/></span></fmt-fn-label>Withdrawn.</p></semx></fmt-fn-body><fmt-fn-body id="_2a31183b-cfe3-3c98-720f-acde6276df94" target="_59b01199-bf06-6651-dacd-7aa1ff4fd4d7" reference="4"><semx element="fn" source="_59b01199-bf06-6651-dacd-7aa1ff4fd4d7"><p><fmt-fn-label><span class="fmt-caption-label"><sup><semx element="autonum" source="_59b01199-bf06-6651-dacd-7aa1ff4fd4d7">4</semx></sup></span><span class="fmt-caption-delim"><tab/></span></fmt-fn-label>Withdrawn.</p></semx></fmt-fn-body></fmt-footnote-container></metanorma>

@@ -1,0 +1,2103 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" xml:lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+/*
+    0 CSS RESET
+*/
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "Arial", sans-serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 1em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Arial", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "Arial", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "Arial", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+body {
+  line-height: 1.3;
+}
+
+/* New CSS */
+body {
+  margin-left: 298px;
+  margin-right: 2em;
+}
+
+main {
+  padding-left: 4em;
+  padding-right: 2em;
+}
+
+.title-section, .prefatory-section {
+  padding-left: 4em;
+  padding-top: 2em;
+}
+
+.coverpage_docnumber, .coverpage_techcommittee {
+  text-align: right;
+  font-size: 0.9em;
+  line-height: 0.5em;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  padding-left: 3em;
+  margin-left: -3em;
+  /*padding-top: 2em;*/
+  padding-bottom: 2em;
+}
+
+.doctitle-en span {
+  font-size: 2em;
+  line-height: 1.5em;
+}
+
+.doctitle-fr span {
+  font-size: 1.5em;
+  line-height: 1.2em;
+  font-style: italic;
+}
+
+.doctitle-part {
+  margin-top: 1em;
+}
+
+/*
+span.title {
+    text-transform: uppercase;
+    font-size: 1em;
+    font-weight: 800;
+}
+*/
+span.title, span.subtitle, span.part {
+  font-weight: 800;
+}
+
+span.partlabel {
+  display: block;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  font-size: 0.9em;
+  font-style: italic;
+  padding-bottom: 1em;
+}
+
+.boilerplate-copyright p {
+  margin-top: 1em;
+  display: block;
+}
+
+#boilerplate-message, #boilerplate-name,
+#boilerplate-address {
+  font-size: 0.9em;
+}
+
+/* TYPOGRAPHY */
+h1, .h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2, .h2 {
+  font-size: 1.2em;
+  line-height: 1.5em;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+  text-transform: uppercase;
+}
+
+.zzSTDTitle2 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+a {
+  color: black;
+  text-decoration-color: black;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+h2 p, .h2 p {
+  display: inline;
+}
+
+ul > li {
+  list-style: none;
+}
+
+ul > li > p:first-child::before {
+  content: "—";
+  display: inline-block;
+  width: 1em;
+  margin-left: -1.5em;
+  margin-right: 0.5em;
+}
+
+li p {
+  /* display: inline-block; */
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+#toc li::before {
+  content: " ";
+  display: none;
+}
+
+p.AltTerms {
+  margin-bottom: 0;
+  font-style: italic;
+  margin-left: 2em;
+}
+
+p.Terms {
+  margin-top: 0em;
+}
+
+p.TermNum {
+  font-weight: bold;
+}
+
+/* Navigation*/
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 20px;
+    background-color: #f5faff;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: #f5faff;
+    color: black !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+
+#toc ul, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul li a {
+  padding: 5px 10px;
+}
+#toc ul a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul a {
+  color: black;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul a:hover {
+  box-shadow: none;
+  color: black;
+}
+#toc .h2, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h2 {
+  padding-left: 30px;
+}
+#toc .h3, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h3 {
+  padding-left: 50px;
+}
+#toc .h4, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h4 {
+  padding-left: 70px;
+}
+#toc .h5, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h5 {
+  padding-left: 90px;
+}
+#toc .h6, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover {
+  background: black;
+  box-shadow: inset -5px 0px 10px -5px black !important;
+}
+#toc .toc-active a, #toc li:hover a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover a {
+  color: black;
+}
+@media print {
+  #toc .toc-active, #toc li:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active a {
+    color: black;
+  }
+  #toc li:hover a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover a {
+    color: black;
+  }
+}
+#toc, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) {
+  font-family: "Arial", sans-serif;
+  font-weight: 400;
+}
+@media screen and (max-width: 768px) {
+  #toc, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) {
+    padding: 0 1.5em;
+    overflow: visible;
+  }
+}
+#toc .toc-active,
+#toc li:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active,
+#toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover {
+  box-shadow: 0px 1px 0px 0px black !important;
+  color: black;
+  background: none;
+}
+#toc ul a:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul a:hover {
+  box-shadow: none;
+  color: black;
+}
+
+#toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    line-height: 1.2em;
+  }
+  #toggle {
+    border-right: solid black 1px;
+    margin-left: -4em;
+    margin-top: -2em;
+  }
+  .container {
+    padding-left: 360px;
+  }
+  .rule.toc {
+    display: none;
+  }
+  h1.toc-contents {
+    margin-top: 1em;
+  }
+  ul#toc-list, ul#toc-list > :is(.h1, .h2, .h3, .h4, .h5, .h6) {
+    padding: 0;
+    margin: 0;
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+    margin-left: -4em;
+    margin-top: -2em;
+  }
+  body {
+    margin-left: 2em;
+  }
+  main {
+    padding: 0;
+  }
+  .title-section, .prefatory-section {
+    padding-left: 0;
+    padding-top: 0;
+    width: 100%;
+  }
+}
+figure > img, figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+table figure {
+  padding: 0;
+  margin: 0;
+}
+
+/*
+    Document types + stages
+*/
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  height: 210px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+p.document-stage {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  height: 210px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.document-stage {
+  font-weight: 300;
+  height: 160px;
+}
+
+#standard-band {
+  background-color: #0ac442;
+}
+
+#standard {
+  border-bottom: solid 3px #0ac442;
+}
+
+#governance {
+  border-bottom: solid 3px #750697;
+}
+
+#governance-band {
+  background-color: #750697;
+}
+
+#guide {
+  border-bottom: solid 3px #48a0e7;
+}
+
+#guide-band {
+  background-color: #48a0e7;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+#working-draft {
+  border-bottom: solid 3px #fda706;
+}
+
+#working-draft-band {
+  background-color: #fda706;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #fd06fd;
+}
+
+#committee-draft-band {
+  background-color: #fd06fd;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #fdf906;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #fdf906;
+}
+
+#standard {
+  border-bottom: solid 3px #0ac442;
+}
+
+#standard-band {
+  background-color: #0ac442;
+}
+
+#obsolete {
+  border-bottom: solid 3px #7e0d13;
+}
+
+#obsolete-band {
+  background-color: #7e0d13;
+}
+
+/* 3 Other styles */
+/*
+    3.3 Lists
+*/
+ul, ol {
+  margin-left: 2em;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+
+#toc-list ol li {
+  list-style-type: none;
+}
+
+/* https://github.com/metanorma/metanorma-iso/issues/319 : ordered list rendering */
+ol[class=alphabet] {
+  counter-reset: alphabet;
+}
+
+ol[class=arabic] {
+  counter-reset: arabic;
+}
+
+ol[class=roman] {
+  counter-reset: roman;
+}
+
+ol[class=alphabet_upper] {
+  counter-reset: alphabet_upper;
+}
+
+ol[class=roman_upper] {
+  counter-reset: roman_upper;
+}
+
+ol[class=alphabet] ol[class=alphabet] {
+  counter-reset: alphabet2;
+}
+
+ol[class=arabic] ol[class=arabic] {
+  counter-reset: arabic2;
+}
+
+ol[class=roman] ol[class=roman] {
+  counter-reset: roman2;
+}
+
+ol[class=alphabet_upper] ol[class=alphabet_upper] {
+  counter-reset: alphabet_upper2;
+}
+
+ol[class=roman_upper] ol[class=roman_upper] {
+  counter-reset: roman_upper2;
+}
+
+ol {
+  counter-reset: alphabet;
+}
+
+ol > li {
+  list-style: none;
+  position: relative;
+}
+
+ol > li::before {
+  position: absolute;
+  left: -1.4em;
+}
+
+ol[class=roman] > li::before {
+  left: -2em;
+}
+
+ol[class=roman_upper] > li::before {
+  left: -2.3em;
+}
+
+ol[class=alphabet] > li::before {
+  counter-increment: alphabet;
+  content: counter(alphabet, lower-alpha) ") ";
+}
+
+ol[class=arabic] > li::before {
+  counter-increment: arabic;
+  content: counter(arabic, decimal) ") ";
+}
+
+ol[class=roman] > li::before {
+  counter-increment: roman;
+  content: counter(roman, lower-roman) ") ";
+}
+
+ol[class=alphabet_upper] > li::before {
+  counter-increment: alphabet_upper;
+  content: counter(alphabet_upper, upper-alpha) ") ";
+}
+
+ol[class=roman_upper] > li::before {
+  counter-increment: roman_upper;
+  content: counter(roman_upper, upper-roman) ") ";
+}
+
+ol > li::before {
+  counter-increment: alphabet;
+  content: counter(alphabet, lower-alpha) ") ";
+}
+
+ol[class=alphabet] ol[class=alphabet] > li::before {
+  counter-increment: alphabet2;
+  content: counter(alphabet2, lower-alpha) ") ";
+}
+
+ol[class=arabic] ol[class=arabic] > li::before {
+  counter-increment: arabic2;
+  content: counter(arabic2, decimal) ") ";
+}
+
+ol[class=roman] ol[class=roman] > li::before {
+  counter-increment: roman2;
+  content: counter(roman2, lower-roman) ") ";
+}
+
+ol[class=alphabet_upper] ol[class=alphabet_upper] > li::before {
+  counter-increment: alphabet_upper2;
+  content: counter(alphabet_upper2, upper-alpha) ") ";
+}
+
+ol[class=roman_upper] ol[class=roman_upper] > li::before {
+  counter-increment: roman_upper2;
+  content: counter(roman_upper2, upper-roman) ") ";
+}
+
+/*
+3.4 Rules
+*/
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+
+/*
+    3.5 Bibliograhy
+*/
+p.Biblio,
+p.NormRef, div.Biblio, div.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.Biblio.note, .Biblio.Note, .NormRef.note, .NormRef.Note {
+  margin-left: 3.5em;
+}
+
+/*
+3.6 Source Code + figures
+*/
+figure .SourceTitle,
+pre .SourceTitle,
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+figure,
+pre,
+.pseudocode {
+  background-color: #f5faff;
+  font-size: 1em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  font-size: 1em;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+.AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.ListTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+  text-align: left;
+}
+
+ul.nobullet > li,
+ol.nobullet > li {
+  list-style: none;
+}
+
+ul.nobullet > li > p:first-child::before,
+ol.nobullet > li::before {
+  content: none !important;
+}
+
+figcaption,
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+/*
+3.7 Notes
+*/
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+
+.Admonition p {
+  margin: 0;
+}
+
+/*
+3.8 Examples
+*/
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  color: #424242;
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example {
+  text-align: left;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre,
+.example .pseudocode {
+  background: none;
+}
+
+/*
+3.9 Tables
+*/
+/*
+    3.9 Tables
+*/
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+table td,
+table th {
+  font-size: 0.95em;
+  padding: 1em !important;
+}
+
+table > caption {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+/*
+3.10 Footnotes
+*/
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+sup {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+#footnote_box {
+  font-size: 0.9em;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote p {
+  display: inline;
+}
+
+ol > li > p::before {
+  content: "";
+  display: none;
+}
+
+/*
+3.11 Blockquotes
+*/
+.Quote {
+  background-color: #f5faff;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*
+3.12 Formulas
+*/
+.formula {
+  background-color: #f5faff;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+}
+
+.formula_dl {
+  background-color: #f5faff;
+}
+
+/*
+Keywords
+*/
+span.keyword {
+  font-weight: 600;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  /* color: #47430c;*/
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+/* Collapse TOC */
+.collapse-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.collapse-button {
+  position: absolute;
+  right: 0;
+  display: inline-block;
+  height: 20px;
+  width: 20px;
+  cursor: pointer;
+  background-image: url('data:image/svg+xml,<svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="rgba(0,0,0,.54)" d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"></path></svg>');
+}
+
+.collapse {
+  display: none;
+}
+
+.expand {
+  transform: rotateZ(-180deg);
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>International Electrotechnical Vocabulary — Part 192: Dependability</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Space+Mono:400,400i,700,700i&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+</head><body lang="en" xml:lang="en"><div class="title-section">    <div id="toggle"> <span>•</span> </div>
+    
+<p class="coverpage_docnumber"></p>
+    
+
+
+<p class="coverpage_docnumber">Date: 2015-02-26</p>
+
+
+
+<p class="coverpage_docnumber">IEC 60050-192:2015 ED2(E)  (draft 2015-02-26)</p>
+
+
+<p class="coverpage_techcommittee">TC 1</p>
+
+<p class="coverpage_techcommittee"><a name="CVP_Secretariat_Loca" id="CVP_Secretariat_Loca">Secretariat</a>: </p>
+
+<div class="doctitle-en">
+  <div><span class="title"></span><span class="subtitle">International Electrotechnical Vocabulary —</span>
+  
+</div>
+  <div class="doctitle-part">
+  <span class="partlabel">Part 192: </span>
+  <span class="part">Dependability</span>
+  
+</div>
+</div>
+
+<div class="doctitle-fr">
+  <div><span class="title"></span><span class="subtitle">Vocabulaire Électrotechnique International —</span>
+  
+  </div>
+  <div>
+  <span class="partlabel">Partie 192: </span>
+  <span class="part">Sûreté de fonctionnement</span>
+  
+</div>
+</div>
+
+<div class="coverpage_docstage">
+  
+</div>
+
+<div class="coverpage_warning">
+  <div id="boilerplate-license-destination"></div>
+  
+</div>
+
+</div><br /><div class="prefatory-section"><div id="boilerplate-copyright-destination"></div>
+
+<nav>
+
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">Contents</a></h1><ul><li class="h1"><a href="#_7870a48b-05cc-cf43-4f2b-b0fe4d36ef77">      
+  
+  FOREWORD
+</a></li>
+<li class="h1"><div class="collapse-group"><a href="#_0d5459d4-575e-3514-e55b-5f9821967078">
+  
+  INTRODUCTION Principles and rules followed
+</a>
+<div class="collapse-button"></div></div><ul class="content collapse"><li class="h2">
+  <a href="#_a2776a90-cc2b-f7da-31c1-72f0a1177652">      
+  
+  General
+</a>
+</li><li class="h2"><a href="#_c2dbf91c-336c-9913-2ad9-b50634111a9f">      
+  
+  Organization of a terminological entry
+</a></li><li class="h2"><a href="#_3e13f2b9-718b-3f36-00c9-a2efa4c4d500">      
+  
+  Entry number
+</a></li><li class="h2"><a href="#_3f99a9c5-4630-a5a7-5e44-6cb5a9cc7e9a">      
+  
+  Letter symbols for quantities and units
+</a></li><li class="h2"><a href="#_6c7af286-8acf-b1b2-b85f-1cb8a2b03620">      
+  
+  Preferred term and synonyms
+</a></li><li class="h2"><a href="#_e89fc6b1-f2d6-2e48-18cb-94dfe7c059ed">      
+  
+  Attributes
+</a></li><li class="h2"><a href="#_40633a6f-0c70-ea3a-6145-999db30e64b0">      
+  
+  Source
+</a></li><li class="h2"><a href="#_aa43f9d6-6f9a-4c70-f6bc-e4cb642b4f1e">      
+  
+  Terms in additional IEV languages
+</a></li></ul></li>
+
+
+
+
+
+
+
+
+
+<li class="h1"><a href="#_b3fcc637-4934-9a11-652b-835592c23283">      
+  
+  1  Scope
+</a></li>
+<li class="h1"><a href="#_77cc0fd3-80d4-8e80-4427-8937333c825e">      2  Normative references</a></li>
+<li class="h1"><a href="#_b663c8cc-aa12-f916-b0d0-b239f5948f56">      
+  
+  3 Terms and definitions
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><br /><br /><p class="zzSTDTitle1">INTERNATIONAL ELECTROTECHNICAL COMMISSION</p><p class="zzSTDTitle1">____________</p><p class="zzSTDTitle1"> </p><p class="zzSTDTitle1"><b>INTERNATIONAL ELECTROTECHNICAL VOCABULARY —</b></p><p class="zzSTDTitle1"> </p><p class="zzSTDTitle1"><b>Part 192: Dependability</b><p>
+
+<p class="zzSTDTitle1"> </p>
+</p></p><div id="_bc510ed0-a3fb-4903-0aeb-1d14d5693e66"><h1 class="ForewordTitle" id="_7870a48b-05cc-cf43-4f2b-b0fe4d36ef77"><a class="anchor" href="#_bc510ed0-a3fb-4903-0aeb-1d14d5693e66"></a><a class="header" href="#_bc510ed0-a3fb-4903-0aeb-1d14d5693e66">FOREWORD</a></h1><div id="_638f3958-cd6e-c3fc-346c-f35a0045e3ac" class="boilerplate_legal">
+
+<div id="_6d9bb5bd-f619-6c25-b031-9e04b321633b"><div class="ol_wrap"><ol type="1" id="_1c26943c-54cb-fb47-84f6-f6c8d9d6fb3d" class="arabic"><li id="_485145fb-90aa-45df-1d53-aca7c8d741db"><p id="_790fdfde-bdc9-8d71-f20c-edbd7f459bf9">The International Electrotechnical Commission (IEC) is a worldwide organization for standardization comprising all national electrotechnical committees (IEC National Committees). The object of IEC is to promote international co-operation on all questions concerning standardization in the electrical and electronic fields. To this end and in addition to other activities, IEC publishes International Standards, Technical Specifications, Technical Reports, Publicly Available Specifications (PAS) and Guides (hereafter referred to as “IEC Publication(s)”). Their preparation is entrusted to technical committees; any IEC National Committee interested in the subject dealt with may participate in this preparatory work. International, governmental and non-governmental organizations liaising with the IEC also participate in this preparation. IEC collaborates closely with the International Organization for Standardization (ISO) in accordance with conditions determined by agreement between the two organizations.</p>
+</li>
+<li id="_4907339f-91dd-ada1-1a89-82a557b79b8d"><p id="_7ae6906d-2775-f9a3-9f17-563223c6eab2">The formal decisions or agreements of IEC on technical matters express, as nearly as possible, an international consensus of opinion on the relevant subjects since each technical committee has representation from all interested IEC National Committees.</p>
+</li>
+<li id="_8d07663d-2e96-813b-dca1-3b6c89ebc858"><p id="_fe4cf1b5-46dd-16ea-97ac-783227276906">IEC Publications have the form of recommendations for international use and are accepted by IEC National Committees in that sense. While all reasonable efforts are made to ensure that the technical content of IEC Publications is accurate, IEC cannot be held responsible for the way in which they are used or for any misinterpretation by any end user.</p>
+</li>
+<li id="_e8f54799-9551-f879-7680-03b64b69d1c5"><p id="_5b465e3c-da6f-8594-d044-2bc2e766ea08">In order to promote international uniformity, IEC National Committees undertake to apply IEC Publications transparently to the maximum extent possible in their national and regional publications. Any divergence between any IEC Publication and the corresponding national or regional publication shall be clearly indicated in the latter.</p>
+</li>
+<li id="_d4b934f4-ef27-9353-c08d-5f980bbbbf84"><p id="_0e41cffc-7a70-9aa1-3587-1168b98df516">IEC itself does not provide any attestation of conformity. Independent certification bodies provide conformity assessment services and, in some areas, access to IEC marks of conformity. IEC is not responsible for any services carried out by independent certification bodies.</p>
+</li>
+<li id="_bf47d1c5-5d53-a4a7-5898-91cada397978"><p id="_24987bb7-f72c-f978-4202-69b50bdeb390">All users should ensure that they have the latest edition of this publication.</p>
+</li>
+<li id="_99f5e2ff-b22c-9194-bd3e-821c5ea10b74"><p id="_42228d4d-9ec2-01ed-2efe-78e94300f96f">No liability shall attach to IEC or its directors, employees, servants or agents including individual experts and members of its technical committees and IEC National Committees for any personal injury, property damage or other damage of any nature whatsoever, whether direct or indirect, or for costs (including legal fees) and expenses arising out of the publication, use of, or reliance upon, this IEC Publication or any other IEC Publications.</p>
+</li>
+<li id="_177d6653-d292-8b09-1e59-f4339fcea578"><p id="_5229e4ae-c0c0-b243-2add-8a112c3678cd">Attention is drawn to the Normative references cited in this publication. Use of the referenced publications is indispensable for the correct application of this publication.</p>
+</li>
+<li id="_96c65757-dcf5-7a84-024a-65e5c99778e9"><p id="_241f38c0-8e78-612a-032b-79ebfba30d20">Attention is drawn to the possibility that some of the elements of this IEC Publication may be the subject of patent rights. IEC shall not be held responsible for identifying any or all such patent rights.</p>
+</li>
+</ol></div>
+</div>
+</div><p id="_0c67cc4d-fab1-0731-c534-5c350aed4155">International Standard IEC 60050-192 has been prepared by IEC technical committee 56: Dependability, of IEC technical committee 1: Terminology.</p><p id="_073638e7-d2b1-60a6-64a6-c8fcada6b2b9">This first edition cancels and replaces the first edition of IEC 60050-191:1990, sections 191-01 to 191-20, IEC 60050-191:1990/AMD1:1999, entries in sections 191-01 to 191-20 and IEC 60050-191:1990/AMD2:2002. It constitutes a technical revision. It has the status of a horizontal standard in accordance with IEC Guide 108.</p><p id="_b2893d6c-ac39-98e5-d80d-c0a9eb33247f">This part of IEC 60050 includes the following significant technical changes with respect to the IEC 60050-191:</p><div class="ul_wrap"><ul id="_558259a0-383d-89dd-1f44-b80de5c66ca9"><li id="_a00ce49c-9c97-7e80-1d0c-7229f5d4e4fb"><p id="_7486fdf0-ece2-a965-7180-c6b67e4fde91">inclusion of terms more commonly used by practitioners;</p>
+</li>
+<li id="_2724c2e2-08dd-6f88-3d5e-ef9b6d5d7395"><p id="_50c6ce31-7aaf-1d55-d619-50855f0033db">provision of figures to help explain definitions of time-related concepts.</p>
+</li>
+</ul></div><p id="_934b5077-c121-4b12-ff28-6ef8223289b7">The text of this standard is based on the following documents:</p><table id="_1331c0bc-37cf-2186-2b2e-86bad5d30373" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;;text-align:center;vertical-align:middle;" scope="col">FDIS</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;;text-align:center;vertical-align:middle;" scope="col">Report on voting</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">1/2254/FDIS</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">1/2256/RVD</td></tr></tbody></table><p id="_bc4c7136-2151-3243-2b7d-0b6ce014dacf">Full information on the voting for the approval of this standard can be found in the report on voting indicated in the above table.</p><p id="_1ecc9a0d-56b2-cfc7-5519-fba77fa87a4f">This document has been drafted in accordance with the ISO/IEC Directives, Part 2.</p><p id="_86513353-27c3-90a1-00e9-fd4e846490bc">In this part of the IEV, the terms and definitions are provided in French and English; in addition the terms are given in Arabic (ar), Czech (cs), German (de), Spanish (es), Finnish (fi), Italian (it), Japanese (ja), Norwegian [Bokmål (nb) and Nynorsk (nn)], Polish (pl), Portuguese (pt), Slovenian (sl), Serbian (sr), Swedish (sv) and Chinese (zh).</p><p id="_d9afa6e1-bb32-e59c-06db-f7c7719bf7dd">A list of all parts of the IEC 60050 series, published under the general title International Electrotechnical Vocabulary, can be found on the IEC website and is available at  <a href="http://www.electropedia.org">www.electropedia.org</a>.</p></div><br /><div class="Section3" id="_8e096da6-7498-b55c-8646-adf7e76861e0"><h1 class="IntroTitle" id="_0d5459d4-575e-3514-e55b-5f9821967078"><a class="anchor" href="#_8e096da6-7498-b55c-8646-adf7e76861e0"></a><a class="header" href="#_8e096da6-7498-b55c-8646-adf7e76861e0">INTRODUCTION<br />Principles and rules followed</a></h1><div id="_6283b512-59f2-73fb-92af-4f4146ff290d"><h2 id="_a2776a90-cc2b-f7da-31c1-72f0a1177652"><a class="anchor" href="#_6283b512-59f2-73fb-92af-4f4146ff290d"></a><a class="header" href="#_6283b512-59f2-73fb-92af-4f4146ff290d">General</a></h2>
+
+<p id="_1a341ec5-3ff6-685f-04d6-9eaeecd8d1b0">The IEV (IEC 60050 series) is a general purpose multilingual vocabulary covering the field of electrotechnology, electronics and telecommunication (available at <a href="http://www.electropedia.org">www.electropedia.org</a>). It comprises about 20 000  <i>terminological entries</i>, each corresponding to a concept. These entries are distributed among about 80 parts, each part corresponding to a given field.</p>
+
+<div id="_293fb763-f39b-e775-499d-c7f98e8b1adf" class="example"><p><span class="example_label">EXAMPLE</span>  <b>Part 161</b> (IEC 60050-161): Electromagnetic compatibility</p><p id="_83b81d8d-6de5-63d1-c867-825de27af025"><b>Part 411</b> (IEC 60050-411): Rotating machines</p></div>
+
+<p id="_af392e26-2d7f-d274-05ad-7200eb201d6d">The entries follow a hierarchical classification scheme Part/Section/Concept; within the sections, the concepts are organized in a systematic order.</p>
+
+<p id="_417b0bfb-bc05-b509-dd04-19a3a77ae62e">The terms and definitions (and possibly non-verbal representations, examples, notes and sources) in the entries are given in two or more of the three IEC languages, that is French, English and Russian (<i>principal IEV languages</i>).</p>
+
+<p id="_5fe9f695-8523-0a28-35f2-0888b15f6f19">In each entry, the terms alone are also given in several of the <i>additional IEV languages</i> [Arabic (ar), Czech (cs), German (de), Spanish (es), Finnish (fi), Italian (it), Japanese (ja), Norwegian [Bokmål (nb) and Nynorsk (nn)], Polish (pl), Portuguese (pt), Slovenian (sl), Serbian (sr), Swedish (sv) and Chinese (zh)].</p>
+</div><div id="_69b52123-e1bf-4593-8b64-9e66711ca683"><h2 id="_c2dbf91c-336c-9913-2ad9-b50634111a9f"><a class="anchor" href="#_69b52123-e1bf-4593-8b64-9e66711ca683"></a><a class="header" href="#_69b52123-e1bf-4593-8b64-9e66711ca683">Organization of a terminological entry</a></h2>
+
+<p id="_911a7b3f-3b8a-2881-c05d-1919d0ae6a24">Each of the entries corresponds to a concept, and comprises:</p>
+
+<div class="ul_wrap"><ul id="_d2410f83-6d52-efde-aff3-5da6217d7821"><li id="_de2d45f1-17fe-0573-cb32-d6dd62a9be0a"><p id="_21942c37-2742-e134-13d9-b099ca3623e4">an <i>entry number</i>,</p>
+</li>
+<li id="_c810703d-914c-24a2-680d-0f8ddf17c30d"><p id="_9551c6c0-99be-2a4a-9879-36986649676b">possibly a <i>letter symbol for the quantity or unit</i>,</p>
+</li>
+</ul></div>
+
+<p id="_0024a50f-3447-5649-e062-6159f16943dc">then, for the principal IEV languages present in the part:</p>
+
+<div class="ul_wrap"><ul id="_01467c39-1194-6fdc-6f23-92f224fd94ae"><li id="_567decf2-4ada-096e-ba1f-bebcdc6c7831"><p id="_8dd47738-38eb-ada9-1a37-695925d18aa3">the term designating the concept, called <i>“preferred term”</i>, possibly accompanied by  <i>synonyms</i> and <i>abbreviations</i>,</p>
+</li>
+<li id="_523d4d60-fd3a-1e5d-5f3f-1ed100f5cbc0"><p id="_725e47c4-9161-6cf6-a5cb-83b755f0624d">the <i>definition</i> of the concept,</p>
+</li>
+<li id="_d82651a6-23ec-7a61-7546-98e42506e2d7"><p id="_dfc0ca6c-922e-1fa4-ff12-1c92cd67e391">possibly <i>non-verbal representations</i>, <i>examples</i> and <i>notes to entry</i>,</p>
+</li>
+<li id="_4a7a4cb0-7b65-c73d-159e-2e206a2ccccc"><p id="_103791ea-07e3-e9bb-dd1c-8c7d0ee5fc84">possibly the <i>source</i>,</p>
+</li>
+</ul></div>
+
+<p id="_c9953f4b-e20f-6ff6-3a72-f8c93a290dd4">and finally, for the additional IEV languages, the terms alone.</p>
+</div><div id="_65cbd38a-bfad-093c-9a30-fff5d6dd609f"><h2 id="_3e13f2b9-718b-3f36-00c9-a2efa4c4d500"><a class="anchor" href="#_65cbd38a-bfad-093c-9a30-fff5d6dd609f"></a><a class="header" href="#_65cbd38a-bfad-093c-9a30-fff5d6dd609f">Entry number</a></h2>
+
+<p id="_57e0d4c3-f826-c99f-412f-a0fa8efe2c0b">The entry number is comprised of three elements, separated by hyphens:</p>
+
+<div class="figdl"><dl id="_1e334baf-a513-fabc-085f-8a60a5267db4"><dt><p>Part number</p></dt><dd id="_67b68998-8b01-48be-e5ba-1a9be95f7028"><p id="_af72b239-d8dc-c5a5-3d1d-3705bc49b870">3 digits,</p>
+</dd><dt><p>Section number</p></dt><dd id="_4fc66c52-3688-f222-c9ae-c6b308a06877"><p id="_6dfe93e9-20e3-3af1-1c58-d47343498adc">2 digits,</p>
+</dd><dt><p>Concept number</p></dt><dd id="_3c459502-2a01-93a9-9095-0821a6bb6714"><p id="_758d2a27-0213-8838-3da3-228615b1e699">2 digits (01 to 99).</p>
+</dd></dl></div>
+
+<div id="_aee507d2-b949-8e40-3b02-1b2e8a8b2f61" class="example"><p><span class="example_label">EXAMPLE</span>  <b>131-13-22</b></p></div>
+</div><div id="_245328e4-3aa3-8fa0-3309-84f1022abe5f"><h2 id="_3f99a9c5-4630-a5a7-5e44-6cb5a9cc7e9a"><a class="anchor" href="#_245328e4-3aa3-8fa0-3309-84f1022abe5f"></a><a class="header" href="#_245328e4-3aa3-8fa0-3309-84f1022abe5f">Letter symbols for quantities and units</a></h2>
+
+<p id="_efdf0226-75f7-bf35-a700-dae9462cdc66">These symbols, which are language independent, are given on a separate line following the entry number.</p>
+
+<div id="_b47436ef-3b57-31d9-d89c-e248a7a1ab5e" class="example"><p><span class="example_label">EXAMPLE</span>  <b>131-12-04</b></p><p id="_d24370d3-6590-3159-3841-fe3b8c049667"><i>R</i></p><p id="_f930eac2-f130-80aa-93d2-0d6d91dfd610"><b>resistance</b></p></div>
+</div><div id="_0b78aaca-5967-e6cb-75b7-c0554f3df823"><h2 id="_6c7af286-8acf-b1b2-b85f-1cb8a2b03620"><a class="anchor" href="#_0b78aaca-5967-e6cb-75b7-c0554f3df823"></a><a class="header" href="#_0b78aaca-5967-e6cb-75b7-c0554f3df823">Preferred term and synonyms</a></h2>
+
+<p id="_c1f1d7c8-7007-2106-47ba-9e7409f857b4">The preferred term is the term that heads a terminological entry in a given language; it may be followed by synonyms. It is printed in boldface.</p>
+
+<p id="_6932df06-f2f6-d2af-7a3d-ea78ca04be74"><i>Synonyms:</i></p>
+
+<p id="_a8144962-6668-68f6-66fb-3d62e0e5d3b5">The synonyms are printed on separate lines under the preferred term: preferred synonyms are printed in boldface, and deprecated synonyms are printed in lightface. Deprecated synonyms are prefixed by the text “DEPRECATED:”.</p>
+
+<p id="_f7153eba-6947-a289-16a4-f6d5447176c1"><i>Absence of an appropriate term:</i></p>
+
+<p id="_0a6db455-47d8-f60a-caed-c562b0d449be">When no appropriate term exists in a given language, the preferred term is replaced by five dots, as follows:</p>
+
+<div class="Quote" id="_191904ba-36fd-5fc0-c0ba-4520ab367ad6"><p id="_4e76b939-cc75-70c6-c688-22e9a397f0f5">“ …​.. ” (and there are of course no synonyms).</p>
+</div>
+</div><div id="_586bf9d4-50d2-a95a-bc6f-c899bab2ace1"><h2 id="_e89fc6b1-f2d6-2e48-18cb-94dfe7c059ed"><a class="anchor" href="#_586bf9d4-50d2-a95a-bc6f-c899bab2ace1"></a><a class="header" href="#_586bf9d4-50d2-a95a-bc6f-c899bab2ace1">Attributes</a></h2>
+
+<p id="_2642f45e-4214-fbde-d87a-bafaf6ac7005">Each term (or synonym) may be followed by attributes giving additional information, and printed in lightface on the same line as the corresponding term, following this term.</p>
+
+<div id="_11e4c3cf-9f47-ea6c-e775-be8bb192e0fa" class="example"><p><span class="example_label">EXAMPLE</span>  </p><div class="figdl"><dl id="_d42c28e1-f84c-6880-d89c-fd2c94b96bb2"><dt><i>specific use of the term</i></dt><dd id="_ed45ffd0-1ae9-3d46-1d4a-903a280aac88"><p id="_7372ad34-a09c-1650-4778-70f9e61b90c4"><b>transmission line</b>, &#x3c;in electric power systems&#x3e;</p>
+</dd><dt><i>national variant</i></dt><dd id="_8ec005b4-d96a-3726-9ba2-25b2282adb09"><p id="_e0d3a5cd-d1a4-5548-b634-9955e3db67c3">lift, GB</p>
+</dd><dt><i>grammatical information</i></dt><dd id="_5b9801cd-4bbd-99a5-c4d2-4f7ee8a4f261"><p id="_7f587ff9-7033-753d-aabe-f9d595cdf8e9"><b>quantize</b>, verb</p>
+
+<p id="_f3cf3f93-67c7-e6fd-e7ff-1e44d413f274"><b>transient</b>, noun</p>
+
+<p id="_81eb557f-a840-ba90-b453-864c581eb4ff"><b>AC</b>, adj</p>
+</dd></dl></div>
+</div>
+</div><div id="_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed"><h2 id="_40633a6f-0c70-ea3a-6145-999db30e64b0"><a class="anchor" href="#_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed"></a><a class="header" href="#_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed">Source</a></h2>
+
+<p id="_8a49427e-235e-7606-bed8-786af62343f7">In some cases, it has been necessary to include in an IEV part a concept taken from another IEV part, or from another authoritative terminology document (ISO/IEC Guide 99, ISO/IEC 2382, etc.), either with or without modification to the definition (and possibly to the term).</p>
+
+<p id="_4ab5e752-e839-36d4-ceed-179dc4138b27">This is indicated by the mention of this source, printed in lightface, and placed at the end of the entry in each of the principal IEV languages present.</p>
+
+<div id="_5409c431-4ca9-51cd-bff1-9bb152ccb06f" class="example"><p><span class="example_label">EXAMPLE</span>  SOURCE: IEC 60050-131:2002, 131-03-13, modified</p></div>
+</div><div id="_4873adca-d189-3dc8-a7bc-6512047b622a"><h2 id="_aa43f9d6-6f9a-4c70-f6bc-e4cb642b4f1e"><a class="anchor" href="#_4873adca-d189-3dc8-a7bc-6512047b622a"></a><a class="header" href="#_4873adca-d189-3dc8-a7bc-6512047b622a">Terms in additional IEV languages</a></h2>
+
+<p id="_f0c5803e-2b52-e50d-b643-91ec89ec3f98">These terms are placed following the entries in the principal IEV languages, on separate lines (a single line for each language), preceded by the alpha-2 code for the language defined in ISO 639-1, and in the alphabetic order of this code.</p>
+</div></div><p class="zzSTDTitle1"><b>International Electrotechnical Vocabulary —</b></p><p class="zzSTDTitle1"> </p><p class="zzSTDTitle1"><b>Part 192: Dependability</b><p>
+
+<p class="zzSTDTitle1"> </p>
+</p></p><div id="_7725efdc-d5a0-5577-f1bc-8a5b8b623f02"><h1 id="_b3fcc637-4934-9a11-652b-835592c23283"><a class="anchor" href="#_7725efdc-d5a0-5577-f1bc-8a5b8b623f02"></a><a class="header" href="#_7725efdc-d5a0-5577-f1bc-8a5b8b623f02">1  Scope</a></h1><p id="_32cbda60-0cf9-2510-d73b-92131ef6f27d">This part of IEC 60050 gives the general terminology used in the field of dependability.</p><p id="_d44bc511-635a-1766-f87c-e1e113a7acfe">The terms are generic and are applicable to all fields of dependability methodology, including electrotechnical applications.</p><p id="_64745a9f-daff-4dea-5fec-807e143689ba">The document is not an exhaustive vocabulary for all IEC standards in the dependability field: definitions for some specialized terms may only be found in the relevant standards.</p><p id="_6ed8aa95-30e6-792f-df57-b38a027401de">This document is based on IEC 60050-191:1990, which has been subjected to a systematic, in-depth review and revision, in order to:</p><div class="ul_wrap"><ul id="_0b9e71ee-dc48-a954-c9b9-24e0ea87fffd"><li id="_d437a080-9f24-7fe1-359e-cd247a3aacb9"><p id="_aedd2fbd-5d6d-aefa-6377-0792a104ef6f">reflect the current usage of the terms in the dependability field;</p>
+</li>
+<li id="_c6de6d6a-ee41-8660-678e-6a8fb3b80675"><p id="_95dfc115-fb97-4aeb-02ac-eb741b19469e">introduce new terms from new or revised standards, and other informed sources; and</p>
+</li>
+<li id="_23c46226-a26b-0203-b4f3-58d1fb7dcff7"><p id="_9ff8d661-784b-094e-9f36-1142c03ae7c4">provide a grammatical form, and presentation to comply with the IEC directives.</p>
+</li>
+</ul></div><p id="_839b919a-61f7-0034-63e8-46030d31a927">In producing this document, several sections of IEC 60050-191:1990 (formerly Chapter 191) concerning quality of service, have been omitted:</p><div class="ul_wrap"><ul id="_8d967569-e28b-0760-e29b-54ab511e2769"><li id="_2a6e2997-ed2e-8701-02a6-dab9846b2ca1"><p id="_3b77596b-0aa3-0c3b-ac5b-838946aca37c">sections 19 and 20: Quality of service in telecommunications, has been adopted and developed by the International Telecommunication Union, as publication ITU-T E.800, Definitions of terms related to quality of service; and</p>
+</li>
+<li id="_23cb2bbc-339a-45fb-27f6-934e9e073f88"><p id="_f0aeb1d6-51e5-7cf8-9b08-d9a409d20a3e">sections 21 to 30, inclusive: Quality of service in electric power systems is to be developed as a new document, IEC 60050-6921.</p>
+</li>
+</ul></div><p id="_a5bdf698-5749-a0b2-f871-4589c18c063c">It has the status of a horizontal standard in accordance with IEC Guide 108, Guidelines for ensuring the coherency of IEC publications * Application of horizontal standards.</p><p id="_c7159653-8810-230f-1b99-4e8f163205c1">This terminology is consistent with the terminology developed in the other specialized parts of the IEV.</p><p id="_6e629904-c9c5-f997-aa36-5892b624b9a2">This horizontal standard is primarily intended for use by technical committees in the preparation of standards in accordance with the principles laid down in IEC Guide 108.</p><p id="_7ffc5a32-8db9-782d-c5a9-6a1c5fbaaae4">One of the responsibilities of a technical committee is, wherever applicable, to make use of horizontal standards in the preparation of its publications. The content of this horizontal standard will not apply unless specifically referred to or included in the relevant publications.</p></div><div><h1 id="_77cc0fd3-80d4-8e80-4427-8937333c825e">2  Normative references</h1>
+<p id="_49996d2b-65c1-916b-9bbf-42b933aa0025">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
+
+
+
+
+
+</div><div id="_54c62629-02a7-94fb-cd73-b1220e4702f2"><h1 id="_b663c8cc-aa12-f916-b0d0-b239f5948f56"><a class="anchor" href="#_54c62629-02a7-94fb-cd73-b1220e4702f2"></a><a class="header" href="#_54c62629-02a7-94fb-cd73-b1220e4702f2">3 Terms and definitions</a></h1><div id="term-General"><h2 class="TermNum" id="_76b402f5-7b1a-ec85-1062-6b02a5a335b4"><a class="anchor" href="#term-General"></a><a class="header" href="#term-General">3.1</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>General</dfn></b></p>
+ <div id="term-States-and-times"><h2 class="TermNum" id="_2b0eee9c-1f82-0e4a-9e1b-f19bc9631d06"><a class="anchor" href="#term-States-and-times"></a><a class="header" href="#term-States-and-times">3.2</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>States and times</dfn></b></p>
+ <div id="term-Reliability-related-concepts_-failures"><h2 class="TermNum" id="_5af4c5a5-6b30-6388-6b7a-54fe8fffb058"><a class="anchor" href="#term-Reliability-related-concepts_-failures"></a><a class="header" href="#term-Reliability-related-concepts_-failures">3.3</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Reliability related concepts: failures</dfn></b></p>
+ <div id="term-Reliability-related-concepts_-faults"><h2 class="TermNum" id="_01be5ba6-373f-a7d3-ce13-65afa66d315e"><a class="anchor" href="#term-Reliability-related-concepts_-faults"></a><a class="header" href="#term-Reliability-related-concepts_-faults">3.4</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Reliability related concepts: faults</dfn></b></p>
+ <div id="term-Reliability-related-concepts_-measures"><h2 class="TermNum" id="_6f266d26-2cff-0db4-7fbc-a1295f7e3dfb"><a class="anchor" href="#term-Reliability-related-concepts_-measures"></a><a class="header" href="#term-Reliability-related-concepts_-measures">3.5</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Reliability related concepts: measures</dfn></b></p>
+ <div id="term-Maintenance-and-maintenance-support-related-concepts"><h2 class="TermNum" id="_c8d57bae-b4fc-733f-25b0-8a1f4a070d70"><a class="anchor" href="#term-Maintenance-and-maintenance-support-related-concepts"></a><a class="header" href="#term-Maintenance-and-maintenance-support-related-concepts">3.6</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Maintenance and maintenance support related concepts</dfn></b></p>
+ <div id="term-Maintainability-and-maintenance-support_-measures"><h2 class="TermNum" id="_3204b1ee-e612-7f87-3e01-42412176ba38"><a class="anchor" href="#term-Maintainability-and-maintenance-support_-measures"></a><a class="header" href="#term-Maintainability-and-maintenance-support_-measures">3.7</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Maintainability and maintenance support: measures</dfn></b></p>
+ <div id="term-Availability-related-measures"><h2 class="TermNum" id="_bdf5f623-8950-2db9-dd28-238308f8e1a3"><a class="anchor" href="#term-Availability-related-measures"></a><a class="header" href="#term-Availability-related-measures">3.8</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Availability related measures</dfn></b></p>
+ <div id="term-Concepts-related-to-test_-demonstration-and-improvement"><h2 class="TermNum" id="_ce8005a7-5cc9-eb48-2eb5-1ec35795e759"><a class="anchor" href="#term-Concepts-related-to-test_-demonstration-and-improvement"></a><a class="header" href="#term-Concepts-related-to-test_-demonstration-and-improvement">3.9</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Concepts related to test, demonstration and improvement</dfn></b></p>
+ <div id="term-Design-related-dependability-concepts"><h2 class="TermNum" id="_3a7e16d5-a001-e2e2-bd8b-85bf87cb1e2e"><a class="anchor" href="#term-Design-related-dependability-concepts"></a><a class="header" href="#term-Design-related-dependability-concepts">3.10</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Design-related dependability concepts</dfn></b></p>
+ <div id="term-Analysis-concepts"><h2 class="TermNum" id="_7e922dc5-4b21-c1d2-651b-5f30c6747009"><a class="anchor" href="#term-Analysis-concepts"></a><a class="header" href="#term-Analysis-concepts">3.11</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Analysis concepts</dfn></b></p>
+ <div id="term-Dependability-improvement-related-concepts"><h2 class="TermNum" id="_d6a9b566-345c-369e-e940-15ce39861e2c"><a class="anchor" href="#term-Dependability-improvement-related-concepts"></a><a class="header" href="#term-Dependability-improvement-related-concepts">3.12</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Dependability improvement related concepts</dfn></b></p>
+ <div id="term-Measurement-concepts-and-modifiers"><h2 class="TermNum" id="_3bf1b284-0abb-40df-8bc3-f960d153d882"><a class="anchor" href="#term-Measurement-concepts-and-modifiers"></a><a class="header" href="#term-Measurement-concepts-and-modifiers">3.13</a></h2></div><p class="Terms" style="text-align:left;"><b><dfn>Measurement concepts and modifiers</dfn></b></p>
+ </div><aside id="fn:_9546dc35-8be5-b702-93df-2776e1f1d228" class="footnote"><p>Withdrawn.</p></aside><aside id="fn:_8f072c00-9315-0eab-e6a7-2aad4944d511" class="footnote"><p>Withdrawn.</p></aside><aside id="fn:_072f25b1-b633-4218-cdfb-e995e4142cc4" class="footnote"><p>Withdrawn.</p></aside><aside id="fn:_2a31183b-cfe3-3c98-720f-acde6276df94" class="footnote"><p>Withdrawn.</p></aside></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+    //TOC toggle animation
+    (function() {
+      const jqNav = $('nav');
+      const jqBody = $('body');
+      const jqToggle = $('#toggle');
+      const animationSpeed = 'slow';
+
+      if(!jqNav.length || !jqToggle.length) {
+        return;
+      }
+
+      const navWidthExpanded = jqNav.outerWidth();
+      const bodyPaddingLeftExpanded =
+        parseFloat(jqBody.css('paddingLeft')) > 0 ?
+          jqBody.css('paddingLeft') : navWidthExpanded + 'px';
+      const expandedToggleLeft = navWidthExpanded + 'px';
+      let bandWidth = 0;
+
+      $('.document-stage-band:visible, .document-type-band:visible')
+        .each(function() {
+          const bounds = this.getBoundingClientRect();
+          bandWidth = Math.max(bandWidth, bounds.right);
+        });
+
+      const toggleWidth = jqToggle.outerWidth();
+      const collapsedToggleLeft = bandWidth + 'px';
+      const collapsedBodyPaddingLeft = bandWidth + toggleWidth + 'px';
+      jqToggle.css({
+        'left': jqNav.is(':visible') ? expandedToggleLeft : collapsedToggleLeft,
+        'top': '0px'
+      });
+
+      jqToggle.on('click', function() {
+        const isNavVisible = jqNav.is(':visible');
+        const navLeft = isNavVisible ? '-' + navWidthExpanded + 'px' : '0px';
+        const bodyPaddingLeft =
+          isNavVisible ? collapsedBodyPaddingLeft : bodyPaddingLeftExpanded;
+        const toggleLeft =
+          isNavVisible ? collapsedToggleLeft : expandedToggleLeft;
+
+        jqNav.stop(true, true);
+        jqBody.stop(true, true);
+        jqToggle.stop(true, true);
+
+        if(!isNavVisible) {
+          jqNav.show();
+        }
+        jqNav.animate({'left': navLeft}, animationSpeed, function() {
+          if(isNavVisible) {jqNav.hide()}
+        });
+        jqBody.animate({'paddingLeft': bodyPaddingLeft}, animationSpeed);
+        jqToggle.animate({'left': toggleLeft}, animationSpeed);
+      });
+    })();
+  </script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+	  $('[id^=toc]').each(function ()
+	  {
+	     var currentToc = $(this);
+       var url = window.location.href;
+            currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "'></a>");
+	  });
+});
+*/
+</script>
+
+  <script>
+    document.querySelectorAll('*|svg a').forEach(function(item) {
+      var loc = item.getAttribute('href');
+      if (loc !== null && loc.startsWith('#')) {
+  item.setAttribute('href', location.pathname + loc);
+      }
+});
+  </script>
+
+
+<script>
+
+// jQuery Inline Footnotes v1.0.3
+// Copyright (c) 2011 Vesa Vänskä, released under the MIT License.
+
+// Generated by CoffeeScript 1.6.1
+(function() {
+
+  (function($) {
+    $.inlineFootnote = function(el, options) {
+      var _this = this;
+      this.el = $(el);
+      this.el.data("inlineFootnote", this);
+      this.initialize = function() {
+        this.options = $.extend({}, $.inlineFootnote.defaultOptions, options);
+        this.footnoteId = this.el.attr("href").match(/#(.*)/)[1];
+        if (this.footnoteId) {
+          this.el.mouseenter(this.openBox);
+          return $("body").mousemove(this.closeBox);
+        }
+      };
+      this.openBox = function(event) {
+        var footnoteContent, linkOffset;
+        if (!_this.box) {
+          footnoteContent = $("[id='" + _this.footnoteId + "']").children().filter(":not('" + _this.options.hideFromContent + "')");
+          linkOffset = _this.el.offset();
+          _this.box = $("<div ></div>", {
+            id: _this.options.boxId,
+            html: footnoteContent.clone().find(_this.options.hideFromContent).remove().end(),
+            css: {
+              position: "absolute",
+              top: linkOffset.top,
+              left: linkOffset.left + _this.el.outerWidth()
+            }
+          }).appendTo("body");
+          return _this.positionBox();
+        }
+      };
+      this.closeBox = function(event) {
+        if (_this.box) {
+          if (_this.isHoveringFootnote(event)) {
+            clearTimeout(_this.closeTimeout);
+            return _this.closeTimeout = null;
+          } else {
+            if (!_this.closeTimeout) {
+              return _this.closeTimeout = setTimeout((function() {
+                _this.box.remove();
+                return _this.box = null;
+              }), _this.options.hideDelay);
+            }
+          }
+        }
+      };
+      this.isHoveringFootnote = function(event) {
+        return this.box.is(event.target) || $(event.target).closest(this.box).length > 0 || event.target === this.el[0];
+      };
+      this.positionBox = function() {
+        var boxHorizontalPadding, boxLeft, boxWidth, linkLeftOffset, windowWidth;
+        boxHorizontalPadding = parseInt(this.box.css("padding-left")) + parseInt(this.box.css("padding-right"));
+        linkLeftOffset = this.el.offset().left;
+        windowWidth = $(window).width();
+        if ((windowWidth / 2) > linkLeftOffset) {
+          boxLeft = linkLeftOffset + 20;
+          boxWidth = windowWidth - boxLeft - boxHorizontalPadding - this.options.boxMargin * 2;
+          if (boxWidth > this.options.maximumBoxWidth) {
+            boxWidth = this.options.maximumBoxWidth;
+          }
+        } else {
+          boxWidth = linkLeftOffset - boxHorizontalPadding - this.options.boxMargin * 2;
+          if (boxWidth > this.options.maximumBoxWidth) {
+            boxWidth = this.options.maximumBoxWidth;
+          }
+          boxLeft = linkLeftOffset - boxWidth - this.options.boxMargin * 2;
+        }
+        return this.box.css({
+          width: boxWidth,
+          left: boxLeft
+        });
+      };
+      return this.initialize();
+    };
+    $.inlineFootnote.defaultOptions = {
+      boxMargin: 20,
+      hideDelay: 200,
+      hideFromContent: "[rel=footnote]",
+      maximumBoxWidth: 500,
+      boxId: "footnote_box"
+    };
+    return $.fn.inlineFootnote = function(options) {
+      return this.each(function() {
+        return new $.inlineFootnote(this, options);
+      });
+    };
+  })(jQuery);
+
+}).call(this);
+</script>
+
+<script>
+      $(function() {
+        $("[rel=footnote]").inlineFootnote();
+        });
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+    <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+
+<script>
+// use .collapsible element to toggle visibility of element following it
+var coll = document.getElementsByClassName("collapsible");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.maxHeight){
+      content.style.maxHeight = null;
+    } else {
+      content.style.maxHeight = content.scrollHeight + "px";
+    }
+  });
+}
+</script>
+<script>
+$(".collapse-button").click(function () {
+$(this).toggleClass('expand'); // expand: the class to change the collapse button shape
+// collapse: the class to collapse/expand the li elements with the h2 class
+$(this).closest('li').children(".content").toggleClass('collapse');})
+</script>
+</body></html>

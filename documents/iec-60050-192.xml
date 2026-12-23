@@ -1,0 +1,1416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="2.9.8" schema-version="v2.3.0" flavor="iec">
+<bibdata type="standard">
+<title language="en" type="main">International Electrotechnical Vocabulary — Dependability</title>
+
+<title language="en" type="title-main">International Electrotechnical Vocabulary</title>
+
+<title language="en" type="title-part">Dependability</title>
+
+<title language="en" type="title-part-prefix">Part 192</title>
+
+<title language="fr" type="main">Vocabulaire Électrotechnique International — Sûreté de fonctionnement</title>
+
+<title language="fr" type="title-main">Vocabulaire Électrotechnique International</title>
+
+<title language="fr" type="title-part">Sûreté de fonctionnement</title>
+
+<title language="fr" type="title-part-prefix">Partie 192</title>
+<docidentifier type="ISO" primary="true">IEC 60050-192:2015 ED2</docidentifier><docidentifier type="iso-reference">IEC 60050-192:2015 ED2(en)</docidentifier><docidentifier type="iso-revdate">IEC 60050-192:2015-02 ED2</docidentifier><docidentifier type="URN">urn:iec:std:iec:60050-192:2015::ed-2:en</docidentifier><docidentifier type="iso-undated">IEC 60050-192 ED2</docidentifier><docidentifier type="iso-with-lang">IEC 60050-192:2015 ED2(en)</docidentifier><docnumber>60050</docnumber><date type="updated"><on>2015-02-26</on></date><contributor><role type="author"/><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="author"><description>committee</description></role><organization>
+<name>International Electrotechnical Commission</name>
+<subdivision type="Technical committee" subtype="TC">
+<name>Terminology</name>
+<identifier>TC 1</identifier><identifier type="full">TC 1</identifier></subdivision><abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="authorizer"><description>Agency</description></role><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="publisher"/><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></contributor><contributor><role type="authorizer"><description>committee</description></role><organization>
+<name>International Electrotechnical Commission</name>
+<subdivision type="Technical committee" subtype="TC">
+<name>Terminology</name>
+<identifier>TC 1</identifier><identifier type="full">TC 1</identifier></subdivision><abbreviation>IEC</abbreviation></organization></contributor><edition>2</edition><version>2015-02-26</version><language>en</language><script>Latn</script><status><stage>60</stage><substage>60</substage></status><copyright><from>2015</from><owner><organization>
+<name>International Electrotechnical Commission</name>
+<abbreviation>IEC</abbreviation></organization></owner></copyright><ext><doctype>international-standard</doctype><subdoctype>vocabulary</subdoctype><flavor>iec</flavor><ics><code>01.040.11</code><text>Health care technology (Vocabularies)</text></ics><ics><code>01.040.29</code><text>Electrical engineering (Vocabularies)</text></ics><ics><code>11.020.10</code><text>Health care services in general</text></ics><structuredidentifier><project-number part="192">60050</project-number></structuredidentifier><stagename abbreviation="IS">International Standard</stagename></ext></bibdata><metanorma-extension><semantic-metadata><stage-published>true</stage-published></semantic-metadata>
+<presentation-metadata><output-extensions>xml,doc,html,pdf,sts,rxl</output-extensions><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>3</doc-toc-heading-levels><pdf-toc-heading-levels>3</pdf-toc-heading-levels></presentation-metadata></metanorma-extension>
+<boilerplate><copyright-statement>
+
+<clause id="_551f16f2-9e45-abac-eef6-47b53c49c43b" inline-header="false" obligation="normative"><p id="_8b14893c-2d78-89ec-2f8a-2fa452f9cd6f" anchor="boilerplate-year">Copyright © 2015 IEC, Geneva, Switzerland</p>
+
+<p id="_2b279bc5-b0ba-4451-755c-6b00d81f1132" anchor="boilerplate-message">All rights reserved. Unless otherwise specified, no part of this publication may be reproduced or utilized in any form or by any means, electronic or mechanical, including photocopying and microfilm, without permission in writing from either IEC or IEC’s member National Committee in the country of the requester. If you have any questions about IEC copyright or have an enquiry about obtaining additional rights to this publication, please contact the address below or your local IEC member National Committee for further information.</p>
+
+<p id="_86fac537-a996-3f9b-2d46-667d9f9bfa6f" anchor="boilerplate-name">IEC Central Office</p>
+
+<p id="_ee83f0bf-382b-6fef-cf26-ce8c3bf25b89" anchor="boilerplate-address" align="left">3, rue de Varembé<br/> CH-1211 Geneva 20<br/> Switzerland<br/> Tel.: +41 22 919 02 11<br/> <link target="mailto:info@iec.ch">info@iec.ch</link><br/> <link target="https://www.iec.ch">www.iec.ch</link></p>
+</clause>
+</copyright-statement>
+
+<legal-statement>
+
+<clause id="_6d9bb5bd-f619-6c25-b031-9e04b321633b" inline-header="false" obligation="normative"><ol id="_1c26943c-54cb-fb47-84f6-f6c8d9d6fb3d" type="arabic"><li><p id="_790fdfde-bdc9-8d71-f20c-edbd7f459bf9">The International Electrotechnical Commission (IEC) is a worldwide organization for standardization comprising all national electrotechnical committees (IEC National Committees). The object of IEC is to promote international co-operation on all questions concerning standardization in the electrical and electronic fields. To this end and in addition to other activities, IEC publishes International Standards, Technical Specifications, Technical Reports, Publicly Available Specifications (PAS) and Guides (hereafter referred to as “IEC Publication(s)”). Their preparation is entrusted to technical committees; any IEC National Committee interested in the subject dealt with may participate in this preparatory work. International, governmental and non-governmental organizations liaising with the IEC also participate in this preparation. IEC collaborates closely with the International Organization for Standardization (ISO) in accordance with conditions determined by agreement between the two organizations.</p>
+</li>
+<li><p id="_7ae6906d-2775-f9a3-9f17-563223c6eab2">The formal decisions or agreements of IEC on technical matters express, as nearly as possible, an international consensus of opinion on the relevant subjects since each technical committee has representation from all interested IEC National Committees.</p>
+</li>
+<li><p id="_fe4cf1b5-46dd-16ea-97ac-783227276906">IEC Publications have the form of recommendations for international use and are accepted by IEC National Committees in that sense. While all reasonable efforts are made to ensure that the technical content of IEC Publications is accurate, IEC cannot be held responsible for the way in which they are used or for any misinterpretation by any end user.</p>
+</li>
+<li><p id="_5b465e3c-da6f-8594-d044-2bc2e766ea08">In order to promote international uniformity, IEC National Committees undertake to apply IEC Publications transparently to the maximum extent possible in their national and regional publications. Any divergence between any IEC Publication and the corresponding national or regional publication shall be clearly indicated in the latter.</p>
+</li>
+<li><p id="_0e41cffc-7a70-9aa1-3587-1168b98df516">IEC itself does not provide any attestation of conformity. Independent certification bodies provide conformity assessment services and, in some areas, access to IEC marks of conformity. IEC is not responsible for any services carried out by independent certification bodies.</p>
+</li>
+<li><p id="_24987bb7-f72c-f978-4202-69b50bdeb390">All users should ensure that they have the latest edition of this publication.</p>
+</li>
+<li><p id="_42228d4d-9ec2-01ed-2efe-78e94300f96f">No liability shall attach to IEC or its directors, employees, servants or agents including individual experts and members of its technical committees and IEC National Committees for any personal injury, property damage or other damage of any nature whatsoever, whether direct or indirect, or for costs (including legal fees) and expenses arising out of the publication, use of, or reliance upon, this IEC Publication or any other IEC Publications.</p>
+</li>
+<li><p id="_5229e4ae-c0c0-b243-2add-8a112c3678cd">Attention is drawn to the Normative references cited in this publication. Use of the referenced publications is indispensable for the correct application of this publication.</p>
+</li>
+<li><p id="_241f38c0-8e78-612a-032b-79ebfba30d20">Attention is drawn to the possibility that some of the elements of this IEC Publication may be the subject of patent rights. IEC shall not be held responsible for identifying any or all such patent rights.</p>
+</li>
+</ol>
+</clause>
+</legal-statement>
+
+<feedback-statement>
+
+<clause id="_25b6f24e-1584-3501-b7ff-e21b7d6ccc40" inline-header="false" obligation="normative">
+<title id="_8036b36a-73f4-6ed5-b829-71f54a1c8f04">About the IEC</title>
+<p id="_fd31f4c9-d68c-b23b-88c9-d0978e7804df">The International Electrotechnical Commission (IEC) is the leading global organization that prepares and publishes International Standards for all electrical, electronic and related technologies.</p>
+</clause>
+
+<clause id="_3e759cc3-e6c8-530f-c8fd-f08179a0511b" inline-header="false" obligation="normative">
+<title id="_58e88b5e-badb-aa87-2c7b-e4a5155b128a">About IEC publications</title>
+<p id="_6ef439f0-f2d1-8916-adca-c35bd137233d">The technical content of IEC publications is kept under constant review by the IEC. Please make sure that you have the latest edition, a corrigenda or an amendment might have been published.</p>
+</clause>
+
+<clause id="_2fdcc4cb-fcc4-c770-e780-63131b8673a1" inline-header="false" obligation="normative"><clause id="_f39a5668-0034-d16d-32d5-4743bb834fd0" inline-header="false" obligation="normative">
+<title id="_0e9ad2e8-b4f9-f7de-05fa-90c0d5ae3064">IEC Catalogue — <link target="https://webstore.iec.ch/catalogue:">webstore.iec.ch/catalogue</link></title>
+<p id="_b7d2155c-b28a-a283-d06f-735d3c789f50">The stand-alone application for consulting the entire bibliographical information on IEC International Standards, Technical Specifications, Technical Reports and other documents. Available for PC, Mac OS, Android Tablets and iPad.</p>
+</clause>
+
+<clause id="_18219b56-d39f-f38a-4040-75ab97c45bed" inline-header="false" obligation="normative">
+<title id="_55110c6d-e529-9d24-ecbc-7d977ca0f6df">IEC publications search — <link target="https://www.iec.ch/searchpub:">www.iec.ch/searchpub</link></title>
+<p id="_fd434813-3395-dec6-528c-3adf6a59b5e4">The advanced search enables to find IEC publications by a variety of criteria (reference number, text, technical committee,…​). It also gives information on projects, replaced and withdrawn publications.</p>
+</clause>
+
+<clause id="_25734d7a-b1d1-8da6-f5da-8c9698abfd9b" inline-header="false" obligation="normative">
+<title id="_37de3322-56c7-76f2-0526-74009a9a5e93">IEC Just Published — <link target="https://webstore.iec.ch/justpublished:">webstore.iec.ch/justpublished</link></title>
+<p id="_699dcb39-c384-3b6c-301e-5473188652bd">Stay up to date on all new IEC publications. Just Published details all new publications released. Available online and also once a month by email.</p>
+</clause>
+
+<clause id="_4fd18675-a7c1-ee59-8bb0-220564fab1f1" inline-header="false" obligation="normative">
+<title id="_f6ee0492-0155-7d12-5efe-2d75927f5fdd">Electropedia — <link target="http://www.electropedia.org">www.electropedia.org</link></title>
+<p id="_66c4eeb6-afca-d7f8-a5de-fb1c3c6c078d">The world’s leading online dictionary of electronic and electrical terms containing more than 30 000 terms and definitions in English and French, with equivalent terms in 14 additional languages. Also known as the International Electrotechnical Vocabulary (IEV) online.</p>
+</clause>
+
+<clause id="_01f6a03c-6374-2388-9485-9b4699b06c5b" inline-header="false" obligation="normative">
+<title id="_1343edf5-ff35-221c-2fa1-2294b56d10ef">IEC Glossary — <link target="http://std.iec.ch/glossary:">std.iec.ch/glossary</link></title>
+<p id="_e701236d-57c5-8e61-6184-c99424256b72">More than 55 000 electrotechnical terminology entries in English and French extracted from the Terms and Definitions clause of IEC publications issued since 2002. Some entries have been collected from earlier publications of IEC TC 37, 77, 86 and CISPR.</p>
+</clause>
+
+<clause id="_893b7ae5-f547-f556-8cb6-1f9ff6d4bdbf" inline-header="false" obligation="normative">
+<title id="_dd666940-b55d-eecb-2b35-5a01bdd92718">IEC Customer Service Centre — <link target="https://webstore.iec.ch/csc:">webstore.iec.ch/csc</link></title>
+<p id="_c9749af4-e2ef-50eb-6a11-320e83f024b5">If you wish to give us your feedback on this publication or need further assistance, please contact the Customer Service Centre: <link target="mailto:csc@iec.ch">csc@iec.ch</link>.</p>
+</clause>
+</clause>
+</feedback-statement>
+</boilerplate><preface><foreword id="_bc510ed0-a3fb-4903-0aeb-1d14d5693e66" obligation="informative">
+<title id="_6f6d5a4d-5467-7267-6bec-793a9226f694">FOREWORD</title>
+<p id="_0c67cc4d-fab1-0731-c534-5c350aed4155">International Standard IEC 60050-192 has been prepared by IEC technical committee 56: Dependability, of IEC technical committee 1: Terminology.</p>
+
+<p id="_073638e7-d2b1-60a6-64a6-c8fcada6b2b9">This first edition cancels and replaces the first edition of IEC 60050-191:1990, sections 191-01 to 191-20, IEC 60050-191:1990/AMD1:1999, entries in sections 191-01 to 191-20 and IEC 60050-191:1990/AMD2:2002. It constitutes a technical revision. It has the status of a horizontal standard in accordance with IEC Guide 108.</p>
+
+<p id="_b2893d6c-ac39-98e5-d80d-c0a9eb33247f">This part of IEC 60050 includes the following significant technical changes with respect to the IEC 60050-191:</p>
+
+<ul id="_558259a0-383d-89dd-1f44-b80de5c66ca9"><li><p id="_7486fdf0-ece2-a965-7180-c6b67e4fde91">inclusion of terms more commonly used by practitioners;</p>
+</li>
+<li><p id="_50c6ce31-7aaf-1d55-d619-50855f0033db">provision of figures to help explain definitions of time-related concepts.</p>
+</li>
+</ul>
+
+<p id="_934b5077-c121-4b12-ff28-6ef8223289b7">The text of this standard is based on the following documents:</p>
+
+<table id="_1331c0bc-37cf-2186-2b2e-86bad5d30373" unnumbered="true"><thead><tr id="_a3452434-46c4-999e-20bc-dd7949209226"><th id="_7177333a-7ae7-5171-e50a-2cb719e144ce" valign="top" align="left">FDIS</th>
+<th id="_3dbb1f88-2be8-97d1-17b0-e4eedebb4e55" valign="top" align="left">Report on voting</th>
+</tr></thead>
+<tbody><tr id="_af48d56c-ee2f-f758-3c67-28f6ccef2515"><td id="_7a454182-a9dc-fcfa-b1c0-6dabb21bb974" valign="top" align="left">1/2254/FDIS</td>
+<td id="_0dcc152a-69c2-a6f1-2c40-aa00895d9a62" valign="top" align="left">1/2256/RVD</td>
+</tr></tbody>
+</table>
+
+<p id="_bc4c7136-2151-3243-2b7d-0b6ce014dacf">Full information on the voting for the approval of this standard can be found in the report on voting indicated in the above table.</p>
+
+<p id="_1ecc9a0d-56b2-cfc7-5519-fba77fa87a4f">This document has been drafted in accordance with the ISO/IEC Directives, Part 2.</p>
+
+<p id="_86513353-27c3-90a1-00e9-fd4e846490bc">In this part of the IEV, the terms and definitions are provided in French and English; in addition the terms are given in Arabic (ar), Czech (cs), German (de), Spanish (es), Finnish (fi), Italian (it), Japanese (ja), Norwegian [Bokmål (nb) and Nynorsk (nn)], Polish (pl), Portuguese (pt), Slovenian (sl), Serbian (sr), Swedish (sv) and Chinese (zh).</p>
+
+<p id="_d9afa6e1-bb32-e59c-06db-f7c7719bf7dd">A list of all parts of the IEC 60050 series, published under the general title International Electrotechnical Vocabulary, can be found on the IEC website and is available at  <link target="http://www.electropedia.org">www.electropedia.org</link>.</p>
+</foreword><introduction id="_8e096da6-7498-b55c-8646-adf7e76861e0" obligation="informative">
+<title id="_071bfe1c-325e-51ca-ff65-f5fb76643ec0">INTRODUCTION<br/>Principles and rules followed</title>
+<clause id="_6283b512-59f2-73fb-92af-4f4146ff290d" inline-header="false" obligation="informative">
+<title id="_b82725b2-8829-fc90-ba08-738fff20cdac">General</title>
+<p id="_1a341ec5-3ff6-685f-04d6-9eaeecd8d1b0">The IEV (IEC 60050 series) is a general purpose multilingual vocabulary covering the field of electrotechnology, electronics and telecommunication (available at <link target="http://www.electropedia.org">www.electropedia.org</link>). It comprises about 20 000  <em>terminological entries</em>, each corresponding to a concept. These entries are distributed among about 80 parts, each part corresponding to a given field.</p>
+
+<example id="_293fb763-f39b-e775-499d-c7f98e8b1adf"><p id="_4ee835d2-7ad0-70b7-a388-699e44dae8eb"><strong>Part 161</strong> (IEC 60050-161): Electromagnetic compatibility</p>
+
+<p id="_83b81d8d-6de5-63d1-c867-825de27af025"><strong>Part 411</strong> (IEC 60050-411): Rotating machines</p>
+</example>
+
+<p id="_af392e26-2d7f-d274-05ad-7200eb201d6d">The entries follow a hierarchical classification scheme Part/Section/Concept; within the sections, the concepts are organized in a systematic order.</p>
+
+<p id="_417b0bfb-bc05-b509-dd04-19a3a77ae62e">The terms and definitions (and possibly non-verbal representations, examples, notes and sources) in the entries are given in two or more of the three IEC languages, that is French, English and Russian (<em>principal IEV languages</em>).</p>
+
+<p id="_5fe9f695-8523-0a28-35f2-0888b15f6f19">In each entry, the terms alone are also given in several of the <em>additional IEV languages</em> [Arabic (ar), Czech (cs), German (de), Spanish (es), Finnish (fi), Italian (it), Japanese (ja), Norwegian [Bokmål (nb) and Nynorsk (nn)], Polish (pl), Portuguese (pt), Slovenian (sl), Serbian (sr), Swedish (sv) and Chinese (zh)].</p>
+</clause>
+
+<clause id="_69b52123-e1bf-4593-8b64-9e66711ca683" inline-header="false" obligation="informative">
+<title id="_7ac25d07-1c8b-383b-e142-ba880f121bb4">Organization of a terminological entry</title>
+<p id="_911a7b3f-3b8a-2881-c05d-1919d0ae6a24">Each of the entries corresponds to a concept, and comprises:</p>
+
+<ul id="_d2410f83-6d52-efde-aff3-5da6217d7821"><li><p id="_21942c37-2742-e134-13d9-b099ca3623e4">an <em>entry number</em>,</p>
+</li>
+<li><p id="_9551c6c0-99be-2a4a-9879-36986649676b">possibly a <em>letter symbol for the quantity or unit</em>,</p>
+</li>
+</ul>
+
+<p id="_0024a50f-3447-5649-e062-6159f16943dc">then, for the principal IEV languages present in the part:</p>
+
+<ul id="_01467c39-1194-6fdc-6f23-92f224fd94ae"><li><p id="_8dd47738-38eb-ada9-1a37-695925d18aa3">the term designating the concept, called <em>“preferred term”</em>, possibly accompanied by  <em>synonyms</em> and <em>abbreviations</em>,</p>
+</li>
+<li><p id="_725e47c4-9161-6cf6-a5cb-83b755f0624d">the <em>definition</em> of the concept,</p>
+</li>
+<li><p id="_dfc0ca6c-922e-1fa4-ff12-1c92cd67e391">possibly <em>non-verbal representations</em>, <em>examples</em> and <em>notes to entry</em>,</p>
+</li>
+<li><p id="_103791ea-07e3-e9bb-dd1c-8c7d0ee5fc84">possibly the <em>source</em>,</p>
+</li>
+</ul>
+
+<p id="_c9953f4b-e20f-6ff6-3a72-f8c93a290dd4">and finally, for the additional IEV languages, the terms alone.</p>
+</clause>
+
+<clause id="_65cbd38a-bfad-093c-9a30-fff5d6dd609f" inline-header="false" obligation="informative">
+<title id="_2d5977d7-48a0-8c77-2eb0-d46dc04f100b">Entry number</title>
+<p id="_57e0d4c3-f826-c99f-412f-a0fa8efe2c0b">The entry number is comprised of three elements, separated by hyphens:</p>
+
+<dl id="_1e334baf-a513-fabc-085f-8a60a5267db4"><dt>Part number</dt>
+<dd id="_67b68998-8b01-48be-e5ba-1a9be95f7028"><p id="_af72b239-d8dc-c5a5-3d1d-3705bc49b870">3 digits,</p>
+</dd>
+<dt>Section number</dt>
+<dd id="_4fc66c52-3688-f222-c9ae-c6b308a06877"><p id="_6dfe93e9-20e3-3af1-1c58-d47343498adc">2 digits,</p>
+</dd>
+<dt>Concept number</dt>
+<dd id="_3c459502-2a01-93a9-9095-0821a6bb6714"><p id="_758d2a27-0213-8838-3da3-228615b1e699">2 digits (01 to 99).</p>
+</dd>
+</dl>
+
+<example id="_aee507d2-b949-8e40-3b02-1b2e8a8b2f61"><p id="_2ac8b7c5-24f2-e82c-1463-cee04d3973d6"><strong>131-13-22</strong></p>
+</example>
+</clause>
+
+<clause id="_245328e4-3aa3-8fa0-3309-84f1022abe5f" inline-header="false" obligation="informative">
+<title id="_57f7f88a-5d95-e98a-b944-d3bcf89d61e5">Letter symbols for quantities and units</title>
+<p id="_efdf0226-75f7-bf35-a700-dae9462cdc66">These symbols, which are language independent, are given on a separate line following the entry number.</p>
+
+<example id="_b47436ef-3b57-31d9-d89c-e248a7a1ab5e"><p id="_50a7e1b7-4ede-2931-0b56-174c945d69fb"><strong>131-12-04</strong></p>
+
+<p id="_d24370d3-6590-3159-3841-fe3b8c049667"><em>R</em></p>
+
+<p id="_f930eac2-f130-80aa-93d2-0d6d91dfd610"><strong>resistance</strong></p>
+</example>
+</clause>
+
+<clause id="_0b78aaca-5967-e6cb-75b7-c0554f3df823" inline-header="false" obligation="informative">
+<title id="_d6949a52-3ac3-aa69-0286-6921902f73a4">Preferred term and synonyms</title>
+<p id="_c1f1d7c8-7007-2106-47ba-9e7409f857b4">The preferred term is the term that heads a terminological entry in a given language; it may be followed by synonyms. It is printed in boldface.</p>
+
+<p id="_6932df06-f2f6-d2af-7a3d-ea78ca04be74"><em>Synonyms:</em></p>
+
+<p id="_a8144962-6668-68f6-66fb-3d62e0e5d3b5">The synonyms are printed on separate lines under the preferred term: preferred synonyms are printed in boldface, and deprecated synonyms are printed in lightface. Deprecated synonyms are prefixed by the text “DEPRECATED:”.</p>
+
+<p id="_f7153eba-6947-a289-16a4-f6d5447176c1"><em>Absence of an appropriate term:</em></p>
+
+<p id="_0a6db455-47d8-f60a-caed-c562b0d449be">When no appropriate term exists in a given language, the preferred term is replaced by five dots, as follows:</p>
+
+<quote id="_191904ba-36fd-5fc0-c0ba-4520ab367ad6"><p id="_4e76b939-cc75-70c6-c688-22e9a397f0f5">“ …​.. ” (and there are of course no synonyms).</p>
+</quote>
+</clause>
+
+<clause id="_586bf9d4-50d2-a95a-bc6f-c899bab2ace1" inline-header="false" obligation="informative">
+<title id="_0a7272ea-b081-b86b-441a-187e85d9d19c">Attributes</title>
+<p id="_2642f45e-4214-fbde-d87a-bafaf6ac7005">Each term (or synonym) may be followed by attributes giving additional information, and printed in lightface on the same line as the corresponding term, following this term.</p>
+
+<example id="_11e4c3cf-9f47-ea6c-e775-be8bb192e0fa"><dl id="_d42c28e1-f84c-6880-d89c-fd2c94b96bb2"><dt><em>specific use of the term</em></dt>
+<dd id="_ed45ffd0-1ae9-3d46-1d4a-903a280aac88"><p id="_7372ad34-a09c-1650-4778-70f9e61b90c4"><strong>transmission line</strong>, &lt;in electric power systems&gt;</p>
+</dd>
+<dt><em>national variant</em></dt>
+<dd id="_8ec005b4-d96a-3726-9ba2-25b2282adb09"><p id="_e0d3a5cd-d1a4-5548-b634-9955e3db67c3">lift, GB</p>
+</dd>
+<dt><em>grammatical information</em></dt>
+<dd id="_5b9801cd-4bbd-99a5-c4d2-4f7ee8a4f261"><p id="_7f587ff9-7033-753d-aabe-f9d595cdf8e9"><strong>quantize</strong>, verb</p>
+
+<p id="_f3cf3f93-67c7-e6fd-e7ff-1e44d413f274"><strong>transient</strong>, noun</p>
+
+<p id="_81eb557f-a840-ba90-b453-864c581eb4ff"><strong>AC</strong>, adj</p>
+</dd>
+</dl>
+</example>
+</clause>
+
+<clause id="_fecc6f4a-cbc1-f852-848e-9b4ef7e586ed" inline-header="false" obligation="informative">
+<title id="_63786e28-b72c-78b3-7bc5-a0a66d5df30e">Source</title>
+<p id="_8a49427e-235e-7606-bed8-786af62343f7">In some cases, it has been necessary to include in an IEV part a concept taken from another IEV part, or from another authoritative terminology document (ISO/IEC Guide 99, ISO/IEC 2382, etc.), either with or without modification to the definition (and possibly to the term).</p>
+
+<p id="_4ab5e752-e839-36d4-ceed-179dc4138b27">This is indicated by the mention of this source, printed in lightface, and placed at the end of the entry in each of the principal IEV languages present.</p>
+
+<example id="_5409c431-4ca9-51cd-bff1-9bb152ccb06f"><p id="_43358186-941e-69c8-1f0a-e879b4a63e4a">SOURCE: IEC 60050-131:2002, 131-03-13, modified</p>
+</example>
+</clause>
+
+<clause id="_4873adca-d189-3dc8-a7bc-6512047b622a" inline-header="false" obligation="informative">
+<title id="_5311168e-aac9-031c-8309-833a20342a36">Terms in additional IEV languages</title>
+<p id="_f0c5803e-2b52-e50d-b643-91ec89ec3f98">These terms are placed following the entries in the principal IEV languages, on separate lines (a single line for each language), preceded by the alpha-2 code for the language defined in ISO 639-1, and in the alphabetic order of this code.</p>
+</clause>
+</introduction></preface><sections>
+
+<clause id="_7725efdc-d5a0-5577-f1bc-8a5b8b623f02" type="scope" inline-header="false" obligation="normative">
+<title id="_6770b367-e1d0-8e49-8515-6b9fe405d4ad">Scope</title>
+<p id="_32cbda60-0cf9-2510-d73b-92131ef6f27d">This part of IEC 60050 gives the general terminology used in the field of dependability.</p>
+
+<p id="_d44bc511-635a-1766-f87c-e1e113a7acfe">The terms are generic and are applicable to all fields of dependability methodology, including electrotechnical applications.</p>
+
+<p id="_64745a9f-daff-4dea-5fec-807e143689ba">The document is not an exhaustive vocabulary for all IEC standards in the dependability field: definitions for some specialized terms may only be found in the relevant standards.</p>
+
+<p id="_6ed8aa95-30e6-792f-df57-b38a027401de">This document is based on IEC 60050-191:1990, which has been subjected to a systematic, in-depth review and revision, in order to:</p>
+
+<ul id="_0b9e71ee-dc48-a954-c9b9-24e0ea87fffd"><li><p id="_aedd2fbd-5d6d-aefa-6377-0792a104ef6f">reflect the current usage of the terms in the dependability field;</p>
+</li>
+<li><p id="_95dfc115-fb97-4aeb-02ac-eb741b19469e">introduce new terms from new or revised standards, and other informed sources; and</p>
+</li>
+<li><p id="_9ff8d661-784b-094e-9f36-1142c03ae7c4">provide a grammatical form, and presentation to comply with the IEC directives.</p>
+</li>
+</ul>
+
+<p id="_839b919a-61f7-0034-63e8-46030d31a927">In producing this document, several sections of IEC 60050-191:1990 (formerly Chapter 191) concerning quality of service, have been omitted:</p>
+
+<ul id="_8d967569-e28b-0760-e29b-54ab511e2769"><li><p id="_3b77596b-0aa3-0c3b-ac5b-838946aca37c">sections 19 and 20: Quality of service in telecommunications, has been adopted and developed by the International Telecommunication Union, as publication ITU-T E.800, Definitions of terms related to quality of service; and</p>
+</li>
+<li><p id="_f0aeb1d6-51e5-7cf8-9b08-d9a409d20a3e">sections 21 to 30, inclusive: Quality of service in electric power systems is to be developed as a new document, IEC 60050-6921.</p>
+</li>
+</ul>
+
+<p id="_a5bdf698-5749-a0b2-f871-4589c18c063c">It has the status of a horizontal standard in accordance with IEC Guide 108, Guidelines for ensuring the coherency of IEC publications * Application of horizontal standards.</p>
+
+<p id="_c7159653-8810-230f-1b99-4e8f163205c1">This terminology is consistent with the terminology developed in the other specialized parts of the IEV.</p>
+
+<p id="_6e629904-c9c5-f997-aa36-5892b624b9a2">This horizontal standard is primarily intended for use by technical committees in the preparation of standards in accordance with the principles laid down in IEC Guide 108.</p>
+
+<p id="_7ffc5a32-8db9-782d-c5a9-6a1c5fbaaae4">One of the responsibilities of a technical committee is, wherever applicable, to make use of horizontal standards in the preparation of its publications. The content of this horizontal standard will not apply unless specifically referred to or included in the relevant publications.</p>
+</clause>
+
+
+
+<terms id="_54c62629-02a7-94fb-cd73-b1220e4702f2" obligation="normative">
+<title id="_dfb2eab2-f980-6365-3c47-81d0eb272962">Terms and definitions</title>
+<term id="_e7d2e2cc-d978-ff4c-81c0-492aa8a145fc" anchor="term-General"><preferred><expression>
+<name>General</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_887a853e-0cbc-2c42-506b-c4a15a376f34" anchor="term-States-and-times"><preferred><expression>
+<name>States and times</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_68ab04fa-e9fb-7e55-1f6c-c41aa1202d5b" anchor="term-Reliability-related-concepts_-failures"><preferred><expression>
+<name>Reliability related concepts: failures</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_84bd3410-a7af-5376-c4c5-e33d8a9a8c25" anchor="term-Reliability-related-concepts_-faults"><preferred><expression>
+<name>Reliability related concepts: faults</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_2a31362e-753a-86f2-b0d3-38c62db6c661" anchor="term-Reliability-related-concepts_-measures"><preferred><expression>
+<name>Reliability related concepts: measures</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_2338c432-2b3b-a691-613a-09f09c0860a2" anchor="term-Maintenance-and-maintenance-support-related-concepts"><preferred><expression>
+<name>Maintenance and maintenance support related concepts</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_dc024320-ffc4-2a73-f72a-c92f9f51a308" anchor="term-Maintainability-and-maintenance-support_-measures"><preferred><expression>
+<name>Maintainability and maintenance support: measures</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_f6f671cb-f673-8bdf-036e-7a3e34bc434c" anchor="term-Availability-related-measures"><preferred><expression>
+<name>Availability related measures</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_0b2ebaf7-c732-bfa8-534e-ba90503ed26d" anchor="term-Concepts-related-to-test_-demonstration-and-improvement"><preferred><expression>
+<name>Concepts related to test, demonstration and improvement</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_d7c20332-04cc-a2e0-968d-97ad88ba3cba" anchor="term-Design-related-dependability-concepts"><preferred><expression>
+<name>Design-related dependability concepts</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_00b74f9a-7792-3a09-4cf0-e8d2a4fa4285" anchor="term-Analysis-concepts"><preferred><expression>
+<name>Analysis concepts</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_23d4208c-f54f-171c-36ff-b6e94f763a27" anchor="term-Dependability-improvement-related-concepts"><preferred><expression>
+<name>Dependability improvement related concepts</name>
+</expression>
+</preferred>
+ </term>
+
+<term id="_8c37e320-61a9-914a-d222-b452d1221fae" anchor="term-Measurement-concepts-and-modifiers"><preferred><expression>
+<name>Measurement concepts and modifiers</name>
+</expression>
+</preferred>
+ </term>
+</terms>
+
+
+</sections><bibliography><references id="_4ddf8b21-81c3-2f97-87d7-451d864855ef" normative="true" obligation="informative">
+<title id="_270c5ee6-077e-f285-ff95-287984a30140">Normative references</title><p id="_49996d2b-65c1-916b-9bbf-42b933aa0025">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
+<bibitem id="_18a261b5-d63d-5228-b0df-cb4eed9deaff" type="standard" schema-version="v1.5.6" anchor="ISO5127">
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Information and documentation</title>
+
+  
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+  
+<title language="en" script="Latn" type="main">Information and documentation — Vocabulary</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Information et documentation</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="main">Information et documentation — Vocabulaire</title>
+
+  <uri type="src">https://www.iso.org/standard/33636.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:33636:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/03/36/33636.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO 5127</docidentifier>
+  <docidentifier type="iso-reference">ISO 5127(E)</docidentifier>
+  <docidentifier type="URN">urn:iso:std:iso:5127:stage-95.99</docidentifier>
+  <docnumber>5127</docnumber>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Information and documentation</name>
+
+        <identifier>ISO/TC 46</identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <note type="Unpublished-Status"><p id="_f4c63905-4df1-ddd6-2b0e-957352bb4462">Withdrawn.</p></note><language>en</language>
+  <script>Latn</script>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>2001</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-10</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-10</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-1:1983</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-1:1983</docidentifier>
+      <date type="published">
+        <on>1983-12-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-1</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-1</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-2:1983</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-2:1983</docidentifier>
+      <date type="published">
+        <on>1983-12-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-5</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-5</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-3:1988</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-3:1988</docidentifier>
+      <date type="published">
+        <on>1988-11-03</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-11:1987</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-11:1987</docidentifier>
+      <date type="published">
+        <on>1987-07-09</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-4</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-4</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-3A:1981</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-3A:1981</docidentifier>
+      <date type="published">
+        <on>1981-12-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-9</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-9</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 5127-6:1983</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 5127-6:1983</docidentifier>
+      <date type="published">
+        <on>1983-04-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-12</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-12</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-7.2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-7.2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO/DIS 5127-14</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/DIS 5127-14</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/WD 5127</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/WD 5127</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="instanceOf">
+    <bibitem type="standard">
+      
+<title language="en" script="Latn" type="title-intro">Information and documentation</title>
+
+      
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+      
+<title language="en" script="Latn" type="main">Information and documentation — Vocabulary</title>
+
+      
+<title language="fr" script="Latn" type="title-intro">Information et documentation</title>
+
+      
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+      
+<title language="fr" script="Latn" type="main">Information et documentation — Vocabulaire</title>
+
+      <uri type="src">https://www.iso.org/standard/33636.html</uri>
+      <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:33636:en</uri>
+      <uri type="rss">https://www.iso.org/contents/data/standard/03/36/33636.detail.rss</uri>
+      <docidentifier type="ISO" primary="true">ISO 5127:2001</docidentifier>
+      <docidentifier type="iso-undated">ISO 5127</docidentifier>
+      <docidentifier type="iso-reference">ISO 5127:2001(E)</docidentifier>
+      <docidentifier type="URN">urn:iso:std:iso:5127:stage-95.99</docidentifier>
+      <docnumber>5127</docnumber>
+      <date type="published">
+        <on>2001-10-25</on>
+      </date>
+      <contributor>
+        <role type="publisher"/>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <abbreviation>ISO</abbreviation>
+          <uri>www.iso.org</uri>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="author">
+          <description>committee</description>
+        </role>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <subdivision type="technical-committee" subtype="TC">
+            
+<name>Information and documentation</name>
+
+            <identifier>ISO/TC 46</identifier>
+          </subdivision>
+          <abbreviation>ISO</abbreviation>
+        </organization>
+      </contributor>
+      <edition>1</edition>
+      <note type="Unpublished-Status"><p id="_a6fbe668-31b5-9cba-fdfc-3a2d963cc935">Withdrawn.</p></note><language>en</language>
+      <script>Latn</script>
+      <status>
+        <stage>95</stage>
+        <substage>99</substage>
+      </status>
+      <copyright>
+        <from>2001</from>
+        <owner>
+          <organization>
+            
+<name>ISO</name>
+
+          </organization>
+        </owner>
+      </copyright>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-10</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-10</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-1:1983</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-1:1983</docidentifier>
+          <date type="published">
+            <on>1983-12-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-1</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-1</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-2</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-2</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-2:1983</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-2:1983</docidentifier>
+          <date type="published">
+            <on>1983-12-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-5</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-5</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-3:1988</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-3:1988</docidentifier>
+          <date type="published">
+            <on>1988-11-03</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-11:1987</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-11:1987</docidentifier>
+          <date type="published">
+            <on>1987-07-09</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-4</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-4</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-3A:1981</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-3A:1981</docidentifier>
+          <date type="published">
+            <on>1981-12-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-9</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-9</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 5127-6:1983</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 5127-6:1983</docidentifier>
+          <date type="published">
+            <on>1983-04-01</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-12</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-12</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-7.2</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-7.2</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO/DIS 5127-14</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/DIS 5127-14</docidentifier>
+        </bibitem>
+
+      </relation>
+      <relation type="obsoletedBy">
+        <bibitem>
+          <formattedref>ISO/WD 5127</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/WD 5127</docidentifier>
+        </bibitem>
+
+      </relation>
+      <place>
+        <city>Geneva</city>
+      </place>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="_ee06a5ef-6129-9c1e-bca4-ea9e8d6e86cb" type="standard" schema-version="v1.5.6" anchor="ISO9000">
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Quality management systems</title>
+
+  
+<title language="en" script="Latn" type="title-main">Fundamentals and vocabulary</title>
+
+  
+<title language="en" script="Latn" type="main">Quality management systems — Fundamentals and vocabulary</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Systèmes de management de la qualité</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Principes essentiels et vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="main">Systèmes de management de la qualité — Principes essentiels et vocabulaire</title>
+
+  <uri type="src">https://www.iso.org/standard/42180.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:42180:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/04/21/42180.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO 9000:2005</docidentifier>
+  <docidentifier type="iso-undated">ISO 9000</docidentifier>
+  <docidentifier type="iso-reference">ISO 9000:2005(E)</docidentifier>
+  <docidentifier type="URN">urn:iso:std:iso:9000:stage-95.99</docidentifier>
+  <docnumber>9000</docnumber>
+  <date type="published">
+    <on>2005-09-20</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Concepts and terminology</name>
+
+        <identifier>ISO/TC 176/SC 1</identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>3</edition>
+  <note type="Unpublished-Status"><p id="_906e3a24-cc17-0fd2-999d-34c65e10e0fa">Withdrawn.</p></note><language>ar</language>
+  <language>en</language>
+  <language>es</language>
+  <language>fr</language>
+  <language>ru</language>
+  <script>Latn</script>
+  <script>Cyrl</script>
+  <abstract language="en" script="Latn">ISO 9000:2005 describes fundamentals of quality management systems, which form the subject of the ISO 9000 family, and defines related terms. It is applicable to the following: a) organizations seeking advantage through the implementation of a quality management system; b) organizations seeking confidence from their suppliers that their product requirements will be satisfied; c) users of the products; d) those concerned with a mutual understanding of the terminology used in quality management (e.g. suppliers, customers, regulators); e) those internal or external to the organization who assess the quality management system or audit it for conformity with the requirements of ISO 9001 (e.g. auditors, regulators, certification/registration bodies); f) those internal or external to the organization who give advice or training on the quality management system appropriate to that organization; g) developers of related standards.</abstract>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>2005</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 9000:2000/DAmd 1</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 9000:2000/DAM 1</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 9000:2000</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 9000:2000</docidentifier>
+      <date type="published">
+        <on>2000-12-08</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO 9000:2015</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 9000:2015</docidentifier>
+      <date type="published">
+        <on>2015-09-22</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="_e08aff45-4f45-5486-294a-e20ca3916f4f" type="standard" schema-version="v1.5.6" anchor="ISOIEC2382-1">
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Information technology</title>
+
+  
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+  
+<title language="en" script="Latn" type="title-part">Part 1: Fundamental terms</title>
+
+  
+<title language="en" script="Latn" type="main">Information technology — Vocabulary — Part 1: Fundamental terms</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Technologies de l’information</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="title-part">Partie 1: Termes fondamentaux</title>
+
+  
+<title language="fr" script="Latn" type="main">Technologies de l’information — Vocabulaire — Partie 1: Termes fondamentaux</title>
+
+  <uri type="src">https://www.iso.org/standard/7229.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:7229:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/00/72/7229.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO/IEC 2382-1:1993</docidentifier>
+  <docidentifier type="iso-undated">ISO/IEC 2382-1</docidentifier>
+  <docidentifier type="iso-reference">ISO/IEC 2382-1:1993(E)</docidentifier>
+  <docidentifier type="URN">urn:iso:std:iso-iec:2382:-1:stage-95.99</docidentifier>
+  <docnumber>2382</docnumber>
+  <date type="published">
+    <on>1993-11-18</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Electrotechnical Commission</name>
+
+      <abbreviation>IEC</abbreviation>
+      <uri>www.iec.ch</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="IEC">
+        
+<name>Information technology</name>
+
+        <identifier>ISO/IEC JTC 1</identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>3</edition>
+  <note type="Unpublished-Status"><p id="_30a7785c-1bcf-a472-26ab-02fc8bd65460">Withdrawn.</p></note><language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">Presents, in English and French, 144 terms in the following fields: general terms, information representation, hardware, software, programming, applications and end user, computer security, data management. In order to facilitate their translation into other languages, the definitions are drafted so as to avoid, as far as possible, any peculiarity attached to the language.</abstract>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>1993</from>
+    <owner>
+      <organization>
+        
+<name>ISO/IEC</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 2382-1:1984</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 2382-1:1984</docidentifier>
+      <date type="published">
+        <on>1984-09-01</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/IEC AWI 2382-1.2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/IEC AWI 2382-1.2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/IEC 2382:2015</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/IEC 2382:2015</docidentifier>
+      <date type="published">
+        <on>2015-04-29</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="_23dc254f-1f6f-d421-6a4d-a4218cd98db7" type="standard" schema-version="v1.5.6" anchor="ISO24765">
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Systems and software engineering</title>
+
+  
+<title language="en" script="Latn" type="title-main">Vocabulary</title>
+
+  
+<title language="en" script="Latn" type="main">Systems and software engineering — Vocabulary</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Ingénierie des systèmes et du logiciel</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire</title>
+
+  
+<title language="fr" script="Latn" type="main">Ingénierie des systèmes et du logiciel — Vocabulaire</title>
+
+  <uri type="src">https://www.iso.org/standard/50518.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:50518:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/05/05/50518.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO/IEC/IEEE 24765:2010</docidentifier>
+  <docidentifier type="iso-undated">ISO/IEC/IEEE 24765</docidentifier>
+  <docidentifier type="iso-reference">ISO/IEC/IEEE 24765:2010(E)</docidentifier>
+  <docidentifier type="URN">urn:iso:std:iso-iec-ieee:24765:stage-95.99</docidentifier>
+  <docnumber>24765</docnumber>
+  <date type="published">
+    <on>2010-12-15</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Electrotechnical Commission</name>
+
+      <abbreviation>IEC</abbreviation>
+      <uri>www.iec.ch</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>Institute of Electrical and Electronics Engineers</name>
+
+      <abbreviation>IEEE</abbreviation>
+      <uri>www.ieee.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="IEC">
+        
+<name>Software and systems engineering</name>
+
+        <identifier>ISO/IEC JTC 1/SC 7</identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <language>en</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">ISO/IEC/IEEE 24765:2010 provides a common vocabulary applicable to all systems and software engineering work. It was prepared to collect and standardize terminology. ISO/IEC/IEEE 24765:2010 is intended to serve as a useful reference for those in the information technology field, and to encourage the use of systems and software engineering standards prepared by ISO and liaison organizations IEEE Computer Society and Project Management Institute. ISO/IEC/IEEE 24765:2010 includes references to the active source standards for each definition so that the use of the term can be further explored.</abstract>
+  <status>
+    <stage>60</stage>
+    <substage>60</substage>
+  </status>
+  <copyright>
+    <from>2010</from>
+    <owner>
+      <organization>
+        
+<name>ISO/IEC/IEEE</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+<bibitem id="_1b72712f-b2f8-a979-d66f-83c79669916f" type="standard" schema-version="v1.5.6" anchor="IEV191_1990">
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-main">International Electrotechnical Vocabulary (IEV)</title>
+
+  
+<title language="en" script="Latn" type="title-part">Part 191: Dependability and quality of service</title>
+
+  
+<title language="en" script="Latn" type="main">International Electrotechnical Vocabulary (IEV) — Part 191: Dependability and quality of service</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Vocabulaire Electrotechnique International (IEV)</title>
+
+  
+<title language="fr" script="Latn" type="title-part">Partie 191: Sûreté de fonctionnement et qualité de service</title>
+
+  
+<title language="fr" script="Latn" type="main">Vocabulaire Electrotechnique International (IEV) — Partie 191: Sûreté de fonctionnement et qualité de service</title>
+
+  <uri type="src">https://webstore.iec.ch/publication/184</uri>
+  <uri type="obp">https://webstore.iec.ch/preview/info_iec60050-191{ed1.0}t.img.pdf</uri>
+  <docidentifier type="IEC" primary="true">IEC 60050-191:1990</docidentifier>
+  <docidentifier type="URN">urn:iec:std:iec:60050-191:1990:::</docidentifier>
+  <date type="published">
+    <on>1990-12-31</on>
+  </date>
+  <date type="stable-until">
+    <on>2015-02-26</on>
+  </date>
+  <date type="obsoleted">
+    <on>2015-02-26</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name language="en" script="Latn">International Electrotechnical Commission</name>
+
+      <abbreviation language="en" script="Latn">IEC</abbreviation>
+      <uri type="org">www.iec.ch</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name language="en" script="Latn">International Electrotechnical Commission</name>
+
+      <subdivision type="technical-committee">
+        
+<name language="en" script="Latn">TC 1</name>
+
+        <identifier>1</identifier>
+      </subdivision>
+      <abbreviation language="en" script="Latn">IEC</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <note type="Unpublished-Status"><p id="_11d91064-502c-f3c0-425a-926d5fd1a636">Withdrawn.</p></note><language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">Replaces 271 (A-C). It has the status of a horizontal standard in accordance with IEC Guide 108.</abstract>
+  <abstract language="fr" script="Latn">Remplace 271 (A-C). Elle a le statut de norme horizontale conformément au Guide IEC 108.</abstract>
+  <status>
+    <stage>95</stage>
+    <substage>99</substage>
+  </status>
+  <copyright>
+    <from>1990</from>
+    <owner>
+      <organization>
+        
+<name language="en" script="Latn">International Electrotechnical Commission</name>
+
+        <abbreviation language="en" script="Latn">IEC</abbreviation>
+        <uri type="org">www.iec.ch</uri>
+      </organization>
+    </owner>
+  </copyright>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+</references><references id="_0bd45c2b-e6ec-71d9-be32-67134212cf47" normative="false" obligation="informative">
+<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><bibitem id="_4fb60083-5c7e-bdbc-0593-a52c988c6ab4" type="standard" schema-version="v1.5.6" anchor="ISO639-1">
+  <fetched>2026-12-23</fetched>
+  
+<title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
+
+  
+<title language="en" script="Latn" type="title-part">Part 1: Alpha-2 code</title>
+
+  
+<title language="en" script="Latn" type="main">Codes for the representation of names of languages — Part 1: Alpha-2 code</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Codes pour la représentation des noms de langue</title>
+
+  
+<title language="fr" script="Latn" type="title-part">Partie 1: Code alpha-2</title>
+
+  
+<title language="fr" script="Latn" type="main">Codes pour la représentation des noms de langue — Partie 1: Code alpha-2</title>
+
+  <uri type="src">https://www.iso.org/standard/22109.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:22109:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/02/21/22109.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO 639-1</docidentifier>
+  <docidentifier type="iso-reference">ISO 639-1(E)</docidentifier>
+  <docidentifier type="URN">urn:iso:std:iso:639:-1:stage-95.99</docidentifier>
+  <docnumber>639</docnumber>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Terminology workflow and language coding</name>
+
+        <identifier>ISO/TC 37/SC 2</identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>1</edition>
+  <language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <status>
+    <stage>60</stage>
+    <substage>60</substage>
+  </status>
+  <copyright>
+    <from>2002</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 639:1988</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 639:1988</docidentifier>
+      <date type="published">
+        <on>1988-03-31</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="instanceOf">
+    <bibitem type="standard">
+      
+<title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
+
+      
+<title language="en" script="Latn" type="title-part">Part 1: Alpha-2 code</title>
+
+      
+<title language="en" script="Latn" type="main">Codes for the representation of names of languages — Part 1: Alpha-2 code</title>
+
+      
+<title language="fr" script="Latn" type="title-main">Codes pour la représentation des noms de langue</title>
+
+      
+<title language="fr" script="Latn" type="title-part">Partie 1: Code alpha-2</title>
+
+      
+<title language="fr" script="Latn" type="main">Codes pour la représentation des noms de langue — Partie 1: Code alpha-2</title>
+
+      <uri type="src">https://www.iso.org/standard/22109.html</uri>
+      <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:22109:en</uri>
+      <uri type="rss">https://www.iso.org/contents/data/standard/02/21/22109.detail.rss</uri>
+      <docidentifier type="ISO" primary="true">ISO 639-1:2002</docidentifier>
+      <docidentifier type="iso-undated">ISO 639-1</docidentifier>
+      <docidentifier type="iso-reference">ISO 639-1:2002(E)</docidentifier>
+      <docidentifier type="URN">urn:iso:std:iso:639:-1:stage-95.99</docidentifier>
+      <docnumber>639</docnumber>
+      <date type="published">
+        <on>2002-07-18</on>
+      </date>
+      <contributor>
+        <role type="publisher"/>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <abbreviation>ISO</abbreviation>
+          <uri>www.iso.org</uri>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="author">
+          <description>committee</description>
+        </role>
+        <organization>
+          
+<name>International Organization for Standardization</name>
+
+          <subdivision type="technical-committee" subtype="TC">
+            
+<name>Terminology workflow and language coding</name>
+
+            <identifier>ISO/TC 37/SC 2</identifier>
+          </subdivision>
+          <abbreviation>ISO</abbreviation>
+        </organization>
+      </contributor>
+      <edition>1</edition>
+      <language>en</language>
+      <language>fr</language>
+      <script>Latn</script>
+      <abstract language="en" script="Latn">This part of ISO 639 provides a code consisting of language code elements comprising two-letter language identifiers for the representation of names of languages. The language identifiers according to this part of ISO 639 were devised originally for use in terminology, lexicography and linguistics, but may be adopted for any application requiring the expression of language in two-letter coded form, especially in computerized systems. The alpha-2 code was devised for practical use for most of the major languages of the world that are not only most frequently represented in the total body of the world’s literature, but which also comprise a considerable volume of specialized languages and terminologies. Additional language identifiers are created when it becomes apparent that a significant body of documentation written in specialized languages and terminologies exists. Languages designed exclusively for machine use, such as computer-programming languages, are not included in this code.</abstract>
+      <status>
+        <stage>60</stage>
+        <substage>60</substage>
+      </status>
+      <copyright>
+        <from>2002</from>
+        <owner>
+          <organization>
+            
+<name>ISO</name>
+
+          </organization>
+        </owner>
+      </copyright>
+      <relation type="obsoletes">
+        <bibitem>
+          <formattedref>ISO 639:1988</formattedref>
+          <docidentifier type="ISO" primary="true">ISO 639:1988</docidentifier>
+          <date type="published">
+            <on>1988-03-31</on>
+          </date>
+        </bibitem>
+
+      </relation>
+      <place>
+        <city>Geneva</city>
+      </place>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem>
+
+
+</references></bibliography>
+</metanorma>
