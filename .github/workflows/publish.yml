@@ -14,31 +14,22 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    container: docker://metanorma/mn
+    container:
+      image: metanorma/metanorma:latest
     steps:
       - uses: actions/checkout@v7
 
-      - uses: actions/cache@v6
-        with:
-          path: /config/fonts
-          key: fontist-docker
-          restore-keys: fontist-docker
-
-      - uses: metanorma/ci/gh-rubygems-setup-action@main
-        with:
-          token: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
-
-      - run: |
-          curl -L --retry 3 https://raw.githubusercontent.com/metanorma/ci/main/gemfile-to-bundle-add.sh | bash
-
-      - uses: actions-mn/site-gen@main
-        with:
-          agree-to-terms: true
+      - uses: actions-mn/cache@v2
 
       - uses: actions/cache@v6
         with:
           path: relaton
           key: relaton-${{ hashFiles('sources/sections/99*') }}
+
+      - uses: actions-mn/site-gen@v3
+        with:
+          agree-to-terms: true
+          output-dir: site
 
       - uses: actions/upload-artifact@v7
         with:
